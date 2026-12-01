@@ -149,7 +149,7 @@ export default function BlogCard({
         {/* DESKRIPSI */}
         {desc && (
           <p
-            className={`mt-2 line-clamp-2 text-sm leading-relaxed text-slate-500 ${compactMobile ? "max-sm:hidden" : ""}`}
+            className={`mt-2 line-clamp-2 text-sm leading-relaxed text-slate-500 ${compactMobile ? "max-sm:mt-1.5 max-sm:text-xs max-sm:leading-snug" : ""}`}
           >
             {desc}
           </p>
