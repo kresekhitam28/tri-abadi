@@ -93,7 +93,7 @@ function imageOf(item) {
   return item?.src || item?.thumbnail || item?.image || "https://placehold.co/600x400/f1f5f9/94a3b8?text=No+Image";
 }
 
-export default function Blog({ items, page, pageLinks }) {
+export default function Blog({ items = [], allItems = null, page = 1, pageLinks = [] }) {
   const { lang } = useLang();
   const data = content[lang] || content.id;
   
@@ -104,25 +104,38 @@ export default function Blog({ items, page, pageLinks }) {
   // Efek Debounce: Menunda update searchQuery selama 300ms setelah user berhenti mengetik
   useEffect(() => {
     const timer = setTimeout(() => {
-      setSearchQuery(rawSearchQuery);
+      setSearchQuery(rawSearchQuery.trim());
     }, 300);
     return () => clearTimeout(timer);
   }, [rawSearchQuery]);
 
+  const isSearching = Boolean(searchQuery);
+
+  const searchablePool = useMemo(
+    () => (Array.isArray(allItems) && allItems.length > 0 ? allItems : items),
+    [allItems, items],
+  );
+
   const filteredItems = useMemo(() => {
-    if (!searchQuery.trim()) return items;
-    
-    const query = searchQuery.toLowerCase();
-    return items.filter((item) => {
-      const title = getLocalized(item.title, lang).toLowerCase();
-      const desc = getLocalized(item.desc, lang).toLowerCase();
-      return title.includes(query) || desc.includes(query);
+    if (!isSearching) return items;
+
+    const keywords = searchQuery.toLowerCase().split(/\s+/).filter(Boolean);
+    return searchablePool.filter((item) => {
+      const searchableText = [
+        getLocalized(item.title, lang),
+        getLocalized(item.desc, lang),
+        getLocalized(item.category, lang),
+      ]
+        .join(" ")
+        .toLowerCase();
+
+      return keywords.every((keyword) => searchableText.includes(keyword));
     });
-  }, [items, lang, searchQuery]);
+  }, [isSearching, items, lang, searchQuery, searchablePool]);
 
   const rest = filteredItems;
-  const tickerItems = items.slice(0, 4);
-  const popularItems = items.slice(0, 5);
+  const tickerItems = searchablePool.slice(0, 4);
+  const popularItems = searchablePool.slice(0, 5);
 
   return (
     <section
@@ -244,7 +257,7 @@ export default function Blog({ items, page, pageLinks }) {
               {rest.length === 0 ? (
                 <div className="rounded-2xl border border-slate-200 bg-slate-50 py-16 text-center">
                   <p className="text-slate-500">
-                    {rawSearchQuery ? data.emptySearch : data.empty}
+                    {isSearching ? data.emptySearch : data.empty}
                   </p>
                 </div>
               ) : (
@@ -252,7 +265,7 @@ export default function Blog({ items, page, pageLinks }) {
                   <div className="mb-5 flex items-center gap-3">
                     <span className="block h-4 w-1 rounded-full bg-[#1e88e5]" />
                     <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-slate-900">
-                      {rawSearchQuery ? data.searchResult : data.latest}
+                      {isSearching ? data.searchResult : data.latest}
                     </h2>
                     <div className="h-px flex-1 bg-slate-200" />
                   </div>
@@ -309,7 +322,7 @@ export default function Blog({ items, page, pageLinks }) {
 
           {/* ═══ PAGINASI ═══ */}
           {/* Sembunyikan paginasi saat sedang mencari */}
-          {!rawSearchQuery && pageLinks.length > 1 && (
+          {!isSearching && pageLinks.length > 1 && (
             <nav
               aria-label={data.navigationLabel}
               className="mt-10 flex flex-wrap items-center justify-center gap-2 sm:mt-16"
