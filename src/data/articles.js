@@ -4751,8 +4751,8 @@ export const articles = [
     {
       type: "paragraph",
       text: {
-        id: `<figure class='not-prose my-6 overflow-hidden rounded-2xl shadow-lg ring-1 ring-slate-900/5'><img src='/proyek/grass-fullpave%20(1).webp' alt='Grass block tipe Fullpave' loading='lazy' decoding='async' class='h-auto w-full object-cover' style='aspect-ratio:16/9'><figcaption class='bg-slate-50 px-4 py-2.5 text-xs text-slate-500'>Contoh grass block tipe Fullpave.</figcaption></figure>`,
-        en: `<figure class='not-prose my-6 overflow-hidden rounded-2xl shadow-lg ring-1 ring-slate-900/5'><img src='/proyek/grass-fullpave%20(1).webp' alt='Fullpave grass block' loading='lazy' decoding='async' class='h-auto w-full object-cover' style='aspect-ratio:16/9'><figcaption class='bg-slate-50 px-4 py-2.5 text-xs text-slate-500'>Example of a Fullpave grass block.</figcaption></figure>`,
+        id: `<figure class='not-prose my-6 overflow-hidden rounded-2xl shadow-lg ring-1 ring-slate-900/5'><img src='/proyek/proyek-40-1024.webp' alt='Grass block tipe Fullpave' loading='lazy' decoding='async' class='h-auto w-full object-cover' style='aspect-ratio:16/9'><figcaption class='bg-slate-50 px-4 py-2.5 text-xs text-slate-500'>Contoh grass block tipe Fullpave.</figcaption></figure>`,
+        en: `<figure class='not-prose my-6 overflow-hidden rounded-2xl shadow-lg ring-1 ring-slate-900/5'><img src='/proyek/proyek-40-1024.webp' alt='Fullpave grass block' loading='lazy' decoding='async' class='h-auto w-full object-cover' style='aspect-ratio:16/9'><figcaption class='bg-slate-50 px-4 py-2.5 text-xs text-slate-500'>Example of a Fullpave grass block.</figcaption></figure>`,
       },
     },
     {
