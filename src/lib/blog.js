@@ -2,10 +2,42 @@ import { articles, getArticleBySlug } from "../data/articles";
 import { getProjectImageFiles } from "./projectImages";
 
 const articlesPerPage = 6;
-const sortedArticles = [...articles].sort((a, b) => b.dateISO.localeCompare(a.dateISO));
 
-function articleSummary({ slug, title, desc, src, illustration, category }) {
-  return { slug, title, desc, src, illustration, category };
+// Deduplikasi slug otomatis sebagai pengaman jika ada slug kembar di data
+const uniqueArticles = Array.from(
+  new Map(
+    (Array.isArray(articles) ? articles : [])
+      .filter((article) => article && article.slug)
+      .map((article) => [article.slug, article]),
+  ).values(),
+);
+
+const sortedArticles = [...uniqueArticles].sort((a, b) =>
+  (b.dateISO || "").localeCompare(a.dateISO || ""),
+);
+
+function articleSummary({ id, slug, title, desc, src, illustration, category, dateISO }) {
+  return { id, slug, title, desc, src, illustration, category, dateISO };
+}
+
+function attachThumbnailSrcSet(list, variants) {
+  return list.map((item) => {
+    if (!item.src) {
+      return { ...item, thumbnailSrcSet: "" };
+    }
+
+    // Strip semua ekstensi gambar umum sebelum menambahkan ukuran varian .webp
+    const imageBase = item.src.replace(/\.(webp|jpeg|jpg|png)$/i, "");
+    const thumbnailSrcSet = [320, 640]
+      .flatMap((size) => {
+        const src = `${imageBase}-${size}.webp`;
+        const width = variants[src.split("/").pop()];
+        return width ? [`${src} ${width}w`] : [];
+      })
+      .join(", ");
+
+    return { ...item, thumbnailSrcSet };
+  });
 }
 
 export function blogPagePath(page) {
@@ -13,30 +45,21 @@ export function blogPagePath(page) {
 }
 
 export const blogPageNumbers = Array.from(
-  { length: Math.ceil(sortedArticles.length / articlesPerPage) },
+  { length: Math.max(1, Math.ceil(sortedArticles.length / articlesPerPage)) },
   (_, index) => index + 1,
 );
 
 export async function getBlogListing(page) {
-  const start = (page - 1) * articlesPerPage;
-  const items = sortedArticles.slice(start, start + articlesPerPage).map(articleSummary);
-  const { variants } = await getProjectImageFiles(items);
+  const safePage = Number.isFinite(Number(page)) && Number(page) > 0 ? Number(page) : 1;
+  const start = (safePage - 1) * articlesPerPage;
+  const rawPageItems = sortedArticles.slice(start, start + articlesPerPage).map(articleSummary);
+  const rawAllItems = sortedArticles.map(articleSummary);
+  const { variants } = await getProjectImageFiles(rawAllItems);
 
   return {
-    items: items.map((item) => {
-      // FIX: strip SEMUA ekstensi gambar, bukan hanya .webp
-      const imageBase = item.src.replace(/\.(webp|jpeg|jpg|png)$/i, "");
-      const thumbnailSrcSet = [320, 640]
-        .flatMap((size) => {
-          const src = `${imageBase}-${size}.webp`;
-          const width = variants[src.split("/").pop()];
-          return width ? [`${src} ${width}w`] : [];
-        })
-        .join(", ");
-
-      return { ...item, thumbnailSrcSet };
-    }),
-    page,
+    items: attachThumbnailSrcSet(rawPageItems, variants),
+    allItems: attachThumbnailSrcSet(rawAllItems, variants),
+    page: safePage,
     pageLinks: blogPageNumbers.map(blogPagePath),
   };
 }
@@ -48,7 +71,6 @@ export function getArticleSummaries(slugs) {
 export function getArticleDetail(article) {
   return {
     ...articleSummary(article),
-    dateISO: article.dateISO,
     modifiedDateISO: article.modifiedDateISO,
     author: article.author,
     body: article.body,
@@ -70,7 +92,9 @@ export function getArticleNavigation(article) {
     return [{ label: tag }];
   });
 
-  const matchingArticles = sortedArticles.filter((item) => item.category?.id === article.category?.id);
+  const matchingArticles = sortedArticles.filter(
+    (item) => item.category?.id === article.category?.id,
+  );
   const relatedSlugs = new Set([
     ...(article.tags ?? []).map((tag) => tag.slug).filter(Boolean),
     ...matchingArticles.map((item) => item.slug),

@@ -27,11 +27,15 @@ const formatDate = (iso, lang) => {
 function CardPhoto({ src, alt, imageClassName, thumbnailSrcSet, thumbnailSizes }) {
   const [imgError, setImgError] = useState(false);
 
-  return imgError ? (
-    <div className="absolute inset-0 flex items-center justify-center bg-slate-100 px-3 text-center text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-400">
-      PT Tri Abadi Makmur
-    </div>
-  ) : (
+  if (imgError) {
+    return (
+      <div className="absolute inset-0 flex items-center justify-center bg-slate-100 px-3 text-center text-xs font-medium tracking-wide text-slate-400">
+        PT Tri Abadi Makmur
+      </div>
+    );
+  }
+
+  return (
     <picture>
       {thumbnailSrcSet && (
         <source
@@ -80,19 +84,21 @@ export default function BlogCard({
   const ReadMoreTag = fullCardLink ? "span" : Link;
   const readMoreProps = fullCardLink ? {} : { href };
 
-  const imageClassName = illustration
-    ? `object-scale-down p-4 ${compactMobile ? "max-sm:p-2" : ""}`
-    : "object-cover motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:scale-[1.03]";
+  const imageClassName = [
+    illustration ? "object-scale-down p-6" : "object-cover",
+    "motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.04]",
+    compactMobile && illustration ? "max-sm:p-3" : "",
+  ].join(" ");
 
   return (
     <article
-      className={`group h-full flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden transition-colors duration-200 hover:border-[#1e88e5]/50 ${fullCardLink ? "relative" : ""}`}
+      className="group relative flex h-full flex-col overflow-hidden rounded-xl border border-slate-200/80 bg-white shadow-sm transition-[box-shadow,border-color] duration-300 hover:border-[#1e88e5]/40 hover:shadow-lg hover:shadow-slate-900/5 before:pointer-events-none before:absolute before:inset-x-0 before:top-0 before:z-20 before:h-[3px] before:origin-left before:scale-x-0 before:bg-[#1e88e5] before:content-[''] motion-safe:before:transition-transform motion-safe:before:duration-500 group-hover:before:scale-x-100"
       style={{ contain: "layout paint style" }}
     >
       {/* FOTO */}
       <MediaWrapper
         {...mediaWrapperProps}
-        className={`relative block aspect-[16/10] w-full shrink-0 overflow-hidden focus-visible:z-10 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-blue-700 ${illustration ? "bg-white" : "bg-slate-100"} ${compactMobile ? "max-sm:aspect-[4/3]" : ""}`}
+        className={`relative block aspect-[16/10] w-full shrink-0 overflow-hidden focus-visible:z-10 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-blue-700 ${illustration ? "bg-slate-50" : "bg-slate-100"} ${compactMobile ? "max-sm:aspect-[4/3]" : ""}`}
       >
         <CardPhoto
           key={JSON.stringify([item.src, thumbnailSrcSet])}
@@ -104,13 +110,13 @@ export default function BlogCard({
         />
       </MediaWrapper>
 
-      <div className={`flex flex-1 flex-col px-4 pt-4 sm:px-5 sm:pt-5 ${compactMobile ? "max-sm:px-2.5 max-sm:pt-2.5" : ""}`}>
+      <div className={`flex flex-1 flex-col p-5 ${compactMobile ? "max-sm:p-3.5" : ""}`}>
         {/* KATEGORI + TANGGAL */}
         {(category || dateText) && (
-          <div className={`flex items-center justify-between gap-2 ${compactMobile ? "mb-1.5 sm:mb-2" : "mb-2"}`}>
+          <div className="mb-2.5 flex items-center justify-between gap-3">
             {category ? (
               <span
-                className={`inline-block rounded-md bg-[#1e88e5]/10 px-2 py-1 text-[11px] font-semibold uppercase tracking-wide text-[#1565c0] ${compactMobile ? "max-sm:px-1.5 max-sm:py-0.5 max-sm:text-[10px]" : ""}`}
+                className={`text-xs font-semibold text-[#1565c0] ${compactMobile ? "max-sm:text-[11px]" : ""}`}
               >
                 {category}
               </span>
@@ -120,7 +126,7 @@ export default function BlogCard({
             {dateText && (
               <time
                 dateTime={item.dateISO}
-                className={`shrink-0 text-[11px] text-slate-500 ${compactMobile ? "max-sm:hidden" : ""}`}
+                className={`shrink-0 text-xs text-slate-400 ${compactMobile ? "max-sm:hidden" : ""}`}
               >
                 {dateText}
               </time>
@@ -128,8 +134,9 @@ export default function BlogCard({
           </div>
         )}
 
+        {/* JUDUL */}
         <Heading
-          className={`text-[clamp(1rem,2vw,1.25rem)] font-semibold leading-snug tracking-tight text-slate-900 line-clamp-3 ${compactMobile ? "max-sm:text-sm" : ""}`}
+          className={`line-clamp-2 text-base font-semibold leading-snug tracking-tight text-slate-900 sm:text-lg ${compactMobile ? "max-sm:text-[15px]" : ""}`}
         >
           <Link
             href={href}
@@ -139,29 +146,37 @@ export default function BlogCard({
           </Link>
         </Heading>
 
+        {/* DESKRIPSI */}
         {desc && (
           <p
-            className={`mt-2 mb-4 line-clamp-3 leading-relaxed text-slate-600 ${compactMobile ? "max-sm:hidden" : ""}`}
-            style={{ fontSize: "clamp(0.8125rem, 1.5vw, 0.84375rem)" }}
+            className={`mt-2 line-clamp-2 text-sm leading-relaxed text-slate-500 ${compactMobile ? "max-sm:hidden" : ""}`}
           >
             {desc}
           </p>
         )}
 
         {/* TOMBOL BACA */}
-        <div className="mt-auto border-t border-slate-100">
-          <ReadMoreTag
-            {...readMoreProps}
-            className={`inline-flex min-h-11 items-center gap-2 rounded-sm text-sm font-semibold text-[#1565c0] transition-colors hover:text-[#0d47a1] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 ${compactMobile ? "max-sm:gap-1 max-sm:text-xs" : ""}`}
-          >
-            {readMore}
-            <span
-              aria-hidden="true"
-              className="motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:translate-x-1"
+        <div className="mt-auto pt-4">
+          <div className="border-t border-slate-100 pt-3">
+            <ReadMoreTag
+              {...readMoreProps}
+              className={`inline-flex min-h-10 items-center gap-1.5 rounded-sm text-sm font-semibold text-[#1565c0] transition-colors hover:text-[#0d47a1] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 ${compactMobile ? "max-sm:text-xs" : ""}`}
             >
-              →
-            </span>
-          </ReadMoreTag>
+              {readMore}
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 16 16"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.75"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="h-4 w-4 motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:translate-x-0.5"
+              >
+                <path d="M3 8h9.5M9 4.5 12.5 8 9 11.5" />
+              </svg>
+            </ReadMoreTag>
+          </div>
         </div>
       </div>
     </article>

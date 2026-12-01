@@ -1,4 +1,4 @@
-// src/components/AbuBatu.jsx
+﻿// src/components/AbuBatu.jsx
 "use client";
 
 import { useState, useCallback, memo } from "react";
