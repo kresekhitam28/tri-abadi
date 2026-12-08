@@ -783,4 +783,17 @@ export const projects = [
       en: "The final rolling helps make the paved surface level and durable.",
     },
   },
+    {
+    id: 95,
+    category: "beton",
+    location: "Cilangkap, Jakarta Timur",
+    title: {
+      id: "Pengecoran dan Finishing Lantai Beton",
+      en: "Concrete Pouring and Floor Finishing",
+    },
+    detail: {
+      id: "Pengecoran beton ready mix dari truk mixer, dilanjutkan perataan permukaan menggunakan mesin trowel.",
+      en: "Pouring ready-mix concrete from a mixer truck, followed by surface levelling using a trowel machine.",
+    },
+  },
 ].map((project) => ({ ...project, src: `/proyek/proyek-${project.id}.webp` }));
