@@ -5363,20 +5363,20 @@ export const articles = [
   ],
 },    
       {
-    // Artikel: pembuatan jalan baru di Cilangkap
-    slug: "pembuatan-jalan-di-cilangkap",
+    // Artikel: pembuatan jalan beton baru di Cilangkap
+    slug: "pembuatan-jalan-beton-di-cilangkap",
     date: { id: "20 November 2026", en: "November 20, 2026" },
     dateISO: "2026-11-20",
-    modifiedDateISO: "2026-11-27",
-    src: "/proyek/proyek-cilangkap-1.webp",
-    category: { id: "Pengaspalan", en: "Asphalt Paving" },
+    modifiedDateISO: "2026-12-05",
+    src: "/proyek/proyek-cilangkap-1.jpeg", // Thumbnail utama artikel
+    category: { id: "Jalan Beton", en: "Concrete Road" },
     title: {
-      id: "Proses Pembuatan Jalan Baru di Cilangkap: Dari Tanah Merah hingga Siap Diaspal",
-      en: "New Road Construction in Cilangkap: From Red Soil to Asphalt-Ready Base",
+      id: "Proses Pembuatan Jalan Baru di Cilangkap: Dari Tanah Merah hingga Pengecoran Beton",
+      en: "New Road Construction in Cilangkap: From Red Soil to Concrete Pouring",
     },
     desc: {
-      id: "Butuh kontraktor pembuatan jalan di Cilangkap, Jakarta Timur? Lihat langsung proses perataan tanah merah, pemasangan batu belah, dan pemadatan dengan alat berat di proyek kami.",
-      en: "Need a road construction contractor in Cilangkap, East Jakarta? See how we level red soil, lay the base stone, and compact it with heavy equipment on our project.",
+      id: "Butuh kontraktor pembuatan jalan beton di Cilangkap, Jakarta Timur? Lihat langsung proses perataan tanah merah, pemadatan pondasi, hingga pengecoran dan finishing beton di proyek kami.",
+      en: "Need a concrete road construction contractor in Cilangkap, East Jakarta? See how we level red soil, compact the base, and pour and finish concrete on our project.",
     },
     author: {
       name: "PT. Tri Abadi Makmur Indonesia",
@@ -5389,31 +5389,31 @@ export const articles = [
     },
     tags: [
       { id: "Pembuatan Jalan Baru", en: "New Road Construction", slug: "pembuatan-jalan-baru" },
-      { id: "Pengaspalan Cilangkap", en: "Cilangkap Asphalt Paving", slug: "pengaspalan-cilangkap" },
+      { id: "Pengecoran Jalan Beton Cilangkap", en: "Cilangkap Concrete Road Casting", slug: "pengecoran-jalan-beton-cilangkap" },
       { id: "Kontraktor Jalan Jakarta Timur", en: "East Jakarta Road Contractor", slug: "kontraktor-jalan-jakarta-timur" },
-      { id: "Pekerjaan Aspal Hotmix", en: "Hotmix Asphalt Works", slug: "pekerjaan-aspal-hotmix" },
+      { id: "Pekerjaan Jalan Beton", en: "Concrete Road Works", slug: "pekerjaan-jalan-beton" },
       { id: "Pemasangan Kansteen", en: "Kansteen Installation", slug: "pemasangan-kansteen" },
     ],
     body: [
       {
         type: "paragraph",
         text: {
-          id: "Membuka akses jalan baru di Cilangkap, Jakarta Timur, tidak bisa dikerjakan asal-asalan. Kondisi tanah merah yang kerap ditemui di lokasi seperti ini membutuhkan penanganan khusus agar jalan tidak mudah amblas saat dilintasi kendaraan berat. Jika Anda sedang mencari kontraktor untuk <a href='/layanan/infrastruktur/pengaspalan' class='text-[#1e88e5] hover:underline font-semibold'>pembuatan jalan baru</a>, berikut gambaran proses yang kami kerjakan di proyek ini.",
-          en: "Opening new road access in the Cilangkap area of East Jakarta is not a job to be done carelessly. Red soil, which is commonly found in locations like this, requires special handling so the road does not sink easily under heavy vehicles. If you are looking for a contractor for new road construction, here is an overview of how we handle a project like this.",
+          id: "Membuka akses jalan baru di Cilangkap, Jakarta Timur, tidak bisa dikerjakan asal-asalan. Kondisi tanah merah yang kerap ditemui di lokasi seperti ini membutuhkan penanganan khusus agar jalan tidak mudah amblas saat dilintasi kendaraan berat. Jika Anda sedang mencari kontraktor untuk <a href='/layanan/infrastruktur/pengaspalan' class='text-[#1e88e5] hover:underline font-semibold'>pembuatan jalan beton</a>, berikut gambaran proses yang kami kerjakan di proyek ini.",
+          en: "Opening new road access in the Cilangkap area of East Jakarta is not a job to be done carelessly. Red soil, which is commonly found in locations like this, requires special handling so the road does not sink easily under heavy vehicles. If you are looking for a contractor for concrete road construction, here is an overview of how we handle a project like this.",
         },
       },
       {
         type: "paragraph",
         text: {
-          id: "Banyak orang mengira pembuatan jalan hanya soal menuang aspal. Padahal, kekuatan jalan sebagian besar ditentukan oleh lapisan di bawahnya. Berikut tahapan yang kami lakukan, dari perataan tanah hingga permukaan yang siap untuk diaspal.",
-          en: "Many people think road building is just about laying asphalt. In reality, a road's strength depends largely on the layers beneath it. Here are the stages we followed, from leveling the ground to a surface that is ready for paving.",
+          id: "Banyak orang mengira pembuatan jalan hanya soal menuang material di atas tanah. Padahal, kekuatan jalan sebagian besar ditentukan oleh lapisan di bawahnya. Berikut tahapan yang kami lakukan, dari perataan tanah hingga permukaan beton yang siap digunakan.",
+          en: "Many people think road building is just about pouring material onto the ground. In reality, a road's strength depends largely on the layers beneath it. Here are the stages we followed, from leveling the ground to a concrete surface ready for use.",
         },
       },
       {
         type: "heading",
         text: {
-          id: "1. Pembersihan Lahan dan Perataan Tanah Dasar",
-          en: "1. Land Clearing and Subgrade Leveling",
+          id: "1. Pembersihan Lahan, Perataan Tanah, dan Pemasangan Kanstin",
+          en: "1. Land Clearing, Subgrade Leveling, and Kanstin Installation",
         },
       },
       {
@@ -5424,48 +5424,84 @@ export const articles = [
         },
       },
       {
-        type: "heading",
-        text: {
-          id: "2. Penghamparan Lapisan Pondasi Bawah (Batu Belah)",
-          en: "2. Spreading the Lower Base Layer (Broken Stone)",
-        },
-      },
-      {
-        type: "paragraph",
-        text: {
-          id: "Tahap krusial berikutnya adalah penghamparan batu belah berukuran besar (macadam). Lapisan ini menjadi pondasi utama yang menanggung beban kendaraan dari atas. Pekerja menata batu secara merata di atas tanah dasar sebelum ditutup dengan material yang lebih kecil.",
-          en: "The next crucial step is spreading large broken stone (macadam). This layer forms the main foundation that carries vehicle loads from above. Workers arrange the stones evenly over the subgrade before covering them with smaller material.",
-        },
-      },
-      {
         type: "image",
-        src: "/proyek/proyek-cilangkap-2.webp",
+        src: "/proyek/proyek-cilangkap-1.jpeg",
         alt: {
-          id: "Penghamparan batu belah sebagai lapisan pondasi bawah jalan di Cilangkap",
-          en: "Spreading broken stone as the lower base layer of a road in Cilangkap",
+          id: "Pembersihan lahan dan perataan tanah merah untuk jalan beton di Cilangkap",
+          en: "Land clearing and red soil leveling for a concrete road in Cilangkap",
         },
         caption: {
-          id: "Batu belah ditata merata sebagai lapisan pondasi bawah untuk menahan beban kendaraan.",
-          en: "Broken stone is spread evenly as the lower base layer to carry vehicle loads.",
+          id: "Pembersihan lahan dan perataan tanah merah sebelum pemasangan struktur jalan.",
+          en: "Land clearing and red soil leveling before installing the road structure.",
+        },
+      },
+      {
+        type: "image",
+        src: "/proyek/proyek-cilangkap-2.jpeg",
+        alt: {
+          id: "Pemasangan kanstin beton berwarna putih di sisi jalan",
+          en: "Installation of white concrete curbs on the side of the road",
+        },
+        caption: {
+          id: "Pemasangan kanstin beton untuk mengunci struktur jalan dan mengarahkan aliran air.",
+          en: "Concrete curb installation to lock the road structure and guide water flow.",
         },
       },
       {
         type: "heading",
         text: {
-          id: "3. Penutupan dan Pemadatan Lapisan Pondasi",
-          en: "3. Covering and Compacting the Base Layer",
+          id: "2. Penghamparan Lapisan Pondasi Bawah (Batu Belah dan Sirtu)",
+          en: "2. Spreading the Lower Base Layer (Broken Stone and Sirtu)",
         },
       },
       {
         type: "paragraph",
         text: {
-          id: "Setelah batu belah tertutup material split atau sirtu, alat berat Tandem Roller dioperasikan untuk memadatkan lapisan ini secara berulang. Proses ini memastikan rongga antarbatu terisi rapat sehingga permukaan menjadi padat dan rata. Lapisan yang solid membantu mencegah jalan amblas dan menjadi dasar yang baik untuk pengaspalan hotmix.",
-          en: "Once the broken stone is covered with crushed stone or sirtu, a Tandem Roller is run over the surface repeatedly to compact the layer. This closes the gaps between the stones so the surface becomes dense and even. A solid base helps prevent the road from sinking and provides a good foundation for hotmix asphalt.",
+          id: "Tahap krusial berikutnya adalah penghamparan batu belah berukuran besar (macadam). Lapisan ini menjadi pondasi utama yang menanggung beban kendaraan dari atas. Pekerja menata batu secara merata di atas tanah dasar sebelum akhirnya ditutup dengan material sirtu atau batu split yang lebih kecil.",
+          en: "The next crucial step is spreading large broken stone (macadam). This layer forms the main foundation that carries vehicle loads from above. Workers arrange the stones evenly over the subgrade before finally covering them with smaller sirtu or crushed stone material.",
         },
       },
       {
         type: "image",
-        src: "/proyek/proyek-cilangkap-3.webp",
+        src: "/proyek/proyek-cilangkap-3.jpeg",
+        alt: {
+          id: "Penghamparan batu belah sebagai lapisan pondasi jalan beton",
+          en: "Spreading broken stone as the concrete road base layer",
+        },
+        caption: {
+          id: "Batu belah ditata merata sebagai pondasi utama yang menahan beban kendaraan.",
+          en: "Broken stone is spread evenly as the main foundation to carry vehicle loads.",
+        },
+      },
+      {
+        type: "image",
+        src: "/proyek/proyek-cilangkap-6.jpeg",
+        alt: {
+          id: "Hamparan sirtu dan kanstin beton di lokasi proyek Cilangkap",
+          en: "Sirtu spread and concrete curbs at the Cilangkap project site",
+        },
+        caption: {
+          id: "Lapisan sirtu diratakan dan kanstin dipasang untuk mengunci struktur jalan beton.",
+          en: "The sirtu layer is leveled and curbs are installed to lock the concrete road structure.",
+        },
+      },
+      {
+        type: "heading",
+        text: {
+          id: "3. Pemadatan Lapisan Pondasi",
+          en: "3. Base Layer Compaction",
+        },
+      },
+      {
+        type: "paragraph",
+        text: {
+          id: "Setelah batu belah tertutup material sirtu, alat berat seperti Tandem Roller atau Stoom Walls dioperasikan untuk memadatkan lapisan ini secara berulang. Proses ini memastikan rongga antarbatu terisi rapat sehingga permukaan menjadi padat dan rata. Lapisan yang solid membantu mencegah jalan amblas dan menjadi dasar yang kokoh sebelum beton dicor.",
+          en: "Once the broken stone is covered with sirtu material, heavy equipment such as a Tandem Roller or Vibratory Roller is run over the surface repeatedly to compact the layer. This closes the gaps between the stones so the surface becomes dense and even. A solid base helps prevent the road from sinking and provides a strong foundation before concrete is poured.",
+        },
+      },
+      {
+        type: "image",
+        src: "/proyek/proyek-cilangkap-4.jpeg",
         alt: {
           id: "Pemadatan lapisan pondasi jalan menggunakan tandem roller di Cilangkap",
           en: "Compacting the road base layer with a tandem roller in Cilangkap",
@@ -5478,27 +5514,53 @@ export const articles = [
       {
         type: "heading",
         text: {
-          id: "4. Hasil Pemadatan, Siap untuk Tahap Berikutnya",
-          en: "4. Compacted Surface, Ready for the Next Stage",
+          id: "4. Proses Pengecoran dan Finishing Beton",
+          en: "4. Concrete Casting and Finishing Process",
         },
       },
       {
         type: "paragraph",
         text: {
-          id: "Permukaan yang sudah padat dan rata ini siap dilanjutkan ke tahap pengaspalan. Setiap tahap dikerjakan berurutan, karena kesalahan di lapisan bawah sulit diperbaiki setelah aspal terpasang. Di sinilah kualitas sebuah jalan sebenarnya ditentukan.",
-          en: "This compacted, level surface is ready for the paving stage. Each step is done in sequence, because mistakes in the lower layers are hard to fix once asphalt is laid. This is where the true quality of a road is determined.",
+          id: "Inilah tahap puncak pengerjaan jalan. Beton segar dari truk molen (mixer) dituangkan ke atas lapisan pondasi. Setelah diratakan, pekerja menggunakan alat <em>Power Trowel</em> (alat penghalus berbentuk helikopter) untuk memastikan permukaan beton benar-benar rata dan halus. Setelah itu, dibuat tekstur garis-garis halus di permukaan agar jalan tidak licin saat hujan.",
+          en: "This is the peak stage of road construction. Fresh concrete from the mixer truck is poured onto the foundation layer. After spreading, workers use a Power Trowel to ensure the concrete surface is perfectly flat and smooth. Afterward, a fine textured pattern is created on the surface to prevent the road from being slippery when it rains.",
         },
       },
       {
         type: "image",
-        src: "/proyek/proyek-cilangkap-4.webp",
+        src: "/proyek/proyek-cilangkap-5.jpeg",
         alt: {
-          id: "Permukaan jalan di Cilangkap yang sudah dipadatkan dan siap diaspal",
-          en: "Compacted road surface in Cilangkap ready for asphalt paving",
+          id: "Proses pengecoran beton menggunakan truk molen dan finishing power trowel di Cilangkap",
+          en: "Concrete pouring process using a mixer truck and power trowel finishing in Cilangkap",
         },
         caption: {
-          id: "Permukaan yang sudah dipadatkan dan diratakan, siap untuk tahap pengaspalan.",
-          en: "The compacted and leveled surface is ready for the asphalt paving stage.",
+          id: "Penuangan beton dari truk molen dan proses penghalusan menggunakan Power Trowel.",
+          en: "Concrete pouring from the mixer truck and the smoothing process using a Power Trowel.",
+        },
+      },
+      {
+        type: "heading",
+        text: {
+          id: "5. Perawatan Beton (Curing)",
+          en: "5. Concrete Curing",
+        },
+      },
+      {
+        type: "paragraph",
+        text: {
+          id: "Tahap terakhir yang tidak boleh dilewatkan adalah <em>curing</em> atau perawatan beton. Permukaan jalan yang sudah jadi ditutup dengan plastik atau terpal putih. Tujuan penutupan ini adalah untuk menjaga kelembapan beton agar proses pengeringan berjalan sempurna, sehingga beton tidak mudah retak dan mencapai kekuatan maksimalnya.",
+          en: "The last stage that must not be skipped is curing. The finished road surface is covered with plastic or white tarps. The purpose of this covering is to maintain the concrete's moisture so the drying process is perfect, meaning the concrete won't crack easily and will reach its maximum strength.",
+        },
+      },
+      {
+        type: "image",
+        src: "/proyek/proyek-cilangkap-7.jpeg",
+        alt: {
+          id: "Permukaan jalan beton di Cilangkap yang sudah selesai dicor dan ditutup terpal untuk curing",
+          en: "Concrete road surface in Cilangkap that has been poured and covered with tarps for curing",
+        },
+        caption: {
+          id: "Permukaan beton yang telah selesai di-finishing dan ditutup terpal untuk proses perawatan (curing).",
+          en: "The finished concrete surface is covered with tarps for the curing process.",
         },
       },
       {
@@ -5511,40 +5573,40 @@ export const articles = [
       {
         type: "paragraph",
         text: {
-          id: "<strong>Apakah tanah merah bisa langsung diaspal?</strong> Sebaiknya tidak. Tanah merah perlu diratakan, dipadatkan, dan dilapisi material pondasi terlebih dahulu agar jalan tidak mudah amblas.",
-          en: "<strong>Can red soil be paved directly?</strong> It is not recommended. The red soil should first be leveled, compacted, and covered with base material so the road does not sink easily.",
+          id: "<strong>Apakah tanah merah bisa langsung dicor beton?</strong> Sebaiknya tidak. Tanah merah perlu diratakan, dipadatkan, dan dilapisi material pondasi (batu belah dan sirtu) terlebih dahulu agar jalan beton tidak mudah amblas atau retak.",
+          en: "<strong>Can red soil be poured with concrete directly?</strong> It is not recommended. The red soil should first be leveled, compacted, and covered with base materials (broken stone and sirtu) so the concrete road does not sink or crack easily.",
         },
       },
       {
         type: "paragraph",
         text: {
-          id: "<strong>Mengapa lapisan bawah jalan begitu penting?</strong> Lapisan bawah menanggung beban kendaraan dari atas. Jika tidak cukup padat, retak dan penurunan bisa muncul lebih cepat, meskipun permukaan aspalnya terlihat baik.",
-          en: "<strong>Why is the lower layer of a road so important?</strong> The lower layers carry the loads from vehicles above. If they are not dense enough, cracks and sinking can appear sooner, even when the asphalt surface looks good.",
+          id: "<strong>Mengapa jalan beton perlu ditutup terpal setelah dicor?</strong> Proses ini disebut <em>curing</em>. Menutup beton dengan terpal plastik bertujuan menjaga kelembapan agar beton mengering secara perlahan dan merata. Jika dibiarkan terbuka di bawah sinar matahari langsung, beton bisa cepat kering dan mudah retak.",
+          en: "<strong>Why does the concrete road need to be covered with a tarp after pouring?</strong> This process is called curing. Covering the concrete with a plastic tarp aims to maintain moisture so the concrete dries slowly and evenly. If left exposed under direct sunlight, the concrete can dry too quickly and crack easily.",
         },
       },
       {
         type: "heading",
         text: {
-          id: "Butuh Jasa Pembuatan Jalan di Cilangkap?",
-          en: "Need Road Construction Services in Cilangkap?",
+          id: "Butuh Jasa Pembuatan Jalan Beton di Cilangkap?",
+          en: "Need Concrete Road Construction Services in Cilangkap?",
         },
       },
       {
         type: "paragraph",
         text: {
-          id: "PT Tri Abadi Makmur melayani pembangunan jalan perumahan, akses pabrik, dan jalan lingkungan di Cilangkap, Jakarta Timur, serta wilayah sekitarnya. Kami memulai dari struktur pondasi yang kuat sebelum melanjutkan ke <a href='/blog/biaya-aspal-per-meter' class='text-[#1e88e5] hover:underline font-semibold'>pengaspalan hotmix</a>, agar jalan yang dihasilkan lebih awet dan nyaman dilalui.",
-          en: "PT Tri Abadi Makmur handles residential road construction, factory access roads, and neighborhood roads in Cilangkap, East Jakarta, and nearby areas. We build a strong foundation first before proceeding to hotmix asphalt paving, so the finished road lasts longer and rides more smoothly.",
+          id: "PT Tri Abadi Makmur melayani pembangunan jalan perumahan, akses pabrik, dan jalan lingkungan di Cilangkap, Jakarta Timur, serta wilayah sekitarnya. Kami memulai dari struktur pondasi yang kuat sebelum melanjutkan ke proses <a href='/blog/biaya-aspal-per-meter' class='text-[#1e88e5] hover:underline font-semibold'>pengecoran jalan beton</a>, agar jalan yang dihasilkan lebih awet dan nyaman dilalui.",
+          en: "PT Tri Abadi Makmur handles residential road construction, factory access roads, and neighborhood roads in Cilangkap, East Jakarta, and nearby areas. We build a strong foundation first before proceeding to the concrete road casting process, so the finished road lasts longer and rides more smoothly.",
         },
       },
       {
         type: "paragraph",
         text: {
-          id: "Punya lahan atau akses jalan yang perlu diperkeras? Hubungi kami melalui <a href='https://wa.me/6282258089367' target='_blank' rel='noopener noreferrer' class='text-[#1e88e5] hover:underline font-semibold'>WhatsApp</a> untuk survei lokasi dan penawaran harga yang sesuai dengan kebutuhan proyek Anda.",
-          en: "Have land or road access that needs reinforcing? Contact us on <a href='https://wa.me/6282258089367' target='_blank' rel='noopener noreferrer' class='text-[#1e88e5] hover:underline font-semibold'>WhatsApp</a> for a site survey and a price quote tailored to your project.",
+          id: "Punya lahan atau akses jalan yang perlu diperkeras dengan beton? Hubungi kami melalui <a href='https://wa.me/6282258089367' target='_blank' rel='noopener noreferrer' class='text-[#1e88e5] hover:underline font-semibold'>WhatsApp</a> untuk survei lokasi dan penawaran harga yang sesuai dengan kebutuhan proyek Anda.",
+          en: "Have land or road access that needs to be reinforced with concrete? Contact us on <a href='https://wa.me/6282258089367' target='_blank' rel='noopener noreferrer' class='text-[#1e88e5] hover:underline font-semibold'>WhatsApp</a> for a site survey and a price quote tailored to your project.",
         },
       },
     ],
-  },
+  }
 ];
 
 export function getArticleBySlug(slug) {
