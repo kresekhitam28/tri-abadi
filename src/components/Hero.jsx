@@ -6,7 +6,6 @@ import { projectQuoteHref } from "../lib/quote";
 
 const content = {
   id: {
-    area: "Jabodetabek, Banten & Jawa Barat",
     title: "Jasa Pengaspalan Jalan",
     emphasis: "Hotmix Bergaransi",
     description: `Pengaspalan untuk jalan, pabrik, perumahan, dan area parkir. Paket pelapisan ulang (overlay) mulai ${formatAsphaltPrice(asphaltPackagePrices.A)}/m².`,
@@ -14,7 +13,6 @@ const content = {
     results: "Lihat Hasil Proyek",
   },
   en: {
-    area: "Greater Jakarta, Banten & West Java",
     title: "Asphalt Road Paving",
     emphasis: "Guaranteed Hotmix Work",
     description: `Asphalt paving for roads, factories, housing estates, and parking areas. Overlay resurfacing starts at ${formatAsphaltPrice(asphaltPackagePrices.A, "en")}/m².`,
@@ -45,7 +43,6 @@ export default function Hero() {
 
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:py-28">
         <div className="mx-auto max-w-4xl text-center">
-          <p className="mb-4 text-sm font-semibold text-blue-200">{t.area}</p>
           <h1 id="home-title" className="text-balance text-[clamp(2.2rem,5.1vw,4.5rem)] font-semibold leading-[1.04] tracking-[-0.045em]">
             {t.title} <span className="block text-blue-200">{t.emphasis}</span>
           </h1>

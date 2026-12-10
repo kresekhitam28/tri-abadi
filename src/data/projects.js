@@ -39,32 +39,6 @@ export const projects = [
     },
   },
   {
-    id: 8,
-    category: "beton",
-    location: "Cilangkap",
-    title: {
-      id: "Pengukuran Slump Beton Sebelum Pengecoran",
-      en: "Concrete Slump Test Before Pouring",
-    },
-    detail: {
-      id: "Kontrol workability sebelum pengecoran.",
-      en: "The test checks the workability of the concrete before pouring.",
-    },
-  },
-  {
-    id: 9,
-    category: "beton",
-    location: "Bogor",
-    title: {
-      id: "Pengiriman Beton Ready Mix ke Lokasi Proyek",
-      en: "Delivering Ready-Mix Concrete to the Site",
-    },
-    detail: {
-      id: "Distribusi material sebelum pengecoran.",
-      en: "Ready-mix concrete was transported to the job site.",
-    },
-  },
-  {
     id: 10,
     category: "beton",
     location: "Bogor",
@@ -75,19 +49,6 @@ export const projects = [
     detail: {
       id: "Permukaan lantai beton sudah diratakan di antara kolom bangunan.",
       en: "The concrete floor has been levelled between the building columns.",
-    },
-  },
-  {
-    id: 11,
-    category: "beton",
-    location: "Bogor",
-    title: {
-      id: "Finishing Lantai Beton dengan Trowel",
-      en: "Finishing a Concrete Floor with a Trowel",
-    },
-    detail: {
-      id: "Finishing menggunakan trowel untuk permukaan rata dan halus.",
-      en: "The trowel leaves a smooth, level surface.",
     },
   },
   {
@@ -273,19 +234,6 @@ export const projects = [
     },
   },
   {
-    id: 34,
-    category: "aspal",
-    location: "Bogor",
-    title: {
-      id: "Pengiriman Combination Roller ke Perumahan Sevilage",
-      en: "Delivering a Combination Roller to Sevilage",
-    },
-    detail: {
-      id: "Armada siap digunakan untuk pengaspalan.",
-      en: "The equipment was ready for road paving at the housing estate.",
-    },
-  },
-  {
     id: 35,
     category: "paving",
     location: "Bandung",
@@ -386,19 +334,6 @@ export const projects = [
     },
   },
   {
-    id: 55,
-    category: "aspal",
-    location: "Balaraja",
-    title: {
-      id: "Penyimpanan Drum Aspal di Workshop Balaraja",
-      en: "Asphalt Drum Storage at the Balaraja Workshop",
-    },
-    detail: {
-      id: "Drum tersusun berdampingan di area penyimpanan.",
-      en: "Drums stand side by side in the storage area.",
-    },
-  },
-  {
     id: 56,
     category: "aspal",
     location: "Pamulang, Tangerang Selatan",
@@ -448,19 +383,6 @@ export const projects = [
     },
   },
   {
-    id: 62,
-    category: "beton",
-    location: "Serpong",
-    title: {
-      id: "Perataan Lantai Beton di Sekitar Kolom Baja",
-      en: "Levelling a Concrete Floor Around Steel Columns",
-    },
-    detail: {
-      id: "Tim meratakan beton basah di sekitar dasar kolom struktur baja.",
-      en: "The crew levels wet concrete around the bases of the steel columns.",
-    },
-  },
-  {
     id: 64,
     category: "beton",
     location: "Cikarang",
@@ -487,41 +409,6 @@ export const projects = [
     },
   },
   {
-    id: 66,
-    category: "beton",
-    location: "Balaraja",
-    title: {
-      id: "Stok Produksi Buis Beton Cor",
-      en: "Precast Concrete Ring Stock at the Workshop",
-    },
-  },
-  {
-    id: 67,
-    category: "beton",
-    location: "Bekasi",
-    title: {
-      id: "Persiapan Bekisting dan Tulangan Sloof",
-      en: "Preparing Formwork and Reinforcement for Foundation Beams",
-    },
-    detail: {
-      id: "Bekisting kayu dan rangka tulangan terlihat di area fondasi bangunan.",
-      en: "Timber formwork and reinforcement cages are visible in the building foundation area.",
-    },
-  },
-  {
-    id: 69,
-    category: "panel",
-    location: "Depok",
-    title: {
-      id: "Perakitan Rangka Baja untuk Pagar",
-      en: "Assembling a Steel Fence Frame",
-    },
-    detail: {
-      id: "Pekerja merakit rangka pagar dari profil baja persegi di area kerja terbuka.",
-      en: "Workers assemble a fence frame from square steel sections in an open work area.",
-    },
-  },
-  {
     id: 70,
     category: "aspal",
     location: "Tanah Abang",
@@ -544,19 +431,6 @@ export const projects = [
     },
   },
   {
-    id: 72,
-    category: "panel",
-    location: "Tangerang Selatan",
-    title: {
-      id: "Pemasangan Tiang dengan Mesin Pancang Hidrolik",
-      en: "Installing Piles with a Hydraulic Piling Machine",
-    },
-    detail: {
-      id: "Pekerja mengarahkan tiang beton ke posisi pemasangan pada mesin pancang.",
-      en: "A worker guides the concrete pile into position on the piling machine.",
-    },
-  },
-  {
     id: 73,
     category: "panel",
     location: "Subang",
@@ -567,15 +441,6 @@ export const projects = [
     detail: {
       id: "Mesin pancang dengan susunan balok pemberat berada di area kerja yang sudah dibuka.",
       en: "A piling machine with stacked counterweights stands on the cleared work area.",
-    },
-  },
-  {
-    id: 74,
-    category: "panel",
-    location: "Tangerang",
-    title: {
-      id: "Penyambungan dan Pengelasan Tiang Pancang",
-      en: "Joining and Welding Concrete Piles",
     },
   },
   {
@@ -592,34 +457,12 @@ export const projects = [
     },
   },
   {
-    id: 77,
-    category: "beton",
-    location: "Depok",
-    title: {
-      id: "Pengerukan dan Perataan Tanah dengan Excavator",
-      en: "Excavating and Grading Soil with an Excavator",
-    },
-  },
-  {
     id: 78,
     category: "panel",
     location: "Karawang",
     title: {
       id: "Produksi Tiang Pancang Beton di Workshop",
       en: "Producing Concrete Piles at the Workshop",
-    },
-  },
-  {
-    id: 79,
-    category: "panel",
-    location: "Kabupaten Serang, Banten",
-    title: {
-      id: "Pengangkutan Peralatan Pancang dengan Truk",
-      en: "Transporting Piling Equipment by Truck",
-    },
-    detail: {
-      id: "Truk membawa susunan balok pemberat dan peralatan proyek.",
-      en: "The truck carries stacked counterweights and project equipment.",
     },
   },
   {
@@ -664,19 +507,6 @@ export const projects = [
     title: {
       id: "Stok Pagar Panel Beton Precast di Tangerang",
       en: "Precast Concrete Fence Panel Stock in Tangerang",
-    },
-  },
-  {
-    id: 84,
-    category: "panel",
-    location: "Jakarta Timur",
-    title: {
-      id: "Persiapan Cetakan dan Tulangan Panel Pagar Beton",
-      en: "Preparing Moulds and Reinforcement for Concrete Fence Panels",
-    },
-    detail: {
-      id: "Rangka tulangan disusun di dalam cetakan sebelum panel dicor.",
-      en: "Reinforcement cages are arranged in the moulds before the panels are cast.",
     },
   },
   {
