@@ -5365,9 +5365,9 @@ export const articles = [
       {
     // Artikel: pembuatan jalan beton baru di Cilangkap
     slug: "pembuatan-jalan-beton-di-cilangkap",
-    date: { id: "20 November 2026", en: "November 20, 2026" },
-    dateISO: "2026-11-20",
-    modifiedDateISO: "2026-12-05",
+    date: { id: "11 Desember 2026", en: "December 11, 2026" },
+    dateISO: "2026-12-11",
+    modifiedDateISO: "2026-12-11",
     src: "/proyek/proyek-cilangkap-1.jpeg", // Thumbnail utama artikel
     category: { id: "Jalan Beton", en: "Concrete Road" },
     title: {

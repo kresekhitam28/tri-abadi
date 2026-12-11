@@ -626,4 +626,17 @@ export const projects = [
       en: "Pouring ready-mix concrete from a mixer truck, followed by surface levelling using a trowel machine.",
     },
   },
+    {
+    id: 96,
+    category: "paving",
+    location: "Cilangkap, Jakarta Timur",
+    title: {
+      id: "Pemasangan Paving Block dan Kanstin Jalan Masuk",
+      en: "Installing Pavers and Curbs for the Entrance Road",
+    },
+        detail: {
+      id: "Pemasangan paving block dan kanstin beton untuk jalur akses bangunan di area proyek Cilangkap.",
+      en: "Installation of paving blocks and concrete curbs for the building access road at the Cilangkap project site.",
+    },
+  },
 ].map((project) => ({ ...project, src: `/proyek/proyek-${project.id}.webp` }));
