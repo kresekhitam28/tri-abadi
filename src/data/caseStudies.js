@@ -1,3 +1,4 @@
+// src/data/caseStudies.js
 import { projects } from "./projects";
 
 export const caseStudies = [
@@ -13,8 +14,14 @@ export const caseStudies = [
     year: 2025,
     areaM2: 1200,
     photo: projects.find(({ id }) => id === 26),
-    title: { id: "Pengaspalan Akses & Area Bongkar Muat Pabrik di Cikupa", en: "Factory Access Road and Loading Area Paving in Cikupa" },
-    client: { id: "Perusahaan manufaktur di Kawasan Industri Cikupa", en: "Manufacturing company in the Cikupa industrial area" },
+    title: {
+      id: "Pengaspalan Akses & Area Bongkar Muat Pabrik di Cikupa",
+      en: "Factory Access Road and Loading Area Paving in Cikupa",
+    },
+    client: {
+      id: "Perusahaan manufaktur di Kawasan Industri Cikupa",
+      en: "Manufacturing company in the Cikupa industrial area",
+    },
     summary: {
       id: "Rekonstruksi akses dan area bongkar muat sekitar 1.200 m² di Cikupa, Tangerang. Tim membagi pekerjaan menjadi dua zona malam agar distribusi pabrik tetap berjalan.",
       en: "Reconstruction of about 1,200 m² of factory access and loading areas in Cikupa, Tangerang. Work was split into two nighttime zones to keep factory distribution running.",
@@ -36,7 +43,10 @@ export const caseStudies = [
       en: "The access road was even and free of standing water, accommodated daily logistics trucks, and was handed over on the factory’s schedule. Distribution continued during the work.",
     },
     area: {
-      title: { id: "Jasa Pengaspalan Tangerang & Kawasan Industri Cikupa", en: "Asphalt Paving in Tangerang and Industrial Cikupa" },
+      title: {
+        id: "Jasa Pengaspalan Tangerang & Kawasan Industri Cikupa",
+        en: "Asphalt Paving in Tangerang and Industrial Cikupa",
+      },
       location: "Tangerang / Cikupa",
       summary: {
         id: "Survei pengaspalan akses pabrik, pergudangan, dan area bongkar muat di Tangerang dan Cikupa. Rencanakan pekerjaan dari arus truk, kondisi pondasi, dan jadwal operasional lokasi.",
@@ -44,14 +54,20 @@ export const caseStudies = [
       },
       guide: [
         {
-          title: { id: "Rute truk dan tahapan pekerjaan", en: "Truck routes and work phases" },
+          title: {
+            id: "Rute truk dan tahapan pekerjaan",
+            en: "Truck routes and work phases",
+          },
           text: {
             id: "Petakan pintu masuk, titik putar kontainer, jalur forklift, dan akses bongkar muat yang harus tetap terbuka. Tentukan bersama pengelola zona yang bisa ditutup dan jadwal malam atau antarshift yang tersedia.",
             en: "Map entrances, container truck turning points, forklift routes, and loading bays that must remain open. Agree on closure zones and available night or between-shift work windows with site management.",
           },
         },
         {
-          title: { id: "Pondasi, drainase, dan ketebalan", en: "Base, drainage, and pavement thickness" },
+          title: {
+            id: "Pondasi, drainase, dan ketebalan",
+            en: "Base, drainage, and pavement thickness",
+          },
           text: {
             id: "Survei memeriksa kondisi aspal dan pondasi, titik genangan, serta jenis dan beban kendaraan. Data ini membantu menentukan bagian yang bisa dioverlay dan bagian yang perlu dibangun ulang, termasuk ketebalan lapisannya.",
             en: "The survey checks the existing asphalt and base, standing-water points, and vehicle types and loads. This helps determine which sections can be resurfaced, which need rebuilding, and the required layer thicknesses.",
@@ -76,8 +92,14 @@ export const caseStudies = [
     year: 2025,
     areaM2: 850,
     photo: projects.find(({ id }) => id === 64),
-    title: { id: "Pengecoran & Finishing Lantai Gudang di Cikarang", en: "Warehouse Floor Casting and Finishing in Cikarang" },
-    client: { id: "Fasilitas pergudangan dan logistik di Kawasan Industri Cikarang", en: "Warehousing and logistics facility in the Cikarang industrial area" },
+    title: {
+      id: "Pengecoran & Finishing Lantai Gudang di Cikarang",
+      en: "Warehouse Floor Casting and Finishing in Cikarang",
+    },
+    client: {
+      id: "Fasilitas pergudangan dan logistik di Kawasan Industri Cikarang",
+      en: "Warehousing and logistics facility in the Cikarang industrial area",
+    },
     summary: {
       id: "Pengecoran dan finishing sekitar 850 m² lantai gudang di Cikarang, Bekasi, menggunakan beton K-300, wiremesh M8, dan finishing untuk jalur forklift.",
       en: "Casting and finishing about 850 m² of warehouse flooring in Cikarang, Bekasi, using K-300 concrete, M8 wire mesh, and a finish suited to forklift routes.",
@@ -99,7 +121,10 @@ export const caseStudies = [
       en: "The floor was compact, dust-free, and even along forklift routes. The area was ready for use by the client's target date.",
     },
     area: {
-      title: { id: "Jasa Cor Beton & Lantai Industri Bekasi–Cikarang", en: "Concrete Pouring and Industrial Flooring in Bekasi and Cikarang" },
+      title: {
+        id: "Jasa Cor Beton & Lantai Industri Bekasi–Cikarang",
+        en: "Concrete Pouring and Industrial Flooring in Bekasi and Cikarang",
+      },
       location: "Bekasi / Cikarang",
       summary: {
         id: "Survei pengecoran lantai gudang, jalan industri, dan loading dock di Bekasi dan Cikarang. Bahas kebutuhan lantai, akses mixer, dan lingkup finishing sebelum meminta penawaran.",
@@ -107,14 +132,20 @@ export const caseStudies = [
       },
       guide: [
         {
-          title: { id: "Mutu beton dan kebutuhan permukaan", en: "Concrete grade and surface requirements" },
+          title: {
+            id: "Mutu beton dan kebutuhan permukaan",
+            en: "Concrete grade and surface requirements",
+          },
           text: {
             id: "Diskusikan pilihan mutu K-250 hingga K-350 berdasarkan fungsi lantai, beban forklift, dan spesifikasi proyek. Tentukan kebutuhan kerataan, floor hardener, serta tata letak cutting joint sebelum pengecoran.",
             en: "Discuss grades from K-250 to K-350 based on the floor's use, forklift loads, and project specifications. Establish flatness, floor-hardener, and control-joint requirements before pouring.",
           },
         },
         {
-          title: { id: "Akses mixer dan penempatan pompa", en: "Mixer access and pump positioning" },
+          title: {
+            id: "Akses mixer dan penempatan pompa",
+            en: "Mixer access and pump positioning",
+          },
           text: {
             id: "Periksa lebar jalur masuk, tinggi portal, ruang putar truk, dan jarak dari titik bongkar ke area cor. Hasil survei membantu memilih mixer standar atau minimix serta menentukan apakah pompa dibutuhkan.",
             en: "Check the entrance width, gate clearance, truck turning space, and distance from the discharge point to the pour. The survey helps select a standard mixer or Minimix and determine whether a pump is needed.",
@@ -124,6 +155,84 @@ export const caseStudies = [
       survey: {
         id: "Untuk survei, siapkan luas atau volume, fungsi lantai, kebutuhan finishing, foto akses armada, dan jadwal pengecoran yang diinginkan.",
         en: "For a survey, share the area or volume, floor use, finishing requirements, vehicle-access photos, and preferred pouring schedule.",
+      },
+    },
+  },
+  {
+    slug: "pembangunan-gedung-dan-jalan-beton-cilangkap-jakarta-timur",
+    path: "/proyek/pembangunan-gedung-dan-jalan-beton-cilangkap-jakarta-timur",
+    servicePath: "/layanan/infrastruktur/cor-beton-ready-mix",
+    areaPath: "/layanan/infrastruktur/cor-beton-ready-mix/jakarta-timur-cilangkap",
+    serviceName: "Jasa Konstruksi Bangunan & Cor Beton",
+    quoteRequest: "concreteSurvey",
+    location: "Cilangkap, Jakarta Timur",
+    areaServed: ["Jakarta Timur", "Cipayung", "Cilangkap"],
+    year: 2026,
+    areaM2: 1500,
+    photo: projects.find(({ id }) => id === 99),
+    title: {
+      id: "Pembangunan Bangunan & Akses Jalan Beton di Cilangkap, Jakarta Timur",
+      en: "Building and Concrete Access Road Construction in Cilangkap, East Jakarta",
+    },
+    client: {
+      id: "Pengembang fasilitas bangunan di Cilangkap, Cipayung",
+      en: "Facility developer in Cilangkap, Cipayung",
+    },
+    summary: {
+      id: "Pekerjaan konstruksi bangunan dua lantai dengan dinding bata merah dan rangka atap baja, dilengkapi pembangunan jalan akses beton bertulang, saluran U-ditch, kanstin, serta pemasangan paving block di Cilangkap, Jakarta Timur.",
+      en: "Construction of a two-story building with red brick walls and steel roof framing, completed with a reinforced concrete access road, U-ditch drainage, curbs, and paving block installation in Cilangkap, East Jakarta.",
+    },
+    specifications: {
+      id: "Struktur rangka atap baja, dinding bata merah dengan bukaan jendela lengkung, jalan akses beton bertulang wiremesh, kanstin beton, saluran pracetak U-ditch, serta paving block area halaman.",
+      en: "Steel roof frame structure, red brick walls with arched window openings, wiremesh reinforced concrete access road, concrete curbs, precast U-ditch drainage, and courtyard paving blocks.",
+    },
+    challenge: {
+      id: "Area proyek berada di lahan bukaan tepi hutan dengan akses tanah berlumpur saat hujan, sementara material struktur bangunan dan infrastruktur jalan harus ditata agar mobilitas kerja tetap lancar.",
+      en: "The project site is on cleared land at a forest edge with muddy dirt access during rain, while structural and road infrastructure materials had to be staged to keep site mobility smooth.",
+    },
+    method: {
+      id: "Pekerjaan dilakukan bertahap mulai dari pematangan lahan, pengecoran jalan akses beton bertulang per segmen, pemasangan kanstin dan saluran U-ditch, konstruksi dinding serta atap bangunan, hingga pemasangan paving block.",
+      en: "Work was carried out in stages: land preparation, segmental casting of the reinforced concrete access road, curb and U-ditch installation, building wall and roof construction, through to paving block installation.",
+    },
+    outcome: {
+      id: "Struktur bangunan utama berdiri kokoh dengan dinding bata merah dan rangka atap baja terpasang, sementara jalan akses beton bertulang dan area paving siap menopang operasional lokasi.",
+      en: "The main building structure stands firmly with red brick walls and steel roof framing installed, while the reinforced concrete access road and paved area are ready to support site operations.",
+    },
+    area: {
+      title: {
+        id: "Jasa Konstruksi Bangunan & Cor Beton Jakarta Timur (Cilangkap–Cipayung)",
+        en: "Building Construction and Concrete Works in East Jakarta (Cilangkap–Cipayung)",
+      },
+      location: "Jakarta Timur / Cilangkap",
+      summary: {
+        id: "Survei pembangunan bangunan, jalan akses beton bertulang, drainase U-ditch, dan paving block di Cilangkap, Cipayung, dan sekitar Jakarta Timur. Rencanakan pekerjaan berdasarkan kondisi lahan dan kebutuhan struktur.",
+        en: "Site surveys for building construction, reinforced concrete access roads, U-ditch drainage, and paving blocks in Cilangkap, Cipayung, and surrounding East Jakarta. Plan based on site conditions and structural requirements.",
+      },
+      guide: [
+        {
+          title: {
+            id: "Struktur bangunan dan penataan material",
+            en: "Building structure and material staging",
+          },
+          text: {
+            id: "Tentukan kebutuhan pondasi, struktur rangka atap baja, serta bukaan dinding dan jendela. Penumpukan material seperti paving block, pipa beton, dan genteng perlu ditempatkan di area yang tidak mengganggu jalur kerja alat berat.",
+            en: "Define foundation needs, steel roof framing, and wall/window openings. Staging of materials such as paving blocks, concrete pipes, and roof tiles must be placed where it does not obstruct heavy equipment routes.",
+          },
+        },
+        {
+          title: {
+            id: "Akses kerja, drainase, dan pengerasan jalan",
+            en: "Site access, drainage, and road hardening",
+          },
+          text: {
+            id: "Periksa kondisi tanah dan saluran tepi untuk mencegah genangan saat hujan. Pengerasan jalan akses dengan beton bertulang wiremesh serta pemasangan kanstin membantu menjaga lintasan kendaraan proyek tetap stabil.",
+            en: "Check soil conditions and perimeter drainage to prevent waterlogging during rain. Hardening access roads with wiremesh reinforced concrete and installing curbs helps keep construction vehicle tracks stable.",
+          },
+        },
+      ],
+      survey: {
+        id: "Untuk survei, siapkan pin lokasi, perkiraan luas bangunan dan jalan, foto kondisi lahan/akses, serta kebutuhan material drainase dan paving.",
+        en: "For a survey, prepare the site pin, estimated building and road area, photos of land/access conditions, and requirements for drainage and paving materials.",
       },
     },
   },

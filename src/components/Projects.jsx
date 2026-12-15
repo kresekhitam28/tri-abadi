@@ -83,6 +83,7 @@ export default function Projects({ variants, thumbnails, caseStudies }) {
   const data = content[lang];
   const [activeFilter, setActiveFilter] = useState("all");
   const [selectedIndex, setSelectedIndex] = useState(null);
+  const [showAllStudies, setShowAllStudies] = useState(false);
   const openerRef = useRef(null);
 
   const filtered = useMemo(
@@ -90,6 +91,13 @@ export default function Projects({ variants, thumbnails, caseStudies }) {
     [activeFilter],
   );
   const waHref = `https://wa.me/6282258089367?text=${encodeURIComponent(data.waMessage)}`;
+
+  const allStudies = caseStudies ?? [];
+  const INITIAL_STUDY_COUNT = 2;
+  const visibleStudies = showAllStudies
+    ? allStudies
+    : allStudies.slice(0, INITIAL_STUDY_COUNT);
+  const hasMoreStudies = allStudies.length > INITIAL_STUDY_COUNT;
 
   function selectFilter(category) {
     setActiveFilter(category);
@@ -110,11 +118,37 @@ export default function Projects({ variants, thumbnails, caseStudies }) {
         </header>
 
         <section aria-labelledby="portfolio-case-studies" className="mx-auto mt-6 max-w-4xl">
-          <h2 id="portfolio-case-studies" className="text-lg font-semibold text-slate-950">{lang === "en" ? "Project case studies" : "Studi Kasus Proyek"}</h2>
-          <ul className="mt-3 grid gap-2 sm:grid-cols-2">
-            {caseStudies.map((study) => (
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 id="portfolio-case-studies" className="text-lg font-semibold text-slate-950">
+              {lang === "en" ? "Project case studies" : "Studi Kasus Proyek"}
+            </h2>
+
+            {hasMoreStudies && (
+              <button
+                type="button"
+                aria-expanded={showAllStudies}
+                aria-controls="portfolio-case-studies-list"
+                onClick={() => setShowAllStudies((prev) => !prev)}
+                className="inline-flex min-h-9 cursor-pointer items-center rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-blue-800 transition-colors hover:border-blue-400 hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 sm:text-sm"
+              >
+                {showAllStudies
+                  ? lang === "en"
+                    ? "Show less"
+                    : "Tampilkan Lebih Sedikit"
+                  : lang === "en"
+                    ? `View all case studies (${allStudies.length})`
+                    : `Lihat Semua Studi Kasus (${allStudies.length})`}
+              </button>
+            )}
+          </div>
+
+          <ul id="portfolio-case-studies-list" className="mt-3 grid gap-2 sm:grid-cols-2">
+            {visibleStudies.map((study) => (
               <li key={study.slug}>
-                <Link href={study.path} className="inline-flex h-full min-h-11 w-full items-center rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-blue-800 hover:underline">
+                <Link
+                  href={study.path}
+                  className="inline-flex h-full min-h-11 w-full items-center rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-blue-800 hover:border-blue-400 hover:underline"
+                >
                   {study.title[lang]}
                 </Link>
               </li>
