@@ -9,7 +9,7 @@ const copy = {
   },
 };
 
-export default function ServiceQuoteHero({ lang, quoteHref, title, subtitle, description, priceNote, pricesId, pricesLabel }) {
+export default function ServiceQuoteHero({ lang, quoteHref, title, subtitle, description, priceNote, pricesId, pricesLabel, estimateHint, ctaId }) {
   const t = copy[lang];
 
   return (
@@ -25,9 +25,12 @@ export default function ServiceQuoteHero({ lang, quoteHref, title, subtitle, des
           {description}
         </p>
         {priceNote && <p className="mt-4 text-sm font-semibold text-blue-800 sm:text-base">{priceNote}</p>}
+        {estimateHint && <p className="mx-auto mt-3 max-w-xl text-pretty text-sm font-medium leading-relaxed text-slate-800">{estimateHint}</p>}
         <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
           <a
             href={quoteHref}
+            data-cta-id={ctaId}
+            data-cta-position={ctaId ? "hero" : undefined}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-12 items-center justify-center rounded-lg bg-blue-700 px-5 py-3 text-sm font-semibold text-white transition-colors duration-150 hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 active:bg-blue-900"

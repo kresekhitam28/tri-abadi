@@ -3,13 +3,30 @@
 
 import { useEffect } from "react";
 
-export function trackWhatsApp() {
-  (window.dataLayer ??= []).push({ event: "klik_whatsapp" });
+const asphaltPath = "/layanan/infrastruktur/pengaspalan";
+
+export function trackWhatsApp(link) {
+  const isAsphalt = window.location.pathname.replace(/\/$/, "") === asphaltPath;
+  const cta = isAsphalt ? link?.dataset : undefined;
+  try {
+    // Clear prior CTA values on subsequent clicks in the same GTM session.
+    (window.dataLayer ??= []).push({
+      event: "klik_whatsapp",
+      source_page_path: isAsphalt ? asphaltPath : undefined,
+      cta_position: cta?.ctaPosition,
+      cta_id: cta?.ctaId,
+      service_type: isAsphalt ? "aspal" : undefined,
+      package_id: cta?.packageId,
+    });
+  } catch {
+    // Analytics must never interrupt a native link or the contact form.
+  }
 }
 
 export default function WATracker() {
   useEffect(() => {
-    function trackDestination({ hostname, pathname, search }) {
+    function trackDestination(link) {
+      const { hostname, pathname, search } = link;
       const phone = hostname === "wa.me" ? pathname.slice(1)
         : hostname === "api.whatsapp.com" ? new URLSearchParams(search).get("phone")
         : null;
@@ -17,7 +34,7 @@ export default function WATracker() {
       // Share links to wa.me have no recipient.
       if (!phone || !/^\+?\d{8,15}\/?$/.test(phone)) return;
 
-      trackWhatsApp();
+      trackWhatsApp(link);
     }
 
     function handleClick(event) {

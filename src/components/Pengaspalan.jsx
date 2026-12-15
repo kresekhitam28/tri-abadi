@@ -262,7 +262,8 @@ const content = {
   id: {
     heroTitle: "Jasa Pengaspalan Jalan & Aspal Hotmix",
     heroSubtitle: "Untuk jalan pabrik, gudang, kawasan industri, dan area parkir di Jabodetabek, Banten & Jawa Barat.",
-    heroDesc: `Jasa pengaspalan hotmix di Jabodetabek mencakup overlay, tambal sulam, pengaspalan penetrasi, dan konstruksi jalan baru. Overlay permukaan aspal yang masih layak dimulai dari ${formatAsphaltPrice(asphaltPackagePrices.A)}/m², mencakup pembersihan permukaan, penyemprotan emulsi, penghamparan hotmix, dan pemadatan. Estimasi akhir mengikuti hasil survei lokasi.`,
+    heroDesc: `Kami melayani pelapisan ulang (overlay), tambal sulam, pengaspalan penetrasi, dan konstruksi jalan baru. Overlay mulai ${formatAsphaltPrice(asphaltPackagePrices.A)}/m² untuk permukaan aspal yang masih layak. Estimasi akhir mengikuti hasil survei lokasi.`,
+    estimateHint: "Untuk meminta estimasi, kirim lokasi, perkiraan luas, jenis pekerjaan, dan target mulai lewat WhatsApp.",
     faqPriceQuestion: "Berapa biaya pengaspalan hotmix per meter persegi?",
     faqPriceAnswer: "Harga bergantung pada jenis pekerjaan, luas area, ketebalan aspal, dan kondisi lokasi. Lihat kisaran berdasarkan pekerjaan atau minta estimasi sesuai kebutuhan proyek Anda.",
     faqPriceLink: "Lihat kisaran biaya overlay, tambal sulam, dan pengaspalan baru",
@@ -330,7 +331,8 @@ const content = {
   en: {
     heroTitle: "Hotmix Asphalt Paving Services",
     heroSubtitle: "For factory roads, warehouses, industrial estates, and parking areas in Greater Jakarta, Banten & West Java.",
-    heroDesc: `Our paving services in Greater Jakarta include hotmix resurfacing, patching, penetration paving, and new road construction. Resurfacing suitable existing asphalt starts at ${formatAsphaltPrice(asphaltPackagePrices.A, "en")}/m² and includes surface cleaning, emulsion application, hotmix placement, and compaction. The final estimate follows a site survey.`,
+    heroDesc: `We offer asphalt overlays, patching, penetration paving, and new road construction. Overlays start at ${formatAsphaltPrice(asphaltPackagePrices.A, "en")}/m² for existing asphalt in suitable condition. The final estimate follows a site survey.`,
+    estimateHint: "For a quote, send the location, approximate area, type of work, and preferred start date on WhatsApp.",
     faqPriceQuestion: "How much does hotmix asphalt paving cost per square meter?",
     faqPriceAnswer: "Your quote depends on the type of work, area, asphalt thickness, and site conditions. Compare the estimates by type of work or request a quote for your project.",
     faqPriceLink: "View cost ranges for resurfacing, patching, and new paving",
@@ -600,6 +602,8 @@ export default function Pengaspalan({ project }) {
         title={data.heroTitle}
         subtitle={data.heroSubtitle}
         description={data.heroDesc}
+        estimateHint={data.estimateHint}
+        ctaId="aspal_hero_estimate"
         pricesId="paket-harga-aspal"
       />
 
@@ -625,6 +629,8 @@ export default function Pengaspalan({ project }) {
             <div className="mt-6 sm:mt-8 text-center">
               <a
                 href={waHref}
+                data-cta-id="aspal_pricing_estimate"
+                data-cta-position="estimate_after_pricing"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3.5 min-h-[48px] rounded-xl bg-emerald-700 text-white hover:bg-emerald-800 font-bold text-xs sm:text-sm uppercase tracking-[0.12em] shadow-md shadow-[#25D366]/20 hover:-translate-y-0.5 transition-all duration-200"
@@ -646,6 +652,9 @@ export default function Pengaspalan({ project }) {
           <div className="mb-12 grid gap-4 md:grid-cols-2 md:gap-6 lg:mb-16">
             <div className="rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
               <h2 className="text-lg font-semibold tracking-tight text-slate-950 sm:text-xl">{data.servicesTitle}</h2>
+              <Link href="/blog/overlay-aspal-vs-tambal-sulam" className="inline-flex min-h-11 items-center text-sm font-semibold text-blue-800 underline underline-offset-4">
+                {lang === "en" ? "When to choose an overlay or patching" : "Kapan memilih overlay atau tambal sulam?"}
+              </Link>
               <dl className="mt-2 divide-y divide-slate-100">
                 {data.workTypes.map(({ title, description }) => (
                   <div key={title} className="py-3 last:pb-0">
@@ -958,7 +967,7 @@ export default function Pengaspalan({ project }) {
             <Link href={localStudy.path} className="mr-4 inline-flex min-h-11 items-center text-sm font-semibold text-blue-800 underline">
               {localStudy.title[lang]}
             </Link>
-            <a href={surveyHref} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-blue-800 underline">
+            <a href={surveyHref} data-cta-id="aspal_project_survey" data-cta-position="project_proof" target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-blue-800 underline">
               {lang === "en" ? "Request a site survey for a similar project" : "Minta survei lokasi untuk proyek serupa"}
             </a>
           </section>
@@ -982,6 +991,8 @@ export default function Pengaspalan({ project }) {
                 </h3>
                 <a
                   href={waHref}
+                  data-cta-id="aspal_bottom_estimate"
+                  data-cta-position="bottom"
                   target="_blank"
                   rel="noreferrer"
                   aria-label={data.ctaBtn}

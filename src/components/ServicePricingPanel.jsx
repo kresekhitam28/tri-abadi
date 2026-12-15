@@ -271,7 +271,18 @@ function PackageTable({ lang, label }) {
                 <th scope="row" className="p-3 text-slate-950">
                   {en ? "Package" : "Paket"} {code}
                   <span className="mt-1 block font-medium">{code === "D" ? (en ? "Full construction / new road" : "Konstruksi penuh / jalan baru") : pick(tag, lang)}</span>
-                  <a href={packageQuoteHref(category, lang, price)} target="_blank" rel="noreferrer" className="mt-2 inline-flex min-h-11 items-center text-blue-800 underline focus-visible:outline-2">{label}</a>
+                  <a
+                    href={packageQuoteHref(category, lang, price)}
+                    data-cta-id={`aspal_package_${code.toLowerCase()}_estimate`}
+                    data-cta-position={`package_${code.toLowerCase()}`}
+                    data-package-id={code}
+                    aria-label={`${label} · ${en ? "Package" : "Paket"} ${code}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-2 inline-flex min-h-11 items-center text-blue-800 underline focus-visible:outline-2"
+                  >
+                    {label}
+                  </a>
                 </th>
                 <td className="p-3">{pick(suitableConditions[code], lang)}</td>
                 <td className="p-3"><ul className="list-disc space-y-1 pl-4">{items.map((item) => <li key={item.id}>{pick(item, lang)}</li>)}</ul></td>

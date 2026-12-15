@@ -32,6 +32,8 @@ export default function FloatingWA({ inline = false }) {
       target="_blank"
       rel="noreferrer"
       aria-label={t.aria}
+      data-cta-id="floating_whatsapp"
+      data-cta-position="floating"
       className={inline
         ? "group mx-auto flex min-h-11 w-fit items-center gap-2 rounded-full border border-slate-200 bg-white py-1 pr-3 pl-1 text-sm font-semibold text-slate-800 hover:border-green-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 sm:hidden"
         : `fixed right-3 z-[60] group flex items-center gap-3 rounded-full focus-visible:outline-none sm:right-6 ${blogListing ? "max-sm:hidden" : ""}`}
