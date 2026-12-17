@@ -159,7 +159,6 @@ const Accordion = memo(function Accordion({
 
 // ─────────────────────────────────────────────
 // DATA BILINGUAL
-// (subtitle H1 TIDAK diubah · typo "Pengoprasian" → "Pengoperasian" diperbaiki)
 // ─────────────────────────────────────────────
 const data = {
   id: {
@@ -167,6 +166,7 @@ const data = {
     subtitle: "Menyewakan Dozer Jabodetabek",
     thumbImage: "/proyek/proyek-46.webp",
     sectionWhat: "Mengenal Dozer",
+    highlightsHeading: "Keunggulan Layanan",
 
     intro: [
       "Dozer atau bulldozer adalah alat berat beroda rantai (crawler) yang dilengkapi blade di bagian depan, berfungsi utama untuk mendorong, menggusur, meratakan, dan memindahkan material tanah dalam jumlah besar.",
@@ -190,7 +190,6 @@ const data = {
     ],
 
     sectionTips: "Tips Pengoperasian Dozer",
-    // ✅ FIX: "Pengoprasian" → "Pengoperasian"
     tipsSectionTitle1: "Tips Pengoperasian ",
     tipsSectionTitle2: "Dozer",
     tipsSectionTitle3: " Untuk Konstruksi",
@@ -204,7 +203,7 @@ const data = {
 
     accordionItems: [
       {
-        title: "Slot Dizing",
+        title: "Slot Dozing",
         paragraphs: [
           "Slot dozing adalah teknik mendorong material dengan cara membuat 'parit kerja' (slot) selebar blade, sehingga material yang didorong tidak tumpah ke samping dan volume dorongan menjadi jauh lebih besar.",
           "Teknik ini sangat efektif digunakan pada pekerjaan penggusuran besar, seperti cut and fill, penimbunan lahan, atau pemindahan overburden di area tambang.",
@@ -300,6 +299,7 @@ const data = {
     subtitle: "Dozer Rental in Jabodetabek",
     thumbImage: "/proyek/proyek-46.webp",
     sectionWhat: "About Dozer",
+    highlightsHeading: "Service Highlights",
 
     intro: [
       "A dozer (bulldozer) is a crawler-type heavy equipment equipped with a front blade, primarily used to push, bulldoze, level, and move large volumes of soil material.",
@@ -525,7 +525,8 @@ export default function Dozer() {
           </div>
         </Reveal>
 
-        {/* ═══ 3. HIGHLIGHT STRIP (h2 → h3 untuk semantik) ═══ */}
+        {/* ═══ 3. HIGHLIGHT STRIP ═══ */}
+        <h2 className="sr-only">{d.highlightsHeading}</h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 mb-12 sm:mb-16">
           {d.highlights.map((h, i) => {
             const Icon = highlightIcons[i];
@@ -538,7 +539,6 @@ export default function Dozer() {
                                   flex items-center justify-center mb-3">
                     <Icon className="w-5 h-5" />
                   </div>
-                  {/* ✅ FIX: h2 → h3 */}
                   <h3 className="text-sm font-bold text-slate-900 mb-1.5">
                     {h.title}
                   </h3>
@@ -573,7 +573,7 @@ export default function Dozer() {
           </div>
         </Reveal>
 
-        {/* ✅ 4b. TIPS INTRO CALLOUT — heading duplikat dihapus */}
+        {/* 4b. TIPS INTRO CALLOUT */}
         <Reveal y={24}>
           <div className="relative rounded-2xl bg-slate-50 border border-slate-200 p-5 sm:p-7 mb-8 sm:mb-10 overflow-hidden">
             <span
@@ -650,7 +650,7 @@ export default function Dozer() {
             <a
               href={d.serviceCallout.linkUrl}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 text-[#1e88e5]
                          font-semibold text-sm
                          hover:gap-3 transition-all duration-200"
@@ -695,7 +695,7 @@ export default function Dozer() {
               <a
                 href={`https://wa.me/6282258089367?text=${encodeURIComponent(d.ctaWaText)}`}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="inline-flex min-h-12 items-center justify-center gap-2.5
                            px-7 sm:px-9 py-4 rounded-xl
                            bg-emerald-700 hover:bg-emerald-600

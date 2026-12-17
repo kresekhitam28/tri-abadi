@@ -10,7 +10,9 @@ import ProjectLightbox, { IconWhatsApp } from "./ProjectLightbox";
 
 const featuredIds = [26, 30, 1];
 const orderedProjects = [
-  ...featuredIds.map((id) => projects.find((project) => project.id === id)),
+  ...featuredIds
+    .map((id) => projects.find((project) => project.id === id))
+    .filter(Boolean),
   ...projects.filter((project) => !featuredIds.includes(project.id)),
 ];
 
@@ -78,21 +80,24 @@ function IconArrowRight({ className = "w-4 h-4" }) {
   );
 }
 
-export default function Projects({ variants, thumbnails, caseStudies }) {
+export default function Projects({ variants, thumbnails, caseStudies = [] }) {
   const { lang } = useLang();
-  const data = content[lang];
+  const data = content[lang] || content.id;
   const [activeFilter, setActiveFilter] = useState("all");
   const [selectedIndex, setSelectedIndex] = useState(null);
   const [showAllStudies, setShowAllStudies] = useState(false);
   const openerRef = useRef(null);
 
   const filtered = useMemo(
-    () => activeFilter === "all" ? orderedProjects : orderedProjects.filter((project) => project.category === activeFilter),
+    () =>
+      activeFilter === "all"
+        ? orderedProjects
+        : orderedProjects.filter((project) => project.category === activeFilter),
     [activeFilter],
   );
   const waHref = `https://wa.me/6282258089367?text=${encodeURIComponent(data.waMessage)}`;
 
-  const allStudies = caseStudies ?? [];
+  const allStudies = Array.isArray(caseStudies) ? caseStudies : [];
   const INITIAL_STUDY_COUNT = 2;
   const visibleStudies = showAllStudies
     ? allStudies
@@ -105,7 +110,7 @@ export default function Projects({ variants, thumbnails, caseStudies }) {
   }
 
   return (
-    <section className="bg-slate-50 pb-16 pt-21 sm:pb-20 sm:pt-24 lg:pt-28">
+    <section className="bg-slate-50 pb-16 pt-[84px] sm:pb-20 sm:pt-24 lg:pt-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <header className="mx-auto max-w-3xl text-center">
           <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.18em] text-blue-700 sm:text-xs">
@@ -114,49 +119,57 @@ export default function Projects({ variants, thumbnails, caseStudies }) {
           <h1 className="mt-1.5 text-balance text-3xl font-semibold leading-tight tracking-tight text-slate-950 sm:text-5xl">
             {data.title}
           </h1>
-          <p className="mx-auto mt-3 max-w-2xl text-pretty text-sm leading-relaxed text-slate-600 sm:text-base">{data.subtitle}</p>
+          <p className="mx-auto mt-3 max-w-2xl text-pretty text-sm leading-relaxed text-slate-600 sm:text-base">
+            {data.subtitle}
+          </p>
         </header>
 
-        <section aria-labelledby="portfolio-case-studies" className="mx-auto mt-6 max-w-4xl">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <h2 id="portfolio-case-studies" className="text-lg font-semibold text-slate-950">
-              {lang === "en" ? "Project case studies" : "Studi Kasus Proyek"}
-            </h2>
+        {allStudies.length > 0 && (
+          <section aria-labelledby="portfolio-case-studies" className="mx-auto mt-6 max-w-4xl">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 id="portfolio-case-studies" className="text-lg font-semibold text-slate-950">
+                {lang === "en" ? "Project case studies" : "Studi Kasus Proyek"}
+              </h2>
 
-            {hasMoreStudies && (
-              <button
-                type="button"
-                aria-expanded={showAllStudies}
-                aria-controls="portfolio-case-studies-list"
-                onClick={() => setShowAllStudies((prev) => !prev)}
-                className="inline-flex min-h-9 cursor-pointer items-center rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-blue-800 transition-colors hover:border-blue-400 hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 sm:text-sm"
-              >
-                {showAllStudies
-                  ? lang === "en"
-                    ? "Show less"
-                    : "Tampilkan Lebih Sedikit"
-                  : lang === "en"
-                    ? `View all case studies (${allStudies.length})`
-                    : `Lihat Semua Studi Kasus (${allStudies.length})`}
-              </button>
-            )}
-          </div>
-
-          <ul id="portfolio-case-studies-list" className="mt-3 grid gap-2 sm:grid-cols-2">
-            {visibleStudies.map((study) => (
-              <li key={study.slug}>
-                <Link
-                  href={study.path}
-                  className="inline-flex h-full min-h-11 w-full items-center rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-blue-800 hover:border-blue-400 hover:underline"
+              {hasMoreStudies && (
+                <button
+                  type="button"
+                  aria-expanded={showAllStudies}
+                  aria-controls="portfolio-case-studies-list"
+                  onClick={() => setShowAllStudies((prev) => !prev)}
+                  className="inline-flex min-h-9 cursor-pointer items-center rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-blue-800 transition-colors hover:border-blue-400 hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 sm:text-sm"
                 >
-                  {study.title[lang]}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
+                  {showAllStudies
+                    ? lang === "en"
+                      ? "Show less"
+                      : "Tampilkan Lebih Sedikit"
+                    : lang === "en"
+                      ? `View all case studies (${allStudies.length})`
+                      : `Lihat Semua Studi Kasus (${allStudies.length})`}
+                </button>
+              )}
+            </div>
 
-        <div role="group" aria-label={data.filterLabel} className="my-5 grid grid-cols-6 gap-1.5 sm:my-9 sm:flex sm:flex-wrap sm:justify-center sm:gap-2">
+            <ul id="portfolio-case-studies-list" className="mt-3 grid gap-2 sm:grid-cols-2">
+              {visibleStudies.map((study) => (
+                <li key={study.slug}>
+                  <Link
+                    href={study.path}
+                    className="inline-flex h-full min-h-11 w-full items-center rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-blue-800 hover:border-blue-400 hover:underline"
+                  >
+                    {study.title?.[lang] || study.title?.id || study.title?.en || ""}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        <div
+          role="group"
+          aria-label={data.filterLabel}
+          className="my-5 grid grid-cols-6 gap-1.5 sm:my-9 sm:flex sm:flex-wrap sm:justify-center sm:gap-2"
+        >
           {data.filters.map((filter) => (
             <button
               key={filter.id}
@@ -165,9 +178,11 @@ export default function Projects({ variants, thumbnails, caseStudies }) {
               onClick={() => selectFilter(filter.id)}
               className={`min-h-11 cursor-pointer rounded-full border px-1.5 py-1.5 text-xs font-semibold leading-tight transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 sm:px-4 sm:py-2 sm:text-sm ${
                 filter.id === "all" || filter.id === "aspal" ? "col-span-3" : "col-span-2"
-              } ${activeFilter === filter.id
-                ? "border-blue-700 bg-blue-700 text-white"
-                : "border-slate-200 bg-white text-slate-700 hover:border-blue-400 hover:text-blue-700"}`}
+              } ${
+                activeFilter === filter.id
+                  ? "border-blue-700 bg-blue-700 text-white"
+                  : "border-slate-200 bg-white text-slate-700 hover:border-blue-400 hover:text-blue-700"
+              }`}
             >
               {filter.label}
             </button>

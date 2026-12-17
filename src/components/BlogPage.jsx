@@ -15,6 +15,7 @@ const content = {
     empty: "Belum ada artikel.",
     emptySearch: "Artikel tidak ditemukan.",
     searchPlaceholder: "Cari artikel...",
+    clearSearch: "Hapus pencarian",
     pageLabel: "Halaman",
     navigationLabel: "Navigasi halaman artikel",
     breaking: "Terkini",
@@ -37,6 +38,7 @@ const content = {
     empty: "No articles found yet.",
     emptySearch: "No articles found.",
     searchPlaceholder: "Search articles...",
+    clearSearch: "Clear search",
     pageLabel: "Page",
     navigationLabel: "Article pages",
     breaking: "Latest",
@@ -72,11 +74,11 @@ function formatDate(item, lang) {
   return "";
 }
 
-function formatRelative(item, lang, data) {
-  if (!item?.dateISO) return formatDate(item, lang);
+function formatRelative(item, lang, data, now) {
+  if (!now || !item?.dateISO) return formatDate(item, lang);
   const d = new Date(item.dateISO);
   if (Number.isNaN(d.getTime())) return formatDate(item, lang);
-  const diffMin = Math.floor((Date.now() - d.getTime()) / 60000);
+  const diffMin = Math.floor((now - d.getTime()) / 60000);
   const diffHour = Math.floor(diffMin / 60);
   const diffDay = Math.floor(diffHour / 24);
 
@@ -96,10 +98,16 @@ function imageOf(item) {
 export default function Blog({ items = [], allItems = null, page = 1, pageLinks = [] }) {
   const { lang } = useLang();
   const data = content[lang] || content.id;
-  
+
   const [rawSearchQuery, setRawSearchQuery] = useState("");
-  const [searchQuery, setSearchQuery] = useState(""); // State yang di-debounce
+  const [searchQuery, setSearchQuery] = useState("");
   const [isTickerPaused, setIsTickerPaused] = useState(false);
+  const [now, setNow] = useState(null);
+
+  // Hindari hydration mismatch saat menghitung waktu relatif
+  useEffect(() => {
+    setNow(Date.now());
+  }, []);
 
   // Efek Debounce: Menunda update searchQuery selama 300ms setelah user berhenti mengetik
   useEffect(() => {
@@ -163,9 +171,9 @@ export default function Blog({ items = [], allItems = null, page = 1, pageLinks 
                   <span className="size-1.5 animate-pulse rounded-full bg-white" />
                   {data.breaking}
                 </span>
-                
+
                 {/* Area Ticker: Pause on Hover & Keyboard Focus */}
-                <div 
+                <div
                   className="relative flex-1 overflow-hidden"
                   onMouseEnter={() => setIsTickerPaused(true)}
                   onMouseLeave={() => setIsTickerPaused(false)}
@@ -174,9 +182,9 @@ export default function Blog({ items = [], allItems = null, page = 1, pageLinks 
                 >
                   <div
                     className="tam-ticker-track flex w-max gap-8 whitespace-nowrap"
-                    style={{ 
+                    style={{
                       animation: "tam-ticker 40s linear infinite",
-                      animationPlayState: isTickerPaused ? "paused" : "running"
+                      animationPlayState: isTickerPaused ? "paused" : "running",
                     }}
                   >
                     {[...tickerItems, ...tickerItems].map((item, i) => (
@@ -212,15 +220,15 @@ export default function Blog({ items = [], allItems = null, page = 1, pageLinks 
                 <span className="text-slate-400"> — {data.pageLabel} {page}</span>
               )}
             </h1>
-            
+
             {/* Deskripsi dan Search Bar */}
             <div className="mt-4 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
               <p className="max-w-2xl text-sm sm:text-base text-slate-600 leading-relaxed">
                 {data.description}
               </p>
-              
+
               <div className="relative w-full sm:w-[300px] shrink-0">
-                <svg className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <svg className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
                 </svg>
                 <input
@@ -233,11 +241,12 @@ export default function Blog({ items = [], allItems = null, page = 1, pageLinks 
                 {/* Tombol Clear Pencarian */}
                 {rawSearchQuery && (
                   <button
+                    type="button"
                     onClick={() => setRawSearchQuery("")}
-                    className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 focus:outline-none"
-                    aria-label="Hapus pencarian"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1e88e5] rounded"
+                    aria-label={data.clearSearch}
                   >
-                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
                     </svg>
                   </button>
@@ -276,6 +285,7 @@ export default function Blog({ items = [], allItems = null, page = 1, pageLinks 
                         item={item}
                         lang={lang}
                         data={data}
+                        now={now}
                       />
                     ))}
                   </div>
@@ -308,7 +318,7 @@ export default function Blog({ items = [], allItems = null, page = 1, pageLinks 
                               {getLocalized(item.title, lang)}
                             </h3>
                             <div className="mt-1 text-[11px] text-slate-400">
-                              {formatRelative(item, lang, data)}
+                              {formatRelative(item, lang, data, now)}
                             </div>
                           </div>
                         </Link>
@@ -350,7 +360,7 @@ export default function Blog({ items = [], allItems = null, page = 1, pageLinks 
   );
 }
 
-function NewsRow({ item, lang, data }) {
+function NewsRow({ item, lang, data, now }) {
   return (
     <article className="group py-5 sm:py-6">
       <Link href={`/blog/${item.slug}`} className="flex gap-4 sm:gap-5">
@@ -375,7 +385,7 @@ function NewsRow({ item, lang, data }) {
           </p>
           <div className="mt-2 flex items-center gap-2 text-[11px] text-slate-400">
             <time dateTime={item.dateISO}>
-              {formatRelative(item, lang, data)}
+              {formatRelative(item, lang, data, now)}
             </time>
             <span>•</span>
             <span>{formatDate(item, lang)}</span>

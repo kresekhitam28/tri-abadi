@@ -120,9 +120,8 @@ const content = {
     callUs: "Telepon Kami",
     cityLine: "Jl. Al Hidayah RT.06 RW.02, Pondok Jaya, Pondok Aren, Tangerang Selatan",
     brandTagline: "KONTRAKTOR UMUM",
-    brandDesc:  "Perusahaan konstruksi berpengalaman di bidang pengaspalan jalan, paving block, dan infrastruktur. Melayani Jabodetabek, Banten, dan berbagai wilayah Indonesia.",
-    sectionLayanan: "Layanan",
-    sectionLayanan: "Layanan",
+    brandDesc:
+      "Perusahaan konstruksi berpengalaman di bidang pengaspalan jalan, paving block, dan infrastruktur. Melayani Jabodetabek, Banten, dan berbagai wilayah Indonesia.",
     sectionLayanan: "Layanan",
     sectionPerusahaan: "Perusahaan",
     sectionKontak: "Hubungi Kami",
@@ -172,8 +171,12 @@ const WEBSITE_CREDIT_URL = "https://spesialisaspal.com";
 function SectionHeading({ children, compactMobile = false }) {
   return (
     <div className={compactMobile ? "mb-2 sm:mb-5" : "mb-5"}>
-      <p className={`inline-block text-white font-bold uppercase tracking-[0.18em] pb-1.5 border-b-2 border-[#4da3ff] ${compactMobile ? "max-sm:leading-snug max-sm:tracking-[0.1em]" : ""}`}
-         style={{ fontSize: "clamp(0.7rem, 1.2vw, 0.75rem)" }}>
+      <p
+        className={`inline-block text-white font-bold uppercase tracking-[0.18em] pb-1.5 border-b-2 border-[#4da3ff] ${
+          compactMobile ? "max-sm:leading-snug max-sm:tracking-[0.1em]" : ""
+        }`}
+        style={{ fontSize: "clamp(0.7rem, 1.2vw, 0.75rem)" }}
+      >
         {children}
       </p>
     </div>
@@ -192,9 +195,7 @@ function ContactCard({ href, Icon, label, value, secondary }) {
       rel={isExternal ? "noopener noreferrer" : undefined}
       className="group flex items-start gap-3 sm:gap-4 p-4 sm:p-5 lg:p-6 rounded-xl sm:rounded-2xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.06] hover:border-[#1e88e5]/40 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4da3ff] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
     >
-      <span
-        className="shrink-0 w-10 h-10 sm:w-11 sm:h-11 rounded-lg sm:rounded-xl flex items-center justify-center bg-[#1e88e5]/15 text-[#4da3ff] group-hover:bg-[#1e88e5] group-hover:text-white transition-colors duration-200"
-      >
+      <span className="shrink-0 w-10 h-10 sm:w-11 sm:h-11 rounded-lg sm:rounded-xl flex items-center justify-center bg-[#1e88e5]/15 text-[#4da3ff] group-hover:bg-[#1e88e5] group-hover:text-white transition-colors duration-200">
         <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
       </span>
       <div className="min-w-0 flex-1">
@@ -234,8 +235,14 @@ function LinkColumn({ title, links, t, onNavigate, compactMobile = false }) {
               href={item.href}
               onClick={onNavigate}
               className={`rounded transition-colors hover:text-[#4da3ff] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4da3ff] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 ${
-                item.href === "/kontak" ? "inline-flex min-h-11 items-center border border-white/20 bg-white/5 px-3 font-semibold text-white" : "-my-1 inline-block py-1 text-slate-400"
-              } ${compactMobile ? "max-sm:my-0 max-sm:inline-flex max-sm:min-h-8 max-sm:items-center max-sm:py-0.5 max-sm:leading-snug" : ""}`}
+                item.href === "/kontak"
+                  ? "inline-flex min-h-11 items-center border border-white/20 bg-white/5 px-3 font-semibold text-white"
+                  : "-my-1 inline-block py-1 text-slate-400"
+              } ${
+                compactMobile
+                  ? "max-sm:my-0 max-sm:inline-flex max-sm:min-h-8 max-sm:items-center max-sm:py-0.5 max-sm:leading-snug"
+                  : ""
+              }`}
               style={{ fontSize: "clamp(0.8125rem, 1.5vw, 0.875rem)" }}
             >
               {t(item.label)}
@@ -324,7 +331,6 @@ export default function Footer() {
             Icon={IconMap}
             label={data.visitUs}
             value={data.cityLine}
-            secondary={data.streetLine}
           />
           <ContactCard
             href={EMAIL_HREF}
@@ -436,7 +442,7 @@ export default function Footer() {
             className="text-slate-400 text-center leading-relaxed"
             style={{ fontSize: "clamp(0.75rem, 1.4vw, 0.8125rem)" }}
           >
-            © {currentYear}{" "}
+            © {COMPANY_START_YEAR}–{currentYear}{" "}
             <span className="text-slate-200 font-medium">
               {COMPANY_LEGAL_NAME}
             </span>
