@@ -652,123 +652,124 @@ export const projects = [
         "en": "The project team is operating a baby roller machine to compact the newly laid hot mix asphalt layer on the industrial area access road."
     },
 },
-{
-    "id": 98,
-    "category": "pengaspalan",
-    "location": "Kawasan Krakatau Steel, Cilegon",
-    "title": {
-        "id": "Perbaikan dan Pemadatan Tambalan Aspal Jalan Akses",
-        "en": "Access Road Asphalt Patch Repair and Compaction"
+
+    {
+        "id": 98,
+        "category": "pengaspalan",
+        "location": "Kawasan Krakatau Steel, Cilegon",
+        "title": {
+            "id": "Perbaikan dan Pemadatan Tambalan Aspal Jalan Akses",
+            "en": "Access Road Asphalt Patch Repair and Compaction"
+        },
+        "detail": {
+            "id": "Pekerjaan perbaikan jalan dan pemadatan tambalan aspal menggunakan baby roller serta pembersihan sisa material di area kerja.",
+            "en": "Road repair work and asphalt patch compaction using a baby roller, followed by clearing remaining debris in the work area."
+        },
     },
-    "detail": {
-        "id": "Tim proyek kami sedang melakukan perbaikan jalan. Satu pekerja mengoperasikan baby roller untuk memadatkan tambalan aspal, sementara pekerja lainnya bersiap membersihkan sisa material menggunakan sapu di area sekitar.",
-        "en": "The project team is performing road repairs. One worker operates a baby roller to compact the asphalt patch, while the other prepares to clean up the remaining material using a broom in the surrounding area."
+    {
+        "id": 99,
+        "category": "konstruksi",
+        "location": "Cilangkap, Jakarta Timur",
+        "title": {
+            "id": "Progres Pembangunan Struktur Atap dan Dinding Bangunan",
+            "en": "Building Roof and Wall Structure Construction Progress"
+        },
+        "detail": {
+            "id": "Peninjauan progres pekerjaan dinding bata merah, struktur atap baja, serta persiapan material konstruksi di lokasi proyek.",
+            "en": "Progress review of red brick walls, steel roof structure work, and construction material staging at the project site."
+        },
     },
-},
-{
-    "id": 99,
-    "category": "konstruksi",
-    "location": "Cilangkap, Jakarta Timur",
-    "title": {
-        "id": "Progres Pembangunan Struktur Atap dan Dinding Bangunan",
-        "en": "Building Roof and Wall Structure Construction Progress"
+    {
+        "id": 100,
+        "category": "pekerjaan beton",
+        "location": "Cilangkap, Jakarta Timur",
+        "title": {
+            "id": "Finishing Permukaan Lantai Beton Menggunakan Mesin Trowel",
+            "en": "Concrete Floor Surface Finishing Using a Power Trowel Machine"
+        },
+        "detail": {
+            "id": "Penghalusan dan pemadatan permukaan lantai beton yang baru dicor menggunakan mesin power trowel.",
+            "en": "Smoothing and compacting the newly poured concrete floor surface using a power trowel machine."
+        },
     },
-    "detail": {
-        "id": "Tim proyek meninjau progres pembangunan gedung dengan dinding bata merah dan struktur atap baja. Di bagian depan, terlihat penumpukan material konstruksi seperti paving block, pipa beton, dan genteng.",
-        "en": "The project team reviews the construction progress of the building with red brick walls and a steel roof structure. In the foreground, construction materials such as paving blocks, concrete pipes, and roof tiles are stacked."
+    {
+        "id": 101,
+        "category": "pekerjaan beton",
+        "location": "Jalan Setu Indah VI, Cipayung, Jakarta Timur",
+        "title": {
+            "id": "Pengecoran dan Perataan Lantai Beton dengan Tulangan Wiremesh",
+            "en": "Concrete Floor Casting and Leveling with Wiremesh Reinforcement"
+        },
+        "detail": {
+            "id": "Pekerjaan pengecoran dan perataan adukan beton di atas tulangan besi wiremesh pada area kerja yang dibatasi kanstin.",
+            "en": "Concrete casting and leveling work over wiremesh reinforcement within the curb-bounded work area."
+        },
     },
-},
-{
-    "id": 100,
-    "category": "pekerjaan beton",
-    "location": "Cilangkap, Jakarta Timur",
-    "title": {
-        "id": "Finishing Permukaan Lantai Beton Menggunakan Mesin Trowel",
-        "en": "Concrete Floor Surface Finishing Using a Power Trowel Machine"
+    {
+        "id": 102,
+        "category": "pekerjaan beton",
+        "location": "Cilangkap, Jakarta Timur",
+        "title": {
+            "id": "Pengecoran dan Perataan Lantai Beton dengan Bekisting Kayu",
+            "en": "Concrete Floor Casting and Leveling with Wooden Formwork"
+        },
+        "detail": {
+            "id": "Pengecoran dan perataan beton basah secara manual di atas hamparan batu split dengan pembatas bekisting kayu.",
+            "en": "Manual wet concrete casting and leveling over a gravel base bounded by wooden formwork."
+        },
     },
-    "detail": {
-        "id": "Tim proyek kami mengoperasikan mesin trowel (helicopter) untuk menghaluskan dan memadatkan permukaan lantai beton yang baru selesai dicor. Area pengecoran telah dibatasi oleh struktur kanstin atau dinding beton rendah, dengan latar belakang area pepohonan.",
-        "en": "The project team operates a power trowel (helicopter) machine to smooth and compact the surface of newly poured concrete floor. The casting area is bounded by a curb or low concrete wall structure, with a wooded area in the background."
+    {
+        "id": 103,
+        "category": "pekerjaan beton",
+        "location": "Cilangkap, Jakarta Timur",
+        "title": {
+            "id": "Perataan Akhir dan Persiapan Curing Lantai Beton",
+            "en": "Final Leveling and Curing Preparation of Concrete Floor"
+        },
+        "detail": {
+            "id": "Perataan akhir permukaan beton menggunakan baby roller dan persiapan terpal untuk proses perawatan (curing) beton.",
+            "en": "Final concrete surface leveling using a baby roller and preparation of tarps for the concrete curing process."
+        },
     },
-},
-{
-    "id": 101,
-    "category": "pekerjaan beton",
-    "location": "Jalan Setu Indah VI, Cipayung, Jakarta Timur",
-    "title": {
-        "id": "Pengecoran dan Perataan Lantai Beton dengan Tulangan Wiremesh",
-        "en": "Concrete Floor Casting and Leveling with Wiremesh Reinforcement"
+    {
+        "id": 104,
+        "category": "pekerjaan beton",
+        "location": "Cilangkap, Jakarta Timur",
+        "title": {
+            "id": "Finishing Permukaan Beton Menggunakan Screed dan Mesin Trowel",
+            "en": "Concrete Surface Finishing Using Screed and Power Trowel Machine"
+        },
+        "detail": {
+            "id": "Perataan lantai beton basah menggunakan screed dan penghalusan permukaan dengan mesin power trowel.",
+            "en": "Wet concrete floor leveling using a screed and surface smoothing with a power trowel machine."
+        },
     },
-    "detail": {
-        "id": "Tim proyek kami sedang melakukan proses pengecoran dan perataan adukan beton di atas hamparan besi wiremesh. Area kerja dibatasi oleh struktur dinding beton rendah (kanstin), dengan latar belakang area lahan yang telah dibersihkan di sekeliling hutan.",
-        "en": "The project team is performing the casting and leveling process of the concrete mix over a layer of wiremesh reinforcement. The work area is bordered by a low concrete wall structure (curb), with a cleared land area surrounding the forest in the background."
+    {
+        "id": 105,
+        "category": "pekerjaan struktur",
+        "location": "Area Indy Wangsadarma, Tangerang Selatan",
+        "title": {
+            "id": "Pemasangan Rangka Kanopi Baja Ringan pada Malam Hari",
+            "en": "Night-time Installation of Light Steel Canopy Frame"
+        },
+        "detail": {
+            "id": "Perakitan dan pemasangan rangka kanopi baja ringan (hollow galvanis) menggunakan perancah pada malam hari.",
+            "en": "Night-time assembly and installation of a light steel canopy frame (galvanized hollow) using scaffolding."
+        },
     },
-},
-{
-    "id": 102,
-    "category": "pekerjaan beton",
-    "location": "Cilangkap, Jakarta Timur",
-    "title": {
-        "id": "Pengecoran dan Perataan Lantai Beton dengan Bekisting Kayu",
-        "en": "Concrete Floor Casting and Leveling with Wooden Formwork"
+    {
+        "id": 106,
+        "category": "pekerjaan struktur",
+        "location": "Area Indy Wangsadarma, Tangerang Selatan",
+        "title": {
+            "id": "Perakitan Struktur Kanopi Baja dengan Perancah",
+            "en": "Steel Canopy Structure Assembly Using Scaffolding"
+        },
+        "detail": {
+            "id": "Pekerjaan perakitan struktur kanopi baja dengan bantuan perancah (scaffolding) dan pengawasan di area bawah.",
+            "en": "Assembly of the steel canopy structure using scaffolding with ground-level supervision."
+        },
     },
-    "detail": {
-        "id": "Tim proyek kami sedang melakukan proses pengecoran dan perataan adukan beton basah secara manual menggunakan sekop dan alat perata. Area kerja dibatasi oleh bekisting kayu di atas hamparan batu split, dengan latar belakang area hutan yang telah dibersihkan.",
-        "en": "The project team is manually casting and leveling the wet concrete mix using shovels and a screed. The work area is bounded by wooden formwork over a spread of gravel, with a cleared forest area in the background."
-    },
-},
-{
-    "id": 103,
-    "category": "pekerjaan beton",
-    "location": "Cilangkap, Jakarta Timur",
-    "title": {
-        "id": "Perataan Akhir dan Persiapan Curing Lantai Beton",
-        "en": "Final Leveling and Curing Preparation of Concrete Floor"
-    },
-    "detail": {
-        "id": "Tim proyek kami sedang menyelesaikan proses perataan beton menggunakan mesin baby roller. Di area sisi jalan, terlihat hamparan terpal atau plastik putih yang disiapkan untuk proses perawatan (curing) beton, dengan latar belakang area hutan yang telah dibersihkan.",
-        "en": "The project team is finishing the concrete leveling process using a baby roller. On the side of the road, white tarps or plastic sheets are laid out in preparation for the concrete curing process, with a cleared forest area in the background."
-    },
-},
-{
-    "id": 104,
-    "category": "pekerjaan beton",
-    "location": "Cilangkap, Jakarta Timur",
-    "title": {
-        "id": "Finishing Permukaan Beton Menggunakan Screed dan Mesin Trowel",
-        "en": "Concrete Surface Finishing Using Screed and Power Trowel Machine"
-    },
-    "detail": {
-        "id": "Tim proyek kami sedang melakukan finishing pada lantai beton basah. Satu pekerja menarik alat perata panjang (screed) untuk meratakan adukan, sementara pekerja lainnya mengoperasikan mesin trowel (helicopter) untuk menghaluskan dan memadatkan permukaan beton di area yang telah dibatasi kanstin.",
-        "en": "The project team is performing finishing work on the wet concrete floor. One worker pulls a long screed tool to level the mix, while the other operates a power trowel (helicopter) machine to smooth and compact the concrete surface in the area bounded by curbs."
-    },
-},
-{
-    "id": 105,
-    "category": "pekerjaan struktur",
-    "location": "Area Indy Wangsadarma, Tangerang Selatan",
-    "title": {
-        "id": "Pemasangan Rangka Kanopi Baja Ringan pada Malam Hari",
-        "en": "Night-time Installation of Light Steel Canopy Frame"
-    },
-    "detail": {
-        "id": "Tim proyek kami sedang melakukan pemasangan rangka kanopi baja ringan pada malam hari. Seorang pekerja yang berdiri di atas perancah (scaffolding) sedang melakukan perakitan dan pemasangan rangka baja ringan (hollow galvanis) untuk struktur kanopi. Pekerjaan dilakukan dengan bantuan penerangan lampu sorot di area yang dikelilingi tanaman bambu dan fasad kaca bangunan.",
-        "en": "The project team is installing a light steel frame (galvanized hollow) for a canopy structure at night. A worker standing on scaffolding is assembling and installing the frame. The work is carried out with the help of floodlights in an area surrounded by bamboo plants and the building's glass facade."
-    },
-},
-{
-    "id": 106,
-    "category": "pekerjaan struktur",
-    "location": "Area Indy Wangsadarma, Tangerang Selatan",
-    "title": {
-        "id": "Perakitan Struktur Kanopi Baja dengan Perancah",
-        "en": "Steel Canopy Structure Assembly Using Scaffolding"
-    },
-    "detail": {
-        "id": "Tim proyek kami sedang melakukan perakitan struktur kanopi baja dengan perancah. Terlihat seorang pekerja lain di area bawah yang sedang memantau jalannya pekerjaan. Area kerja memiliki kondisi tanah galian dan dibatasi oleh tanaman bambu di sisi kiri dan kanan.",
-        "en": "The project team is assembling a steel canopy structure using scaffolding. Another worker is visible at ground level monitoring the work progress. The work area has excavated soil and is bordered by bamboo plants on the left and right sides."
-    },
-},
 {
     "id": 107,
     "category": "survey dan pengukuran",
@@ -778,8 +779,8 @@ export const projects = [
         "en": "Area Measurement and Field Inspection in Front of the Warehouse"
     },
     "detail": {
-        "id": "Tim proyek kami sedang melakukan pengukuran area dan inspeksi lapangan di depan gudang. Beberapa orang yang terdiri dari pekerja dan petugas ber-APD sedang melakukan pengukuran menggunakan meteran dan peninjauan lapangan di area paving block depan gedung penyimpanan (storage). Terlihat area parkir kendaraan dan perlengkapan keselamatan seperti traffic cone di sekitar lokasi.",
-        "en": "The project team is conducting area measurements and field inspections in front of the warehouse. Several individuals, including workers and officers in PPE, are performing measurements using a measuring tape and field review in the paving block area in front of the storage building. A vehicle parking area and safety equipment such as traffic cones are visible around the location."
+        "id": "Tim proyek melakukan pengukuran area menggunakan meteran dan inspeksi lapangan di area paving block depan gudang.",
+        "en": "The project team conducts area measurements using a measuring tape and field inspections in the paving block area in front of the warehouse."
     },
 },
 {
@@ -791,8 +792,8 @@ export const projects = [
         "en": "Housing Development Progress Field Inspection"
     },
     "detail": {
-        "id": "Tim proyek sedang meninjau progres pembangunan deretan rumah tinggal yang masih dalam tahap struktur. Terlihat perancah bambu dan jalan akses tanah berlumpur dengan latar belakang area persawahan.",
-        "en": "The project team is reviewing the construction progress of a row of residential houses still in the structural phase. Bamboo scaffolding and a muddy dirt access road are visible with a rice field area in the background."
+        "id": "Tim proyek melakukan inspeksi lapangan untuk meninjau progres pekerjaan struktur pada deretan unit rumah tinggal.",
+        "en": "The project team conducts a field inspection to review the structural work progress on a row of residential units."
     },
 },
 {
@@ -804,100 +805,100 @@ export const projects = [
         "en": "Detail of Row House Unit Structure and Drainage"
     },
     "detail": {
-        "id": "Tampak depan salah satu unit rumah dengan struktur beton ekspos dan perancah bambu. Seorang pekerja terlihat di area teras, sementara di bagian depan terdapat saluran air yang diperkuat dengan batu kali.",
-        "en": "Front view of one housing unit with exposed concrete structure and bamboo scaffolding. A worker is visible on the porch area, while in the foreground there is a drainage channel reinforced with river stones."
+        "id": "Dokumentasi pekerjaan struktur beton pada unit rumah tinggal beserta saluran drainase batu kali di bagian depan.",
+        "en": "Documentation of concrete structural work on the residential unit along with the river stone drainage channel in front."
     },
 },
-{
-    "id": 110,
-    "category": "konstruksi perumahan",
-    "location": "Perumahan Green View, Parung Panjang, Bogor, Jawa Barat",
-    "title": {
-        "id": "Kondisi Jalan Akses dan Deretan Unit Perumahan",
-        "en": "Access Road Condition and Row of Housing Units"
+    {
+        "id": 110,
+        "category": "konstruksi perumahan",
+        "location": "Perumahan Green View, Parung Panjang, Bogor, Jawa Barat",
+        "title": {
+            "id": "Kondisi Jalan Akses dan Deretan Unit Perumahan",
+            "en": "Access Road Condition and Row of Housing Units"
+        },
+        "detail": {
+            "id": "Dokumentasi kondisi jalan akses tanah menuju deretan unit rumah tinggal yang sedang dalam tahap konstruksi.",
+            "en": "Documentation of the dirt access road condition leading to the row of residential units under construction."
+        }
     },
-    "detail": {
-        "id": "Deretan unit rumah yang sedang dibangun terlihat dari arah jalan akses. Jalan tanah yang berlumpur dengan genangan air dan bekas jejak roda kendaraan berat menjadi akses utama menuju lokasi pembangunan.",
-        "en": "The row of houses under construction is seen from the access road. The muddy dirt road with puddles and heavy vehicle tire tracks serves as the main access to the construction site."
+    {
+        "id": 111,
+        "category": "logistik material",
+        "location": "Cilangkap, Jakarta Timur",
+        "title": {
+            "id": "Pengiriman Material Saluran Beton Pracetak (U-Ditch)",
+            "en": "Delivery of Precast Concrete Drainage (U-Ditch) Materials"
+        },
+        "detail": {
+            "id": "Proses bongkar muat material saluran beton pracetak (U-Ditch/Box Culvert) menggunakan truk derek di lokasi proyek.",
+            "en": "Unloading process of precast concrete drainage materials (U-Ditch/Box Culvert) using a crane truck at the project site."
+        }
     },
-},
-{
-    "id": 111,
-    "category": "logistik material",
-    "location": "Cilangkap, Jakarta Timur",
-    "title": {
-        "id": "Pengiriman Material Saluran Beton Pracetak (U-Ditch)",
-        "en": "Delivery of Precast Concrete Drainage (U-Ditch) Materials"
+    {
+        "id": 112,
+        "category": "pekerjaan tanah",
+        "location": "Cilangkap, Jakarta Timur",
+        "title": {
+            "id": "Pekerjaan Galian dan Perataan Tanah Menggunakan Ekskavator",
+            "en": "Soil Excavation and Leveling Work Using an Excavator"
+        },
+        "detail": {
+            "id": "Pekerjaan penggalian dan pemindahan tanah di area proyek menggunakan alat berat ekskavator.",
+            "en": "Soil excavation and earthmoving work at the project site using a heavy excavator."
+        }
     },
-    "detail": {
-        "id": "Truk pengangkut material sedang membongkar atau menurunkan saluran air beton pracetak (U-Ditch/Box Culvert) di area proyek. Seorang pekerja terlihat mengawasi proses tersebut, sementara di latar belakang terdapat truk derek (crane) yang juga mengangkut material serupa.",
-        "en": "A material transport truck is unloading precast concrete drainage structures (U-Ditch/Box Culvert) at the project site. A worker is seen supervising the process, while in the background, a crane truck is also carrying similar materials."
+    {
+        "id": 113,
+        "category": "inspeksi lapangan",
+        "location": "Area Indy Wangsadarma, Pondok Jaya, Pondok Aren, Tangerang Selatan",
+        "title": {
+            "id": "Inspeksi Saluran Drainase Tepi Jalan",
+            "en": "Roadside Drainage Channel Inspection"
+        },
+        "detail": {
+            "id": "Tim proyek melakukan inspeksi lapangan dan dokumentasi kondisi saluran drainase di tepi jalan.",
+            "en": "The project team conducts a field inspection and documents the condition of the roadside drainage channel."
+        }
     },
-},
-{
-    "id": 112,
-    "category": "pekerjaan tanah",
-    "location": "Cilangkap, Jakarta Timur",
-    "title": {
-        "id": "Pekerjaan Galian dan Perataan Tanah Menggunakan Ekskavator",
-        "en": "Soil Excavation and Leveling Work Using an Excavator"
+    {
+        "id": 114,
+        "category": "inspeksi lapangan",
+        "location": "Area Indy Wangsadarma, Pondok Aren, Tangerang Selatan",
+        "title": {
+            "id": "Peninjauan Progres Pemasangan Rangka Kanopi Baja",
+            "en": "Review of Steel Canopy Frame Installation Progress"
+        },
+        "detail": {
+            "id": "Tim proyek meninjau progres pemasangan rangka kanopi baja di area depan gedung.",
+            "en": "The project team reviews the installation progress of the steel canopy frame in front of the building."
+        }
     },
-    "detail": {
-        "id": "Alat berat ekskavator (backhoe) sedang melakukan penggalian dan pemindahan tanah merah di area proyek. Pekerjaan ini dilakukan di samping struktur beton yang telah berdiri, dengan latar belakang area hutan dan terpal biru pembatas proyek.",
-        "en": "A heavy excavator (backhoe) is performing excavation and moving red soil at the project site. This work is being done next to an existing concrete structure, with a forest area and blue project boundary tarps in the background."
+    {
+        "id": 115,
+        "category": "pekerjaan paving",
+        "location": "Cilangkap, Cipayung, Jakarta Timur",
+        "title": {
+            "id": "Pemasangan Paving Block dan Kanstin Area Halaman Bangunan",
+            "en": "Paving Block and Curb Installation for Building Courtyard Area"
+        },
+        "detail": {
+            "id": "Pemasangan paving block dan kanstin pembatas tepi di atas lapisan pondasi batu split pada area halaman bangunan.",
+            "en": "Installation of paving blocks and concrete curbs over a gravel base layer in the building courtyard area."
+        }
     },
-},
-{
-    "id": 113,
-    "category": "inspeksi lapangan",
-    "location": "Area Indy Wangsadarma, Pondok Jaya, Pondok Aren, Tangerang Selatan",
-    "title": {
-        "id": "Inspeksi Saluran Drainase Tepi Jalan",
-        "en": "Roadside Drainage Channel Inspection"
-    },
-    "detail": {
-        "id": "Tim proyek sedang melakukan inspeksi dan pengambilan dokumentasi pada saluran drainase di tepi jalan. Terlihat satu orang berjongkok memeriksa saluran, satu orang memotret menggunakan ponsel, dan lainnya membawa dokumen.",
-        "en": "The project team is conducting an inspection and documentation of the roadside drainage channel. One person is seen squatting to check the channel, another is taking a photo with a smartphone, and another is carrying documents."
-    },
-},
-{
-    "id": 114 ,
-    "category": "inspeksi lapangan",
-    "location": "Area Indy Wangsadarma, Pondok Aren, Tangerang Selatan",
-    "title": {
-        "id": "Peninjauan Progres Pemasangan Rangka Kanopi Baja",
-        "en": "Review of Steel Canopy Frame Installation Progress"
-    },
-    "detail": {
-        "id": "Tim proyek kami sedang meninjau pekerjaan pemasangan rangka kanopi baja di depan fasad gedung kaca. Area kerja di sekitarnya masih dipenuhi material bangunan seperti karung pasir, batu split, dan tumpukan bambu.",
-        "en": "The project team is reviewing the installation progress of the steel canopy frame in front of the glass building facade. The surrounding work area is still filled with construction materials such as sandbags, gravel, and stacked bamboo."
-    },
-},
-{
-    "id": 115,
-    "category": "pekerjaan paving",
-    "location": "Cilangkap, Cipayung, Jakarta Timur",
-    "title": {
-        "id": "Pemasangan Paving Block dan Kanstin Area Halaman Bangunan",
-        "en": "Paving Block and Curb Installation for Building Courtyard Area"
-    },
-    "detail": {
-        "id": "Tim proyek kami sedang melakukan pemasangan paving block di area halaman/jalan akses di samping bangunan bata merah. Terlihat pula pemasangan kanstin sebagai pembatas tepi, penggunaan gerobak sorong untuk mobilitas material, serta hamparan lapisan pondasi batu split di bagian depan yang belum tertutup paving.",
-        "en": "The project team is installing paving blocks in the courtyard/access road area next to the red brick building. Concrete curbs are also being installed along the edges, with a wheelbarrow used for material transport and a compacted gravel base layer still visible in the foreground awaiting paving."
-    },
-},
-{
-    "id": 116,
-    "category": "pekerjaan beton",
-    "location": "Cilangkap, Cipayung, Jakarta Timur",
-    "title": {
-        "id": "Pengecoran dan Finishing Jalan Beton Bertulang (Wiremesh)",
-        "en": "Reinforced Concrete Road Casting and Finishing (Wiremesh)"
-    },
-    "detail": {
-        "id": "Tim proyek kami sedang melakukan pengecoran jalan beton bertulang di area proyek. Bagian depan telah terpasang rangkaian besi wiremesh di atas plastik pelindung, bagian tengah beton basah sedang di-finishing menggunakan mesin trowel, dan bagian belakang yang telah dicor ditutup terpal untuk proses curing. Terlihat juga kantor sementara proyek dengan papan informasi di sisi kiri.",
-        "en": "Reinforced concrete road casting work at the project site. The foreground shows installed wiremesh reinforcement over a plastic barrier, the middle section features wet concrete being finished with a power trowel, and the background section is covered with tarps for curing. A temporary site office with project information boards is visible on the left."
+    {
+        "id": 116,
+        "category": "pekerjaan beton",
+        "location": "Cilangkap, Cipayung, Jakarta Timur",
+        "title": {
+            "id": "Pengecoran dan Finishing Jalan Beton Bertulang (Wiremesh)",
+            "en": "Reinforced Concrete Road Casting and Finishing (Wiremesh)"
+        },
+        "detail": {
+            "id": "Pekerjaan pengecoran jalan beton bertulang wiremesh, perataan permukaan menggunakan mesin trowel, dan perawatan beton (curing) dengan terpal.",
+            "en": "Wiremesh-reinforced concrete road casting, surface finishing using a power trowel, and concrete curing with tarps."
+        }
     }
-}
 
 ].map((project) => ({ ...project, src: `/proyek/proyek-${project.id}.webp` }));
