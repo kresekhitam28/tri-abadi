@@ -398,19 +398,37 @@ export default function PasangGrassBlock() {
       <section className="py-16 lg:py-24">
         <div className="max-w-4xl mx-auto px-5 sm:px-6 lg:px-8">
 
-          {/* Ilustrasi produk */}
+          {/* Foto Proyek / Ilustrasi */}
           <Reveal y={40} duration={800}>
-            <figure className="mb-10 flex flex-wrap items-center gap-5 rounded-2xl border border-slate-200 bg-white p-5 sm:gap-7 sm:p-7">
+            <figure className="relative mb-12 overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 shadow-lg aspect-[16/10] sm:aspect-[16/9]">
               <Image
-                src="/images/grass-fullpave-set.png"
+                src="/proyek/proyek-96.webp"
                 alt={data.figAlt}
-                width={135}
-                height={103}
-                className="h-auto w-[135px]"
+                fill
+                sizes="(max-width: 768px) 100vw, 896px"
+                className="object-cover"
+                priority
               />
-              <figcaption>
-                <span className="text-sm font-medium text-blue-700">{data.figKicker}</span>
-                <p className="mt-1 text-lg font-semibold text-slate-950">{data.figCaption}</p>
+              {/* Gradient gelap di bawah agar teks mudah dibaca */}
+              <div
+                className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"
+                aria-hidden="true"
+              />
+              <figcaption className="absolute bottom-0 left-0 right-0 p-5 sm:p-8">
+                <div className="inline-flex items-center gap-2.5 mb-2">
+                  <span className="w-6 sm:w-8 h-px bg-[#4da3ff]" aria-hidden="true" />
+                  <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-[#4da3ff] font-bold">
+                    {lang === "en" ? "PROJECT" : "PROYEK"}
+                  </span>
+                </div>
+                <p
+                  className="font-semibold text-white leading-snug"
+                  style={{ fontSize: "clamp(1rem, 2.2vw, 1.375rem)" }}
+                >
+                  {lang === "en"
+                    ? "Grass Block Installation — Tri Abadi Makmur"
+                    : "Pemasangan Grass Block — Tri Abadi Makmur"}
+                </p>
               </figcaption>
             </figure>
           </Reveal>
