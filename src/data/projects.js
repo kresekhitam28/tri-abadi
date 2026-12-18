@@ -653,19 +653,6 @@ export const projects = [
         },
     },
     {
-        "id": 98,
-        "category": "pengaspalan",
-        "location": "Kawasan Krakatau Steel, Cilegon",
-        "title": {
-            "id": "Perbaikan dan Pemadatan Tambalan Aspal Jalan Akses",
-            "en": "Access Road Asphalt Patch Repair and Compaction"
-        },
-        "detail": {
-            "id": "Tim proyek kami melaksanakan pekerjaan perbaikan jalan dan pemadatan tambalan aspal menggunakan baby roller serta pembersihan sisa material di area kerja.",
-            "en": "Our project team carries out road repair work and asphalt patch compaction using a baby roller, followed by clearing remaining debris in the work area."
-        },
-    },
-    {
         "id": 99,
         "category": "konstruksi",
         "location": "Cilangkap, Jakarta Timur",
@@ -744,19 +731,6 @@ export const projects = [
         },
     },
     {
-        "id": 105,
-        "category": "pekerjaan struktur",
-        "location": "Area Indy Wangsadarma, Tangerang Selatan",
-        "title": {
-            "id": "Pemasangan Rangka Kanopi Baja Ringan pada Malam Hari",
-            "en": "Night-time Installation of Light Steel Canopy Frame"
-        },
-        "detail": {
-            "id": "Tim proyek kami melaksanakan perakitan dan pemasangan rangka kanopi baja ringan (hollow galvanis) menggunakan perancah pada malam hari.",
-            "en": "Our project team carries out the night-time assembly and installation of a light steel canopy frame (galvanized hollow) using scaffolding."
-        },
-    },
-    {
         "id": 106,
         "category": "pekerjaan struktur",
         "location": "Area Indy Wangsadarma, Tangerang Selatan",
@@ -793,32 +767,6 @@ export const projects = [
         "detail": {
             "id": "Tim proyek kami melakukan inspeksi lapangan untuk meninjau progres pekerjaan struktur pada deretan unit rumah tinggal.",
             "en": "Our project team conducts a field inspection to review the structural work progress on a row of residential units."
-        },
-    },
-    {
-        "id": 109,
-        "category": "konstruksi perumahan",
-        "location": "Perumahan Green View, Parung Panjang, Bogor, Jawa Barat",
-        "title": {
-            "id": "Detail Struktur Unit Rumah Deret dan Saluran Air",
-            "en": "Detail of Row House Unit Structure and Drainage"
-        },
-        "detail": {
-            "id": "Tim proyek kami mendokumentasikan pekerjaan struktur beton pada unit rumah tinggal beserta saluran drainase batu kali di bagian depan.",
-            "en": "Our project team documents the concrete structural work on the residential unit along with the river stone drainage channel in front."
-        },
-    },
-    {
-        "id": 110,
-        "category": "konstruksi perumahan",
-        "location": "Perumahan Green View, Parung Panjang, Bogor, Jawa Barat",
-        "title": {
-            "id": "Kondisi Jalan Akses dan Deretan Unit Perumahan",
-            "en": "Access Road Condition and Row of Housing Units"
-        },
-        "detail": {
-            "id": "Tim proyek kami mendokumentasikan kondisi jalan akses tanah menuju deretan unit rumah tinggal yang sedang dalam tahap konstruksi.",
-            "en": "Our project team documents the dirt access road condition leading to the row of residential units under construction."
         },
     },
     {

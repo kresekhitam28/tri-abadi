@@ -5606,7 +5606,148 @@ export const articles = [
       },
     },
   ],
-}
+},
+{
+    slug: "jasa-pemasangan-kanopi-baja-ringan-hollow-galvanis",
+    modifiedDateISO: "2026-12-18",
+    date: { id: "18 Desember 2026", en: "December 18, 2026" },
+    dateISO: "2026-12-18",
+    src: "/proyek/proyek-106.webp",
+    category: { id: "Konstruksi", en: "Construction" },
+    title: {
+      id: "Jasa Pemasangan Kanopi Baja Ringan & Hollow Galvanis: Perbandingan & Harga 2026",
+      en: "Light Steel & Galvanized Hollow Canopy Installation: Comparison & 2026 Prices",
+    },
+    desc: {
+      id: "Panduan lengkap memilih rangka kanopi baja ringan vs hollow galvanis, rekomendasi atap terbaik, faktor penentu harga per m² 2026, serta tahapan pemasangan yang rapi dan bergaransi.",
+      en: "Complete guide to choosing between light steel and galvanized hollow canopy frames, best roofing recommendations, 2026 price factors per m², and neat, guaranteed installation stages.",
+    },
+    author: {
+      name: "PT. Tri Abadi Makmur Indonesia",
+      phone: "082258089367",
+      avatar: "/logo.webp",
+      lastUpdated: { id: "18 Desember 2026", en: "December 18, 2026" },
+      bio: {
+        id: "Tri Abadi Makmur merupakan perusahaan yang bergerak di bidang konstruksi, dengan pengalaman yang sudah bertahun – tahun kami kembangkan, tahapan proses yang mengedepankan kualitas dan kehati-hatian, serta eksekusi pengerjaan proyek yang signifikan, demi tercapainya kepuasan client sehingga terwujudnya jalinan kerjasama yang continue dan berkelanjutan.",
+        en: "Tri Abadi Makmur is a construction company with years of experience we have developed, a process that prioritizes quality and prudence, as well as the execution of significant projects, in order to achieve client satisfaction so that continuous and long-term cooperation is realized.",
+      },
+    },
+    tags: [
+      { id: "Kanopi Baja Ringan", en: "Light Steel Canopy", slug: "kanopi-baja-ringan" },
+      { id: "Kanopi Hollow Galvanis", en: "Galvanized Hollow Canopy", slug: "kanopi-hollow-galvanis" },
+      { id: "Jasa Pasang Kanopi", en: "Canopy Installation Service", slug: "jasa-pasang-kanopi" },
+      { id: "Atap Alderon", en: "Alderon Roofing", slug: "atap-alderon" },
+      { id: "Atap Spandek Pasir", en: "Sand-Coated Spandek", slug: "atap-spandek-pasir" },
+      { id: "Konstruksi Bangunan", en: "Building Construction", slug: "konstruksi-bangunan" },
+    ],
+    body: [
+      {
+        type: "paragraph",
+        text: {
+          id: "Kanopi bukan sekadar pelindung kendaraan dari panas dan hujan, tetapi juga bagian penting yang membentuk tampilan fasad rumah, ruko, atau area usaha. Dua material rangka yang paling banyak dipilih di 2026 adalah <strong>baja ringan (galvalume)</strong> dan <strong>besi hollow galvanis</strong>. Keduanya sama-sama kuat dan awet, namun punya karakter, tampilan akhir, dan rentang harga yang berbeda.",
+          en: "A canopy is more than just shelter for vehicles from sun and rain—it is a key element that shapes the facade of a home, shophouse, or commercial space. The two most popular frame materials in 2026 are <strong>light steel (galvalume)</strong> and <strong>galvanized hollow steel</strong>. Both are strong and durable, yet they differ in character, finish, and price range.",
+        },
+      },
+      {
+        type: "heading",
+        text: {
+          id: "Kapan Sebaiknya Memilih Baja Ringan vs Hollow Galvanis?",
+          en: "When Should You Choose Light Steel vs Galvanized Hollow?",
+        },
+      },
+      {
+        type: "list",
+        ordered: false,
+        items: [
+          {
+            id: "<strong>Baja Ringan (Canal C &amp; Reng):</strong> Pilihan tepat jika Anda mengutamakan efisiensi biaya, bobot rangka yang ringan, dan pengerjaan cepat (umumnya 1–2 hari kerja). Karena dirakit memakai baut self-drilling tanpa pengelasan, material ini sangat cocok untuk garasi belakang, teras samping, gudang, atau proyek dengan anggaran terukur.",
+            en: "<strong>Light Steel (C-Channel &amp; Batten):</strong> The right choice if you prioritize cost efficiency, lightweight framing, and fast turnaround (typically 1–2 working days). Assembled with self-drilling screws without welding, it is ideal for back garages, side terraces, warehouses, or budget-conscious projects.",
+          },
+          {
+            id: "<strong>Hollow Galvanis (Las &amp; Cat):</strong> Ideal jika Anda mengutamakan tampilan minimalis yang bersih, kaku, dan menyatu dengan desain rumah modern. Sambungan las yang didempul rapi lalu dilapisi cat anti karat dan warna custom (hitam doff atau abu-abu charcoal) menjadikannya standar utama untuk carport depan, kafe, serta atap alderon atau kaca tempered.",
+            en: "<strong>Galvanized Hollow (Welded &amp; Painted):</strong> Ideal if you want a sleek, rigid, minimalist look that blends seamlessly with modern architecture. Ground-smooth welds finished with putty, anti-rust primer, and custom colors (matte black or charcoal gray) make it the top choice for front carports, cafes, and alderon or tempered glass roofs.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: {
+          id: "Rekomendasi Material Atap Kanopi Terbaik",
+          en: "Best Canopy Roofing Material Recommendations",
+        },
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          {
+            id: "<strong>Spandek Pasir:</strong> Bobot ringan, harga ekonomis, dan butiran pasirnya efektif meredam suara hujan dibanding spandek polos. Cocok untuk kanopi baja ringan maupun hollow.",
+            en: "<strong>Sand-Coated Spandek:</strong> Lightweight, budget-friendly, and its sand coating dampens rain noise far better than plain spandek. Pairs well with both light steel and hollow frames.",
+          },
+          {
+            id: "<strong>Alderon (uPVC Double Layer):</strong> Pilihan paling diminati untuk hunian modern karena memiliki rongga udara yang menolak panas matahari, sangat kedap suara saat hujan deras, tidak berkarat, dan tahan belasan tahun.",
+            en: "<strong>Alderon (Double-Layer uPVC):</strong> The most popular option for modern homes thanks to its hollow-core heat insulation, quiet rain performance, rust-free durability, and long lifespan.",
+          },
+          {
+            id: "<strong>Polycarbonate / Solarflat:</strong> Solusi ideal untuk area jemuran atau teras yang tetap membutuhkan cahaya alami masuk. Pilih varian dengan lapisan UV protection agar tidak cepat menguning dan rapuh.",
+            en: "<strong>Polycarbonate / Solarflat:</strong> Ideal for laundry areas or terraces that need natural daylight. Choose UV-protected sheets to prevent premature yellowing and brittleness.",
+          },
+          {
+            id: "<strong>Kaca Tempered (8–10 mm):</strong> Menghadirkan kesan paling mewah dan terang untuk carport utama atau fasad komersial. Wajib dipadukan dengan rangka hollow galvanis tebal atau besi WF agar aman menopang beban kaca.",
+            en: "<strong>Tempered Glass (8–10 mm):</strong> Delivers the most luxurious, bright look for main carports or commercial facades. Must be paired with thick galvanized hollow or WF steel framing to safely carry the glass load.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: {
+          id: "5 Tahapan Pemasangan agar Rapi & Bebas Bocor",
+          en: "5 Installation Stages for a Neat & Leak-Free Finish",
+        },
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          {
+            id: "<strong>Survey &amp; Pengukuran Presisi:</strong> Mengukur panjang-lebar aktual, mengecek kekuatan dinding tumpuan atau posisi kolom, serta menentukan arah buangan air hujan.",
+            en: "<strong>Precision Site Survey:</strong> Measuring actual length and width, inspecting supporting wall or column strength, and planning rainwater drainage direction.",
+          },
+          {
+            id: "<strong>Finalisasi Spesifikasi &amp; Desain:</strong> Menentukan ukuran rangka, ketebalan material SNI (baja ringan min. C75 0.75 mm atau hollow galvanis 1.2–1.6 mm), warna cat finishing, dan jenis penutup atap sesuai anggaran.",
+            en: "<strong>Specification &amp; Design Approval:</strong> Confirming frame dimensions, SNI-grade material thickness (light steel min. C75 0.75 mm or galvanized hollow 1.2–1.6 mm), paint finish color, and roofing type within budget.",
+          },
+          {
+            id: "<strong>Fabrikasi &amp; Proteksi Anti Karat:</strong> Pemotongan presisi, pengelasan penuh pada hollow, pendempulan sambungan, lalu pengecatan primer (zinc chromate) dan finishing yang merata.",
+            en: "<strong>Fabrication &amp; Rust Protection:</strong> Precision cutting, full welding on hollow frames, joint puttying, followed by even primer (zinc chromate) and topcoat painting.",
+          },
+          {
+            id: "<strong>Pemasangan &amp; Kemiringan Ideal:</strong> Mengatur sudut kemiringan minimal 5–10 derajat agar air hujan mengalir lancar ke talang dan tidak menggenang.",
+            en: "<strong>Installation &amp; Proper Slope:</strong> Setting a minimum 5–10 degree slope so rainwater drains smoothly into gutters without pooling.",
+          },
+          {
+            id: "<strong>Sealant, Finishing &amp; Uji Kebocoran:</strong> Menutup celah pertemuan dinding dan atap dengan sealant silikon weatherproof, mengencangkan seluruh baut roofing karet, serta memastikan area kerja bersih kembali.",
+            en: "<strong>Sealing, Finishing &amp; Leak Check:</strong> Sealing wall-to-roof junctions with weatherproof silicone, tightening all rubber-washer roofing screws, and leaving the site clean.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: {
+          id: "Untuk melihat panduan keselamatan kerja di area proyek, Anda juga dapat membaca artikel kami tentang <a href='/blog/pentingnya-k3-proyek-konstruksi' class='text-[#1e88e5] hover:underline font-semibold'>Pentingnya K3 Proyek Konstruksi</a>.",
+          en: "To see workplace safety guidelines on project sites, you can also read our article on <a href='/blog/pentingnya-k3-proyek-konstruksi' class='text-[#1e88e5] hover:underline font-semibold'>The Importance of Construction Project Safety (K3)</a>.",
+        },
+      },
+      {
+        type: "paragraph",
+        text: {
+          id: "Ingin tahu estimasi biaya pasti sesuai ukuran rumah, ruko, atau area proyek Anda? Tim PT Tri Abadi Makmur siap membantu survey lokasi, memberikan rekomendasi material paling awet sesuai budget, hingga pengerjaan rapi dan bergaransi. Hubungi kami langsung melalui WhatsApp di 0822-5808-9367.",
+          en: "Want an exact cost estimate tailored to your home, shophouse, or project site? The PT Tri Abadi Makmur team is ready to conduct a site survey, recommend the most durable materials for your budget, and deliver neat, guaranteed workmanship. Reach us directly on WhatsApp at +62 822-5808-9367.",
+        },
+      },
+    ],
+  },
+
 ];
 
 export function getArticleBySlug(slug) {
