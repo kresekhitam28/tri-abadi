@@ -640,19 +640,18 @@ export const projects = [
     },
   },
   {
-    "id": 97,
-    "category": "Pekerjaan Pengaspalan",
-    "location": "Kawasan Krakatau Steel, Cilegon",
-    "title": {
-        "id": "Pemadatan Lapisan Aspal Hotmix dengan Baby Roller",
-        "en": "Hot Mix Asphalt Layer Compaction with Baby Roller"
+        "id": 97,
+        "category": "Pekerjaan Pengaspalan",
+        "location": "Kawasan Krakatau Steel, Cilegon",
+        "title": {
+            "id": "Pemadatan Lapisan Aspal Hotmix dengan Baby Roller",
+            "en": "Hot Mix Asphalt Layer Compaction with Baby Roller"
+        },
+        "detail": {
+            "id": "Tim proyek kami sedang mengoperasikan mesin baby roller untuk memadatkan lapisan aspal hotmix yang baru dituang pada area akses jalan kawasan industri.",
+            "en": "Our project team is operating a baby roller machine to compact the newly laid hot mix asphalt layer on the industrial area access road."
+        },
     },
-    "detail": {
-        "id": "Tim proyek kami sedang mengoperasikan mesin baby roller untuk memadatkan lapisan aspal hotmix yang baru dituang pada area akses jalan kawasan industri.",
-        "en": "The project team is operating a baby roller machine to compact the newly laid hot mix asphalt layer on the industrial area access road."
-    },
-},
-
     {
         "id": 98,
         "category": "pengaspalan",
@@ -662,8 +661,8 @@ export const projects = [
             "en": "Access Road Asphalt Patch Repair and Compaction"
         },
         "detail": {
-            "id": "Pekerjaan perbaikan jalan dan pemadatan tambalan aspal menggunakan baby roller serta pembersihan sisa material di area kerja.",
-            "en": "Road repair work and asphalt patch compaction using a baby roller, followed by clearing remaining debris in the work area."
+            "id": "Tim proyek kami melaksanakan pekerjaan perbaikan jalan dan pemadatan tambalan aspal menggunakan baby roller serta pembersihan sisa material di area kerja.",
+            "en": "Our project team carries out road repair work and asphalt patch compaction using a baby roller, followed by clearing remaining debris in the work area."
         },
     },
     {
@@ -675,8 +674,8 @@ export const projects = [
             "en": "Building Roof and Wall Structure Construction Progress"
         },
         "detail": {
-            "id": "Peninjauan progres pekerjaan dinding bata merah, struktur atap baja, serta persiapan material konstruksi di lokasi proyek.",
-            "en": "Progress review of red brick walls, steel roof structure work, and construction material staging at the project site."
+            "id": "Tim proyek kami melakukan peninjauan progres pekerjaan dinding bata merah, struktur atap baja, serta persiapan material konstruksi di lokasi proyek.",
+            "en": "Our project team conducts a progress review of red brick walls, steel roof structure work, and construction material staging at the project site."
         },
     },
     {
@@ -688,8 +687,8 @@ export const projects = [
             "en": "Concrete Floor Surface Finishing Using a Power Trowel Machine"
         },
         "detail": {
-            "id": "Penghalusan dan pemadatan permukaan lantai beton yang baru dicor menggunakan mesin power trowel.",
-            "en": "Smoothing and compacting the newly poured concrete floor surface using a power trowel machine."
+            "id": "Tim proyek kami melakukan penghalusan dan pemadatan permukaan lantai beton yang baru dicor menggunakan mesin power trowel.",
+            "en": "Our project team performs smoothing and compacting of the newly poured concrete floor surface using a power trowel machine."
         },
     },
     {
@@ -701,8 +700,8 @@ export const projects = [
             "en": "Concrete Floor Casting and Leveling with Wiremesh Reinforcement"
         },
         "detail": {
-            "id": "Pekerjaan pengecoran dan perataan adukan beton di atas tulangan besi wiremesh pada area kerja yang dibatasi kanstin.",
-            "en": "Concrete casting and leveling work over wiremesh reinforcement within the curb-bounded work area."
+            "id": "Tim proyek kami mengerjakan pengecoran dan perataan adukan beton di atas tulangan besi wiremesh pada area kerja yang dibatasi kanstin.",
+            "en": "Our project team carries out concrete casting and leveling work over wiremesh reinforcement within the curb-bounded work area."
         },
     },
     {
@@ -714,8 +713,8 @@ export const projects = [
             "en": "Concrete Floor Casting and Leveling with Wooden Formwork"
         },
         "detail": {
-            "id": "Pengecoran dan perataan beton basah secara manual di atas hamparan batu split dengan pembatas bekisting kayu.",
-            "en": "Manual wet concrete casting and leveling over a gravel base bounded by wooden formwork."
+            "id": "Tim proyek kami melakukan pengecoran dan perataan beton basah secara manual di atas hamparan batu split dengan pembatas bekisting kayu.",
+            "en": "Our project team performs manual wet concrete casting and leveling over a gravel base bounded by wooden formwork."
         },
     },
     {
@@ -727,8 +726,8 @@ export const projects = [
             "en": "Final Leveling and Curing Preparation of Concrete Floor"
         },
         "detail": {
-            "id": "Perataan akhir permukaan beton menggunakan baby roller dan persiapan terpal untuk proses perawatan (curing) beton.",
-            "en": "Final concrete surface leveling using a baby roller and preparation of tarps for the concrete curing process."
+            "id": "Tim proyek kami melakukan perataan akhir permukaan beton menggunakan baby roller dan persiapan terpal untuk proses perawatan (curing) beton.",
+            "en": "Our project team performs final concrete surface leveling using a baby roller and prepares tarps for the concrete curing process."
         },
     },
     {
@@ -740,8 +739,8 @@ export const projects = [
             "en": "Concrete Surface Finishing Using Screed and Power Trowel Machine"
         },
         "detail": {
-            "id": "Perataan lantai beton basah menggunakan screed dan penghalusan permukaan dengan mesin power trowel.",
-            "en": "Wet concrete floor leveling using a screed and surface smoothing with a power trowel machine."
+            "id": "Tim proyek kami melakukan perataan lantai beton basah menggunakan screed dan penghalusan permukaan dengan mesin power trowel.",
+            "en": "Our project team levels the wet concrete floor using a screed and smooths the surface with a power trowel machine."
         },
     },
     {
@@ -753,8 +752,8 @@ export const projects = [
             "en": "Night-time Installation of Light Steel Canopy Frame"
         },
         "detail": {
-            "id": "Perakitan dan pemasangan rangka kanopi baja ringan (hollow galvanis) menggunakan perancah pada malam hari.",
-            "en": "Night-time assembly and installation of a light steel canopy frame (galvanized hollow) using scaffolding."
+            "id": "Tim proyek kami melaksanakan perakitan dan pemasangan rangka kanopi baja ringan (hollow galvanis) menggunakan perancah pada malam hari.",
+            "en": "Our project team carries out the night-time assembly and installation of a light steel canopy frame (galvanized hollow) using scaffolding."
         },
     },
     {
@@ -766,49 +765,49 @@ export const projects = [
             "en": "Steel Canopy Structure Assembly Using Scaffolding"
         },
         "detail": {
-            "id": "Pekerjaan perakitan struktur kanopi baja dengan bantuan perancah (scaffolding) dan pengawasan di area bawah.",
-            "en": "Assembly of the steel canopy structure using scaffolding with ground-level supervision."
+            "id": "Tim proyek kami mengerjakan perakitan struktur kanopi baja dengan bantuan perancah (scaffolding) dan pengawasan di area bawah.",
+            "en": "Our project team handles the assembly of the steel canopy structure using scaffolding with ground-level supervision."
         },
     },
-{
-    "id": 107,
-    "category": "survey dan pengukuran",
-    "location": "Jl. Al Hidayah, Pondok Jaya, Pondok Aren, Tangerang Selatan",
-    "title": {
-        "id": "Pengukuran Area dan Inspeksi Lapangan di Depan Gudang",
-        "en": "Area Measurement and Field Inspection in Front of the Warehouse"
+    {
+        "id": 107,
+        "category": "survey dan pengukuran",
+        "location": "Jl. Al Hidayah, Pondok Jaya, Pondok Aren, Tangerang Selatan",
+        "title": {
+            "id": "Pengukuran Area dan Inspeksi Lapangan di Depan Gudang",
+            "en": "Area Measurement and Field Inspection in Front of the Warehouse"
+        },
+        "detail": {
+            "id": "Tim proyek kami melakukan pengukuran area menggunakan meteran dan inspeksi lapangan di area paving block depan gudang.",
+            "en": "Our project team conducts area measurements using a measuring tape and field inspections in the paving block area in front of the warehouse."
+        },
     },
-    "detail": {
-        "id": "Tim proyek melakukan pengukuran area menggunakan meteran dan inspeksi lapangan di area paving block depan gudang.",
-        "en": "The project team conducts area measurements using a measuring tape and field inspections in the paving block area in front of the warehouse."
+    {
+        "id": 108,
+        "category": "konstruksi perumahan",
+        "location": "Perumahan Green View, Parung Panjang, Bogor, Jawa Barat",
+        "title": {
+            "id": "Inspeksi Lapangan Progres Pembangunan Perumahan",
+            "en": "Housing Development Progress Field Inspection"
+        },
+        "detail": {
+            "id": "Tim proyek kami melakukan inspeksi lapangan untuk meninjau progres pekerjaan struktur pada deretan unit rumah tinggal.",
+            "en": "Our project team conducts a field inspection to review the structural work progress on a row of residential units."
+        },
     },
-},
-{
-    "id": 108,
-    "category": "konstruksi perumahan",
-    "location": "Perumahan Green View, Parung Panjang, Bogor, Jawa Barat",
-    "title": {
-        "id": "Inspeksi Lapangan Progres Pembangunan Perumahan",
-        "en": "Housing Development Progress Field Inspection"
+    {
+        "id": 109,
+        "category": "konstruksi perumahan",
+        "location": "Perumahan Green View, Parung Panjang, Bogor, Jawa Barat",
+        "title": {
+            "id": "Detail Struktur Unit Rumah Deret dan Saluran Air",
+            "en": "Detail of Row House Unit Structure and Drainage"
+        },
+        "detail": {
+            "id": "Tim proyek kami mendokumentasikan pekerjaan struktur beton pada unit rumah tinggal beserta saluran drainase batu kali di bagian depan.",
+            "en": "Our project team documents the concrete structural work on the residential unit along with the river stone drainage channel in front."
+        },
     },
-    "detail": {
-        "id": "Tim proyek melakukan inspeksi lapangan untuk meninjau progres pekerjaan struktur pada deretan unit rumah tinggal.",
-        "en": "The project team conducts a field inspection to review the structural work progress on a row of residential units."
-    },
-},
-{
-    "id": 109,
-    "category": "konstruksi perumahan",
-    "location": "Perumahan Green View, Parung Panjang, Bogor, Jawa Barat",
-    "title": {
-        "id": "Detail Struktur Unit Rumah Deret dan Saluran Air",
-        "en": "Detail of Row House Unit Structure and Drainage"
-    },
-    "detail": {
-        "id": "Dokumentasi pekerjaan struktur beton pada unit rumah tinggal beserta saluran drainase batu kali di bagian depan.",
-        "en": "Documentation of concrete structural work on the residential unit along with the river stone drainage channel in front."
-    },
-},
     {
         "id": 110,
         "category": "konstruksi perumahan",
@@ -818,9 +817,9 @@ export const projects = [
             "en": "Access Road Condition and Row of Housing Units"
         },
         "detail": {
-            "id": "Dokumentasi kondisi jalan akses tanah menuju deretan unit rumah tinggal yang sedang dalam tahap konstruksi.",
-            "en": "Documentation of the dirt access road condition leading to the row of residential units under construction."
-        }
+            "id": "Tim proyek kami mendokumentasikan kondisi jalan akses tanah menuju deretan unit rumah tinggal yang sedang dalam tahap konstruksi.",
+            "en": "Our project team documents the dirt access road condition leading to the row of residential units under construction."
+        },
     },
     {
         "id": 111,
@@ -831,9 +830,9 @@ export const projects = [
             "en": "Delivery of Precast Concrete Drainage (U-Ditch) Materials"
         },
         "detail": {
-            "id": "Proses bongkar muat material saluran beton pracetak (U-Ditch/Box Culvert) menggunakan truk derek di lokasi proyek.",
-            "en": "Unloading process of precast concrete drainage materials (U-Ditch/Box Culvert) using a crane truck at the project site."
-        }
+            "id": "Tim proyek kami menangani proses bongkar muat material saluran beton pracetak (U-Ditch/Box Culvert) menggunakan truk derek di lokasi proyek.",
+            "en": "Our project team handles the unloading process of precast concrete drainage materials (U-Ditch/Box Culvert) using a crane truck at the project site."
+        },
     },
     {
         "id": 112,
@@ -844,9 +843,9 @@ export const projects = [
             "en": "Soil Excavation and Leveling Work Using an Excavator"
         },
         "detail": {
-            "id": "Pekerjaan penggalian dan pemindahan tanah di area proyek menggunakan alat berat ekskavator.",
-            "en": "Soil excavation and earthmoving work at the project site using a heavy excavator."
-        }
+            "id": "Tim proyek kami melaksanakan pekerjaan penggalian dan pemindahan tanah di area proyek menggunakan alat berat ekskavator.",
+            "en": "Our project team carries out soil excavation and earthmoving work at the project site using a heavy excavator."
+        },
     },
     {
         "id": 113,
@@ -857,9 +856,9 @@ export const projects = [
             "en": "Roadside Drainage Channel Inspection"
         },
         "detail": {
-            "id": "Tim proyek melakukan inspeksi lapangan dan dokumentasi kondisi saluran drainase di tepi jalan.",
-            "en": "The project team conducts a field inspection and documents the condition of the roadside drainage channel."
-        }
+            "id": "Tim proyek kami melakukan inspeksi lapangan dan dokumentasi kondisi saluran drainase di tepi jalan.",
+            "en": "Our project team conducts a field inspection and documents the condition of the roadside drainage channel."
+        },
     },
     {
         "id": 114,
@@ -870,9 +869,9 @@ export const projects = [
             "en": "Review of Steel Canopy Frame Installation Progress"
         },
         "detail": {
-            "id": "Tim proyek meninjau progres pemasangan rangka kanopi baja di area depan gedung.",
-            "en": "The project team reviews the installation progress of the steel canopy frame in front of the building."
-        }
+            "id": "Tim proyek kami meninjau progres pemasangan rangka kanopi baja di area depan gedung.",
+            "en": "Our project team reviews the installation progress of the steel canopy frame in front of the building."
+        },
     },
     {
         "id": 115,
@@ -883,9 +882,9 @@ export const projects = [
             "en": "Paving Block and Curb Installation for Building Courtyard Area"
         },
         "detail": {
-            "id": "Pemasangan paving block dan kanstin pembatas tepi di atas lapisan pondasi batu split pada area halaman bangunan.",
-            "en": "Installation of paving blocks and concrete curbs over a gravel base layer in the building courtyard area."
-        }
+            "id": "Tim proyek kami mengerjakan pemasangan paving block dan kanstin pembatas tepi di atas lapisan pondasi batu split pada area halaman bangunan.",
+            "en": "Our project team installs paving blocks and concrete curbs over a gravel base layer in the building courtyard area."
+        },
     },
     {
         "id": 116,
@@ -896,9 +895,74 @@ export const projects = [
             "en": "Reinforced Concrete Road Casting and Finishing (Wiremesh)"
         },
         "detail": {
-            "id": "Pekerjaan pengecoran jalan beton bertulang wiremesh, perataan permukaan menggunakan mesin trowel, dan perawatan beton (curing) dengan terpal.",
-            "en": "Wiremesh-reinforced concrete road casting, surface finishing using a power trowel, and concrete curing with tarps."
-        }
-    }
+            "id": "Tim proyek kami melaksanakan pekerjaan pengecoran jalan beton bertulang wiremesh, perataan permukaan menggunakan mesin trowel, dan perawatan beton (curing) dengan terpal.",
+            "en": "Our project team performs wiremesh-reinforced concrete road casting, surface finishing using a power trowel, and concrete curing with tarps."
+        },
+    },
+    {
+        "id": 117,
+        "category": "beton",
+        "location": "Perumahan Aruna, Alam Sutera",
+        "title": {
+            "id": "Pengecekan Unit untuk Renovasi",
+            "en": "Unit Inspection for Renovation"
+        },
+        "detail": {
+            "id": "Tim proyek kami melakukan survei dan pengecekan kondisi unit rumah di Perumahan Aruna, Alam Sutera sebelum dimulainya pekerjaan renovasi area halaman dan bangunan.",
+            "en": "Our project team conducts a survey and inspection of the house unit condition at Aruna Residence, Alam Sutera prior to starting yard and building renovation work."
+        },
+    },
+    {
+        "id": 118,
+        "category": "beton",
+        "location": "Cilangkap, Cipayung, Jakarta Timur",
+        "title": {
+            "id": "Pekerjaan Interior dan Finishing Bangunan Aula",
+            "en": "Interior and Finishing Work for Hall Building"
+        },
+        "detail": {
+            "id": "Tim proyek kami mengerjakan pekerjaan interior, pemasangan kusen, plafon, dan finishing area dalam bangunan aula menggunakan perancah (scaffolding) di wilayah Cilangkap.",
+            "en": "Our project team handles interior work, frame installation, ceiling, and indoor finishing of a hall building using scaffolding in the Cilangkap area."
+        },
+    },
+    {
+        "id": 119,
+        "category": "beton",
+        "location": "Cilangkap, Cipayung, Jakarta Timur",
+        "title": {
+            "id": "Pekerjaan Persiapan dan Pemasangan Kusen Jendela Aula",
+            "en": "Preparation and Window Frame Installation for Hall Building"
+        },
+        "detail": {
+            "id": "Tim proyek kami melakukan persiapan material, perakitan, dan pemasangan kusen jendela lengkung serta finishing interior bangunan aula di wilayah Cilangkap.",
+            "en": "Our project team performs material preparation, assembly, and installation of arched window frames along with interior finishing of a hall building in the Cilangkap area."
+        },
+    },
+    {
+        "id": 120,
+        "category": "paving",
+        "location": "Cilangkap, Cipayung, Jakarta Timur",
+        "title": {
+            "id": "Pemasangan Paving Block dan Kanstin Area Halaman",
+            "en": "Paving Block and Curb Installation for Courtyard Area"
+        },
+        "detail": {
+            "id": "Tim proyek kami melaksanakan pemasangan paving block pola bata, perapian abu batu, serta pemasangan kanstin di area halaman dan parkiran gedung di wilayah Cilangkap.",
+            "en": "Our project team installs brick-pattern paving blocks, finishes stone dust bedding, and installs curbs for the courtyard and parking area in Cilangkap."
+        },
+    },
+    {
+        "id": 121,
+        "category": "beton",
+        "location": "Cilangkap, Cipayung, Jakarta Timur",
+        "title": {
+            "id": "Galian dan Pemasangan Gorong-Gorong (Buis Beton) Saluran Drainase",
+            "en": "Excavation and Concrete Pipe (Culvert) Drainage Installation"
+        },
+        "detail": {
+            "id": "Tim proyek kami mengerjakan penggalian tanah dan persiapan pemasangan gorong-gorong buis beton untuk saluran drainase di tepi jalan area Cilangkap.",
+            "en": "Our project team carries out soil excavation and preparation for installing concrete culvert pipes for roadside drainage channels in the Cilangkap area."
+        },
+    },
 
 ].map((project) => ({ ...project, src: `/proyek/proyek-${project.id}.webp` }));
