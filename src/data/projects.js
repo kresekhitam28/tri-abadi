@@ -900,19 +900,6 @@ export const projects = [
         },
     },
     {
-        "id": 117,
-        "category": "beton",
-        "location": "Perumahan Aruna, Alam Sutera",
-        "title": {
-            "id": "Pengecekan Unit untuk Renovasi",
-            "en": "Unit Inspection for Renovation"
-        },
-        "detail": {
-            "id": "Tim proyek kami melakukan survei dan pengecekan kondisi unit rumah di Perumahan Aruna, Alam Sutera sebelum dimulainya pekerjaan renovasi area halaman dan bangunan.",
-            "en": "Our project team conducts a survey and inspection of the house unit condition at Aruna Residence, Alam Sutera prior to starting yard and building renovation work."
-        },
-    },
-    {
         "id": 118,
         "category": "beton",
         "location": "Cilangkap, Cipayung, Jakarta Timur",
@@ -923,19 +910,6 @@ export const projects = [
         "detail": {
             "id": "Tim proyek kami mengerjakan pekerjaan interior, pemasangan kusen, plafon, dan finishing area dalam bangunan aula menggunakan perancah (scaffolding) di wilayah Cilangkap.",
             "en": "Our project team handles interior work, frame installation, ceiling, and indoor finishing of a hall building using scaffolding in the Cilangkap area."
-        },
-    },
-    {
-        "id": 119,
-        "category": "beton",
-        "location": "Cilangkap, Cipayung, Jakarta Timur",
-        "title": {
-            "id": "Pekerjaan Persiapan dan Pemasangan Kusen Jendela Aula",
-            "en": "Preparation and Window Frame Installation for Hall Building"
-        },
-        "detail": {
-            "id": "Tim proyek kami melakukan persiapan material, perakitan, dan pemasangan kusen jendela lengkung serta finishing interior bangunan aula di wilayah Cilangkap.",
-            "en": "Our project team performs material preparation, assembly, and installation of arched window frames along with interior finishing of a hall building in the Cilangkap area."
         },
     },
     {
