@@ -52,6 +52,32 @@ export const projects = [
     },
   },
   {
+    id: 13,
+    category: "beton",
+    location: "Bogor",
+    title: {
+      id: "Hasil Pengecoran Pile Cap Beton Ready Mix",
+      en: "Completed Ready-Mix Concrete Pile Cap",
+    },
+    detail: {
+      id: "Tulangan kolom masih terlihat menonjol dari beton di dalam bekisting.",
+      en: "Column reinforcement projects above the concrete inside the formwork.",
+    },
+  },
+  {
+    id: 14,
+    category: "beton",
+    location: "Bogor",
+    title: {
+      id: "Pengecoran Beton Ready Mix dari Truk Mixer",
+      en: "Pouring Ready-Mix Concrete from a Mixer Truck",
+    },
+    detail: {
+      id: "Beton dialirkan dari truk mixer melalui talang menuju area pengecoran.",
+      en: "Concrete flows from the mixer truck through a chute to the pour area.",
+    },
+  },
+  {
     id: 16,
     category: "aspal",
     location: "Jakarta Pusat",
@@ -208,6 +234,45 @@ export const projects = [
     },
   },
   {
+    id: 35,
+    category: "paving",
+    location: "Bandung",
+    title: {
+      id: "Pemasangan Paving Block Jalan Perumahan Cibeureum",
+      en: "Installing Pavers on a Road at the Cibeureum Housing Estate",
+    },
+    detail: {
+      id: "Susunan rapi, rata, dan terkunci baik.",
+      en: "The pavers were laid evenly and interlocked securely.",
+    },
+  },
+  {
+    id: 37,
+    category: "paving",
+    location: "Bandung",
+    title: {
+      id: "Hasil Pemasangan Paving Block Heksagonal Dua Warna",
+      en: "Installed Two-Tone Hexagonal Pavers",
+    },
+    detail: {
+      id: "Paving block merah dan abu-abu membentuk pola berulang pada permukaan jalan perumahan.",
+      en: "Red and grey hexagonal pavers form a repeating pattern on the residential road.",
+    },
+  },
+  {
+    id: 38,
+    category: "paving",
+    location: "Depok",
+    title: {
+      id: "Pemasangan Paving Block di Kompleks Perumahan",
+      en: "Installing Pavers at a Housing Complex",
+    },
+    detail: {
+      id: "Rata, rapi, dan siap pakai.",
+      en: "The paved surface was finished level and ready for use.",
+    },
+  },
+  {
     id: 40,
     category: "paving",
     location: "Cibubur",
@@ -218,6 +283,54 @@ export const projects = [
     detail: {
       id: "Permukaan rata dan rapi.",
       en: "The hexagonal pavers were laid to create an even surface.",
+    },
+  },
+  {
+    id: 42,
+    category: "panel",
+    location: "Balaraja",
+    title: {
+      id: "Stok Tiang Pancang di Workshop Balaraja",
+      en: "Concrete Pile Stock at the Balaraja Workshop",
+    },
+    detail: {
+      id: "Tiang beton ditumpuk sejajar di area penyimpanan workshop.",
+      en: "Concrete piles are stacked in parallel in the workshop storage area.",
+    },
+  },
+  {
+    id: 43,
+    category: "beton",
+    location: "Bekasi",
+    title: {
+      id: "Pembesian Pile Cap Sebelum Pengecoran",
+      en: "Pile Cap Reinforcement Before the Pour",
+    },
+    detail: {
+      id: "Rangka tulangan pile cap dan kolom disiapkan di dalam galian fondasi.",
+      en: "The pile cap and column reinforcement cages are set in the foundation excavation.",
+    },
+  },
+  {
+    id: 44,
+    category: "beton",
+    location: "Bekasi",
+    title: {
+      id: "Pengecoran Pile Cap Beton Struktur",
+      en: "Pouring a Structural Concrete Pile Cap",
+    },
+  },
+  {
+    id: 45,
+    category: "beton",
+    location: "Karawang",
+    title: {
+      id: "Pelat Beton dan Railing di Area Atap",
+      en: "Concrete Slab and Railings on the Roof",
+    },
+    detail: {
+      id: "Pelat beton atap terlihat bersama railing bermotif di tepi bukaan.",
+      en: "The concrete roof slab is shown with decorative railings along the edge of the opening.",
     },
   },
   {
@@ -269,7 +382,32 @@ export const projects = [
       en: "Pouring Ready-Mix Concrete in West Jakarta",
     },
   },
-
+  {
+    id: 64,
+    category: "beton",
+    location: "Cikarang",
+    title: {
+      id: "Finishing Permukaan Lantai Beton di Cikarang",
+      en: "Concrete Floor Finishing in Cikarang",
+    },
+    detail: {
+      id: "Pekerja mengerjakan finishing pada pelat lantai yang baru dicor.",
+      en: "Workers finish the surface of the freshly poured floor slab.",
+    },
+  },
+  {
+    id: 65,
+    category: "beton",
+    location: "Balaraja",
+    title: {
+      id: "Pencetakan Buis Beton di Workshop",
+      en: "Casting Concrete Rings at the Workshop",
+    },
+    detail: {
+      id: "Pekerja mengerjakan buis di dalam cetakan bundar, dikelilingi buis beton yang sudah dicetak.",
+      en: "A worker tends a circular mould beside rings that have already been cast.",
+    },
+  },
   {
     id: 70,
     category: "aspal",
@@ -293,6 +431,54 @@ export const projects = [
     },
   },
   {
+    id: 73,
+    category: "panel",
+    location: "Subang",
+    title: {
+      id: "Mesin Pancang Hidrolik di Lokasi Proyek Subang",
+      en: "Hydraulic Piling Machine at the Subang Job Site",
+    },
+    detail: {
+      id: "Mesin pancang dengan susunan balok pemberat berada di area kerja yang sudah dibuka.",
+      en: "A piling machine with stacked counterweights stands on the cleared work area.",
+    },
+  },
+  {
+    id: 75,
+    category: "panel",
+    location: "Jakarta Barat",
+    title: {
+      id: "Penataan Pemberat Mesin Pancang dengan Excavator",
+      en: "Arranging Piling Machine Counterweights with an Excavator",
+    },
+    detail: {
+      id: "Excavator berada di samping susunan balok pemberat bertanda HSPD.",
+      en: "An excavator stands beside stacks of counterweights marked HSPD.",
+    },
+  },
+  {
+    id: 78,
+    category: "panel",
+    location: "Karawang",
+    title: {
+      id: "Produksi Tiang Pancang Beton di Workshop",
+      en: "Producing Concrete Piles at the Workshop",
+    },
+  },
+  {
+    id: 80,
+    category: "panel",
+    location: "Cikarang",
+    title: {
+      id: "Stok Tiang Pancang di Workshop Cikarang",
+      en: "Concrete Pile Stock at the Cikarang Workshop",
+    },
+    detail: {
+      id: "Tiang beton tersusun bertumpuk di bawah atap workshop.",
+      en: "Concrete piles are stacked under the workshop roof.",
+    },
+  },
+  {
     id: 81,
     category: "beton",
     location: "Bandung",
@@ -303,6 +489,24 @@ export const projects = [
     detail: {
       id: "Bekisting dan rangka tulangan memanjang terlihat di sepanjang area galian.",
       en: "Formwork and a long reinforcement cage run alongside the excavation.",
+    },
+  },
+  {
+    id: 82,
+    category: "panel",
+    location: "Bogor",
+    title: {
+      id: "Produksi Pagar Panel Beton di Workshop Bogor",
+      en: "Producing Concrete Fence Panels at the Bogor Workshop",
+    },
+  },
+  {
+    id: 83,
+    category: "panel",
+    location: "Tangerang",
+    title: {
+      id: "Stok Pagar Panel Beton Precast di Tangerang",
+      en: "Precast Concrete Fence Panel Stock in Tangerang",
     },
   },
   {
@@ -553,6 +757,19 @@ export const projects = [
         },
     },
     {
+        "id": 108,
+        "category": "konstruksi perumahan",
+        "location": "Perumahan Green View, Parung Panjang, Bogor, Jawa Barat",
+        "title": {
+            "id": "Inspeksi Lapangan Progres Pembangunan Perumahan",
+            "en": "Housing Development Progress Field Inspection"
+        },
+        "detail": {
+            "id": "Tim proyek kami melakukan inspeksi lapangan untuk meninjau progres pekerjaan struktur pada deretan unit rumah tinggal.",
+            "en": "Our project team conducts a field inspection to review the structural work progress on a row of residential units."
+        },
+    },
+    {
         "id": 111,
         "category": "logistik material",
         "location": "Cilangkap, Jakarta Timur",
@@ -563,6 +780,19 @@ export const projects = [
         "detail": {
             "id": "Tim proyek kami menangani proses bongkar muat material saluran beton pracetak (U-Ditch/Box Culvert) menggunakan truk derek di lokasi proyek.",
             "en": "Our project team handles the unloading process of precast concrete drainage materials (U-Ditch/Box Culvert) using a crane truck at the project site."
+        },
+    },
+    {
+        "id": 112,
+        "category": "pekerjaan tanah",
+        "location": "Cilangkap, Jakarta Timur",
+        "title": {
+            "id": "Pekerjaan Galian dan Perataan Tanah Menggunakan Ekskavator",
+            "en": "Soil Excavation and Leveling Work Using an Excavator"
+        },
+        "detail": {
+            "id": "Tim proyek kami melaksanakan pekerjaan penggalian dan pemindahan tanah di area proyek menggunakan alat berat ekskavator.",
+            "en": "Our project team carries out soil excavation and earthmoving work at the project site using a heavy excavator."
         },
     },
     {
@@ -644,16 +874,16 @@ export const projects = [
         },
     },
     {
-        "id": 122,
-        "category": "aspal",
-        "location": "Area Indy Wangsadarma, Pondok Aren, Tangerang Selatan",
+        "id": 121,
+        "category": "beton",
+        "location": "Cilangkap, Cipayung, Jakarta Timur",
         "title": {
-            "id": "Pengaspalan Hotmix dan Tambal Sulam Akses Gerbang Parkir",
-            "en": "Hotmix Asphalt Paving and Patching for Parking Gate Access"
+            "id": "Galian dan Pemasangan Gorong-Gorong (Buis Beton) Saluran Drainase",
+            "en": "Excavation and Concrete Pipe (Culvert) Drainage Installation"
         },
         "detail": {
-            "id": "Tim proyek kami melaksanakan penghamparan dan perataan aspal hotmix untuk perbaikan akses jalan di area pintu gerbang serta sambungan paving block parkiran menggunakan baby roller.",
-            "en": "Our project team performs hotmix asphalt laying and leveling to repair road access at the gate area and parking paving block joints using a baby roller."
+            "id": "Tim proyek kami mengerjakan penggalian tanah dan persiapan pemasangan gorong-gorong buis beton untuk saluran drainase di tepi jalan area Cilangkap.",
+            "en": "Our project team carries out soil excavation and preparation for installing concrete culvert pipes for roadside drainage channels in the Cilangkap area."
         },
     },
     {
@@ -713,7 +943,7 @@ export const projects = [
         "category": "paving",
         "location": "Cilangkap, Cipayung, Jakarta Timur",
         "title": {
-            "id": "Pemasangan dan Pemotongan Paving Block Area Lahaan Terbuka",
+            "id": "Pemasangan dan Pemotongan Paving Block Area Lahan Terbuka",
             "en": "Paving Block Installation and Cutting for Open Area"
         },
         "detail": {
