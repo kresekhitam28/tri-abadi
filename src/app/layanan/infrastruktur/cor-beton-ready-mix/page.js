@@ -3,7 +3,7 @@ import CorBetonReadyMix from "../../../../components/CorBetonReadyMix";
 import { projects } from "../../../../data/projects";
 import { createPageMetadata, serializeJsonLd, SITE_ENTITY_ID, SITE_URL } from "../../../../lib/metadata";
 
-const project = projects.find(({ id }) => id === 10);
+const project = projects.find(({ id }) => id === 124);
 
 const path = "/layanan/infrastruktur/cor-beton-ready-mix";
 

@@ -5,7 +5,7 @@ import { caseStudies } from "./caseStudies";
 import { technicalComparisonArticles } from "./technicalComparisonArticles";
 
 const asphaltStudy = caseStudies.find(({ slug }) => slug === "pengaspalan-akses-pabrik-cikupa");
-const concreteStudy = caseStudies.find(({ slug }) => slug === "pengecoran-lantai-gudang-cikarang");
+const concreteStudy = caseStudies.find(({ slug }) => slug === "pembangunan-gedung-dan-jalan-beton-cilangkap-jakarta-timur");
 
 export const articles = [
   ...technicalComparisonArticles,

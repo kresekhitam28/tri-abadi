@@ -3,8 +3,10 @@ import { caseStudies, caseStudyReviewer } from "./caseStudies";
 import { pricingConfig } from "./pricingConfig";
 
 const { packages, simulations } = pricingConfig.asphalt;
-const [asphaltCase, concreteCase] = ["pengaspalan-akses-pabrik-cikupa", "pengecoran-lantai-gudang-cikarang"]
-  .map((slug) => caseStudies.find((study) => study.slug === slug));
+const [asphaltCase, concreteCase] = [
+  "pengaspalan-akses-pabrik-cikupa",
+  "pembangunan-gedung-dan-jalan-beton-cilangkap-jakarta-timur",
+].map((slug) => caseStudies.find((study) => study.slug === slug));
 const asphaltService = asphaltCase.servicePath;
 const concreteService = concreteCase.servicePath;
 const comparisonSlug = "aspal-hotmix-vs-cor-beton-akses-truk";
@@ -97,8 +99,8 @@ export const technicalComparisonArticles = [
       ),
       heading("Lihat pekerjaan sejenis sebelum meminta survei", "Review comparable projects before requesting a survey"),
       paragraph(
-        `Lihat ${link(asphaltCase.path, "studi kasus akses pabrik Cikupa")} untuk contoh pengaspalan dua zona malam dan ${link(concreteCase.path, "studi kasus lantai gudang Cikarang")} untuk contoh pengecoran per segmen. Bandingkan lingkup ${link(asphaltService, "jasa pengaspalan hotmix")} dan ${link(concreteService, "jasa cor beton ready mix")}. Siapkan denah zona, beban sumbu atau jenis armada, dan jam yang tersedia untuk penutupan akses.`,
-        `See the ${link(asphaltCase.path, "Cikupa factory access case study")} for phased nighttime paving and the ${link(concreteCase.path, "Cikarang warehouse floor case study")} for a segmented pour. Compare our ${link(asphaltService, "hotmix paving service")} and ${link(concreteService, "ready-mix concrete pouring service")}. Have the zone layout, axle weights or truck types, and available closure windows ready.`,
+        `Lihat ${link(asphaltCase.path, "studi kasus akses pabrik Cikupa")} untuk contoh pengaspalan dua zona malam dan ${link(concreteCase.path, "studi kasus pembangunan gedung dan jalan beton Cilangkap")} untuk contoh pengecoran per segmen. Bandingkan lingkup ${link(asphaltService, "jasa pengaspalan hotmix")} dan ${link(concreteService, "jasa cor beton ready mix")}. Siapkan denah zona, beban sumbu atau jenis armada, dan jam yang tersedia untuk penutupan akses.`,
+        `See the ${link(asphaltCase.path, "Cikupa factory access case study")} for phased nighttime paving and the ${link(concreteCase.path, "Cilangkap building and concrete road case study")} for a segmented pour. Compare our ${link(asphaltService, "hotmix paving service")} and ${link(concreteService, "ready-mix concrete pouring service")}. Have the zone layout, axle weights or truck types, and available closure windows ready.`,
       ),
       paragraph(
         `Rujukan desain perkerasan kawasan industri dan fasilitas truk. ${link("https://www.concrete.org/Portals/0/Files/PDF/Previews/330.2R-17_preview.pdf", "Panduan ACI 330.2R")}`,

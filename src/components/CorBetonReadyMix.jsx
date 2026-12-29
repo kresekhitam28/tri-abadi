@@ -281,8 +281,9 @@ function SectionKicker({ children }) {
 // ─────────────────────────────────────────────
 const { standard, minimix } = pricingConfig.readyMix;
 const standardMinimum = standard.minimumOrderM3.join("–");
-const localStudy = caseStudies.find(({ slug }) => slug === "pengecoran-lantai-gudang-cikarang");
-
+const localStudy = caseStudies.find(
+  ({ slug }) => slug === "pembangunan-gedung-dan-jalan-beton-cilangkap-jakarta-timur");
+  
 const content = {
   id: {
     heroTitle: "Jasa Cor Beton Ready Mix & Minimix",
