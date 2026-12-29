@@ -92,19 +92,6 @@ export const projects = [
     },
   },
   {
-    id: 23,
-    category: "aspal",
-    location: "Cinere",
-    title: {
-      id: "Pengangkutan Roller Sakai dengan Truk",
-      en: "Transporting a Sakai Roller by Truck",
-    },
-    detail: {
-      id: "Roller dibawa di atas bak truk dengan rantai pengaman.",
-      en: "The roller is secured with chains on a flatbed truck.",
-    },
-  },
-  {
     id: 25,
     category: "aspal",
     location: "Cikupa, Tangerang",
