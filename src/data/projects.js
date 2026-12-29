@@ -713,7 +713,7 @@ export const projects = [
         "category": "paving",
         "location": "Cilangkap, Cipayung, Jakarta Timur",
         "title": {
-            "id": "Pemasangan dan Pemotongan Paving Block Area Lahan Terbuka",
+            "id": "Pemasangan dan Pemotongan Paving Block Area Lahaan Terbuka",
             "en": "Paving Block Installation and Cutting for Open Area"
         },
         "detail": {
