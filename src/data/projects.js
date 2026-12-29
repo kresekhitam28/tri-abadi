@@ -517,7 +517,7 @@ export const projects = [
     {
         "id": 106,
         "category": "pekerjaan struktur",
-        "location": "Area Indy Wangsadarma, Tangerang Selatan",
+        "location": "Gedung Indy Office Park Bintaro",
         "title": {
             "id": "Perakitan Struktur Kanopi Baja dengan Perancah",
             "en": "Steel Canopy Structure Assembly Using Scaffolding"
@@ -556,7 +556,7 @@ export const projects = [
     {
         "id": 113,
         "category": "inspeksi lapangan",
-        "location": "Area Indy Wangsadarma, Pondok Jaya, Pondok Aren, Tangerang Selatan",
+        "location": "Gedung Indy Office Park Bintaro Pondok Jaya, Pondok Aren, Tangerang Selatan",
         "title": {
             "id": "Inspeksi Saluran Drainase Tepi Jalan",
             "en": "Roadside Drainage Channel Inspection"
@@ -569,7 +569,7 @@ export const projects = [
     {
         "id": 114,
         "category": "inspeksi lapangan",
-        "location": "Area Indy Wangsadarma, Pondok Aren, Tangerang Selatan",
+        "location": "Gedung Indy Office Park Bintaro",
         "title": {
             "id": "Peninjauan Progres Pemasangan Rangka Kanopi Baja",
             "en": "Review of Steel Canopy Frame Installation Progress"
@@ -673,7 +673,7 @@ export const projects = [
     {
         "id": 126,
         "category": "aspal",
-        "location": "Area Indy Wangsadarma, Pondok Aren, Tangerang Selatan",
+        "location": "Gedung Indy Office Park Bintaro",
         "title": {
             "id": "Pengaspalan Hotmix dan Pemadatan Area Parkir Motor",
             "en": "Hotmix Asphalt Paving and Compaction for Motorcycle Parking Area"
