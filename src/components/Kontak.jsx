@@ -77,15 +77,13 @@ function IconWhatsApp({ className = "w-4 h-4" }) {
 function IconArrowRight({ className = "w-3.5 h-3.5" }) {
   return (<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M5 12h14M13 5l7 7-7 7" /></svg>);
 }
-function IconExternalLink({ className = "w-4 h-4" }) {
-  return (<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>);
-}
 
 // ─────────────────────────────────────────────
 // DATA KONTAK
 // ─────────────────────────────────────────────
 const EMAIL = "triabadimakmur@gmail.com";
 const ALAMAT = "Jl. Al Hidayah RT.06 RW.02, Pondok Jaya, Pondok Aren, Tangerang Selatan";
+const KOORDINAT = "-6.26941, 106.718938";
 
 const MAPS_HREF =
   "https://www.google.com/maps/place/Jasa+Pengaspalan+Tri+Abadi+Makmur/@-6.26941,106.718938,3a,76.8y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgID8vIfQ4gE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAABkmLeU-c-ojdzGX1qc673FoBPUi_RCWADNdNqTnzJwYi5eCPGLk3K6jkLQYiGmRkZwzCwVEkX_Vxw_sA__wTHnkXO1IwDyDWi6iwbmkKNUaKMOU-T_PBWwM48fgdT7ggIV2VWhlVVy_Q%3Dw114-h86-k-no!7i1032!8i774!4m7!3m6!1s0x2e69fa837518530d:0x6f054f333f762104!8m2!3d-6.26941!4d106.718938!10e5!16s%2Fg%2F11f3tjdqdc?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D";
@@ -126,6 +124,10 @@ const draftCopy = {
     contactDescription: "Hubungi kami melalui salah satu kanal di bawah ini.",
     location: "Lokasi Kami",
     maps: "Buka di Google Maps",
+    mapTitle: "PT Tri Abadi Makmur — Pondok Aren",
+    mapSubtitle: "Kantor & Area Operasional Tangerang Selatan",
+    mapCoordsLabel: "Koordinat",
+    mapDirections: "Petunjuk Rute",
     title: "Konsultasi Proyek via WhatsApp",
     intro: "Ceritakan kebutuhan Anda. Draf akan terbuka di WhatsApp untuk Anda periksa dan kirim.",
     nameLabel: "Nama (opsional)",
@@ -148,6 +150,10 @@ const draftCopy = {
     contactDescription: "You can reach us through any of the options below.",
     location: "Our Location",
     maps: "Open in Google Maps",
+    mapTitle: "PT Tri Abadi Makmur — Pondok Aren",
+    mapSubtitle: "Office & Operations, South Tangerang",
+    mapCoordsLabel: "Coordinates",
+    mapDirections: "Get Directions",
     title: "Project Consultation on WhatsApp",
     intro: "Tell us what you need. WhatsApp will open a draft for you to review and send.",
     nameLabel: "Name (optional)",
@@ -449,48 +455,58 @@ export default function Kontak() {
           </FadeUp>
 
           <ScaleIn delay={80}>
-            <a
-              href={MAPS_HREF}
-              target="_blank"
-              rel="noreferrer"
-              aria-label={t.maps}
-              className="group block relative rounded-2xl overflow-hidden
-                         border border-slate-200 shadow-sm
-                         hover:shadow-lg hover:border-[#1e88e5]/40
-                         transition-colors duration-200"
+            <div
+              className="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm"
               style={{ contain: "layout paint style" }}
             >
+              {/* Top Info Bar */}
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 px-4 sm:px-6 py-4 bg-white border-b border-slate-100">
+                <div className="flex items-center gap-3 min-w-0">
+                  <span className="shrink-0 w-9 h-9 rounded-lg bg-[#1e88e5]/10 text-[#1e88e5] flex items-center justify-center">
+                    <IconMapPin className="w-4 h-4" />
+                  </span>
+                  <div className="min-w-0">
+                    <div className="text-[13.5px] sm:text-[14px] font-semibold text-slate-900 leading-tight truncate">
+                      {t.mapTitle}
+                    </div>
+                    <div className="text-[12px] text-slate-500 truncate">
+                      {t.mapSubtitle}
+                    </div>
+                  </div>
+                </div>
+                <span className="inline-flex items-center self-start sm:self-center px-3 py-1 rounded-full bg-slate-100 text-[11px] font-mono text-slate-600 shrink-0">
+                  {t.mapCoordsLabel}: {KOORDINAT}
+                </span>
+              </div>
+
+              {/* Interactive Map */}
               <div className="aspect-[16/10] sm:aspect-[16/9] w-full bg-slate-100">
                 <iframe
                   title={`${t.location} — Tri Abadi Makmur`}
                   src={MAPS_EMBED_SRC}
-                  className="w-full h-full border-0 pointer-events-none"
+                  className="w-full h-full border-0"
                   loading="lazy"
+                  allowFullScreen
                   referrerPolicy="no-referrer-when-downgrade"
                 />
               </div>
 
-              <div className="absolute top-3 sm:top-4 right-3 sm:right-4
-                              inline-flex items-center gap-1.5 sm:gap-2
-                              px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-full
-                              bg-white/95 backdrop-blur-sm
-                              text-[10px] sm:text-[11px] font-semibold text-slate-800
-                              shadow-lg shadow-black/10
-                              group-hover:bg-[#1e88e5] group-hover:text-white
-                              transition-colors duration-200">
-                <IconExternalLink className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
-                {t.maps}
-              </div>
-
-              <div className="absolute bottom-0 inset-x-0
-                              bg-gradient-to-t from-slate-950/85 via-slate-950/40 to-transparent
-                              px-4 sm:px-6 py-4 sm:py-5 pt-12 sm:pt-16 pointer-events-none">
-                <p className="text-white text-[12px] sm:text-[13px] font-medium
-                              leading-snug max-w-lg">
+              {/* Bottom Action Bar */}
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 px-4 sm:px-6 py-4 bg-[#071625] text-white">
+                <p className="text-[12.5px] sm:text-[13px] text-slate-300 leading-snug">
                   {ALAMAT}
                 </p>
+                <a
+                  href={MAPS_HREF}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group inline-flex items-center justify-center gap-2 shrink-0 px-4 py-2 rounded-lg bg-blue-700 hover:bg-blue-600 text-[12.5px] sm:text-[13px] font-semibold text-white transition-colors"
+                >
+                  {t.mapDirections}
+                  <IconArrowRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
+                </a>
               </div>
-            </a>
+            </div>
           </ScaleIn>
 
         </div>

@@ -336,13 +336,6 @@ const data = {
         alt: "Pile of fine concrete sand for concrete casting and plastering",
       },
       {
-        slug: "batu-bata",
-        name: "Red Brick",
-        desc: "Quality red bricks for building walls.",
-        image: "/produk/batu-bata.png",
-        alt: "Pile of red bricks for building walls",
-      },
-      {
         slug: "abu-batu",
         name: "Stone Dust",
         desc: "Fine sand substitute material for concrete mixtures and asphalt paving.",
