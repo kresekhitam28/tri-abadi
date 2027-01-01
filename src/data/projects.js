@@ -126,7 +126,7 @@ export const projects = [
       en: "Paved Access Road at Hotel Kempinski",
     },
     detail: {
-      id: "Permukaan aspal membentang dari grill drainase ke jalur akses berpagar.",
+      id: "Permukaan aspal membentang dari grill drainase ke jalur akses berPagar.",
       en: "The asphalt surface extends from the drainage grate along the fenced access road.",
     },
   },

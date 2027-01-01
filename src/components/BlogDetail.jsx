@@ -141,7 +141,7 @@ const content = {
     authorBio:
       "PT Tri Abadi Makmur merupakan perusahaan kontraktor pengaspalan jalan dan konstruksi umum di Jabodetabek, Banten & Jawa Barat yang mengedepankan kualitas material, ketepatan waktu, dan garansi hasil pekerjaan.",
     authorDesc:
-      "Melayani jasa pengaspalan hotmix, pemasangan paving block, pagar panel beton, serta penyewaan alat berat.",
+      "Melayani jasa pengaspalan hotmix, pemasangan paving block, Pagar panel beton, serta penyewaan alat berat.",
     copied: "Link disalin!",
     share: "Bagikan",
     copyLink: "Salin Link",

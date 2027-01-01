@@ -1526,7 +1526,7 @@ export const articles = [
       en: "Sturdy & Fast Precast Concrete Panel Fence Installation",
     },
     desc: {
-      id: "Amankan batas lahan proyek, pabrik, atau perumahan dengan pagar panel beton precast. Pengerjaan cepat, presisi, dan hemat biaya di Jabodetabek.",
+      id: "Amankan batas lahan proyek, pabrik, atau perumahan dengan Pagar panel beton precast. Pengerjaan cepat, presisi, dan hemat biaya di Jabodetabek.",
       en: "Secure project, factory, or residential land boundaries with precast concrete panel fences. Fast, precise, and cost-effective installation in Greater Jakarta.",
     },
     author: {
@@ -1552,7 +1552,7 @@ export const articles = [
       {
         type: "paragraph",
         text: {
-          id: "Pasang pagar panel — Membangun proyek konstruksi atau perumahan tentu membutuhkan batas wilayah yang jelas dan aman. Pagar panel beton (precast) menjadi solusi paling diminati karena kokoh, rapi, dan cepat dipasang. Jika Anda mencari <a href='/layanan/infrastruktur/pasang-pager-panel' class='text-[#1e88e5] hover:underline font-semibold'>jasa pasang pagar panel</a> di area Jabodetabek & seluruh Indonesia, PT Tri Abadi Makmur solusinya.",
+          id: "Pasang Pagar panel — Membangun proyek konstruksi atau perumahan tentu membutuhkan batas wilayah yang jelas dan aman. Pagar panel beton (precast) menjadi solusi paling diminati karena kokoh, rapi, dan cepat dipasang. Jika Anda mencari <a href='/layanan/infrastruktur/pasang-pagar-panel' class='text-[#1e88e5] hover:underline font-semibold'>jasa pasang Pagar panel</a> di area Jabodetabek & seluruh Indonesia, PT Tri Abadi Makmur solusinya.",
           en: "Panel fence installation — Building a construction project or residential area certainly requires clear and safe territorial boundaries. Concrete panel fences (precast) have become the most sought-after solution because they are sturdy, neat, and quick to install. If you are looking for panel fence installation services in Greater Jakarta & across Indonesia, PT Tri Abadi Makmur is the solution.",
         },
       },
@@ -1580,7 +1580,7 @@ export const articles = [
             en: "<strong>Neat & Modern Appearance:</strong> Minimalist design with precise lines, suitable for industrial areas and residential areas.",
           },
           {
-            id: "<strong>Hemat Biaya:</strong> Lebih efisien secara biaya dibandingkan pagar bata merah manual.",
+            id: "<strong>Hemat Biaya:</strong> Lebih efisien secara biaya dibandingkan Pagar bata merah manual.",
             en: "<strong>Cost-Effective:</strong> More cost-efficient compared to manual red brick fences.",
           },
         ],
@@ -1595,7 +1595,7 @@ export const articles = [
       {
         type: "paragraph",
         text: {
-          id: "Agar pagar panel berdiri tegak dan tidak mudah roboh, pemasangan harus dilakukan oleh tenaga ahli. Berikut tahapan standar dari PT Tri Abadi Makmur:",
+          id: "Agar Pagar panel berdiri tegak dan tidak mudah roboh, pemasangan harus dilakukan oleh tenaga ahli. Berikut tahapan standar dari PT Tri Abadi Makmur:",
           en: "So that the panel fence stands upright and does not easily collapse, installation must be done by experts. Here are the standard stages from PT Tri Abadi Makmur:",
         },
       },
@@ -1628,7 +1628,7 @@ export const articles = [
       {
         type: "paragraph",
         text: {
-          id: "Percayakan kebutuhan pagar panel beton proyek Anda kepada PT Tri Abadi Makmur. Kami menyediakan tim berpengalaman, peralatan modern, serta harga yang kompetitif. Hubungi kami sekarang untuk mendapatkan penawaran terbaik!",
+          id: "Percayakan kebutuhan Pagar panel beton proyek Anda kepada PT Tri Abadi Makmur. Kami menyediakan tim berpengalaman, peralatan modern, serta harga yang kompetitif. Hubungi kami sekarang untuk mendapatkan penawaran terbaik!",
           en: "Entrust your project's concrete panel fence needs to PT Tri Abadi Makmur. We provide an experienced team, modern equipment, and competitive prices. Contact us now to get the best offer!",
         },
       },

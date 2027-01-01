@@ -310,7 +310,7 @@ export default function PanelPricingPanel({ hideCta = false }) {
               {t.waBtn}
             </a>
             <Link
-              href="/layanan/infrastruktur/pasang-pager-panel"
+              href="/layanan/infrastruktur/pasang-pagar-panel"
               aria-label={t.ctaLabel}
               className="inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[44px] rounded-lg bg-slate-900 text-white text-[12px] font-semibold hover:bg-amber-600 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-600 focus-visible:ring-offset-2"
             >

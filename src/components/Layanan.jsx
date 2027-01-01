@@ -90,7 +90,7 @@ const layananUtama = [
       { label: "Pengecoran Beton Ready Mix", labelEn: "Ready-Mix Concrete Pouring", to: "/layanan/infrastruktur/cor-beton-ready-mix", Icon: IconMixer, primary: true },
       { label: "Pasang Grass Block", labelEn: "Grass Block Installation", to: "/layanan/infrastruktur/pasang-grass-block", Icon: IconGrass },
       { label: "Pemasangan Paving Block", labelEn: "Paving Block Installation", to: "/layanan/infrastruktur/pasang-paving-block", Icon: IconPaving, primary: true },
-      { label: "Pasang Pager Panel", labelEn: "Panel Fence Installation", to: "/layanan/infrastruktur/pasang-pager-panel", Icon: IconFence },
+      { label: "Pasang Pagar Panel", labelEn: "Panel Fence Installation", to: "/layanan/infrastruktur/pasang-pagar-panel", Icon: IconFence },
       { label: "Pasang Tiang Pancang", labelEn: "Pile Installation", to: "/layanan/infrastruktur/pasang-tiang-pancang", Icon: IconPile },
     ],
   },

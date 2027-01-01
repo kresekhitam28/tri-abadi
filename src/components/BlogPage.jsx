@@ -106,7 +106,8 @@ export default function Blog({ items = [], allItems = null, page = 1, pageLinks 
 
   // Hindari hydration mismatch saat menghitung waktu relatif
   useEffect(() => {
-    setNow(Date.now());
+    const timer = setTimeout(() => setNow(Date.now()), 0);
+    return () => clearTimeout(timer);
   }, []);
 
   // Efek Debounce: Menunda update searchQuery selama 300ms setelah user berhenti mengetik

@@ -112,7 +112,7 @@ const content = {
       { Icon: IconMixer,   title: "Cor Beton Ready Mix",  desc: "Pengecoran beton siap pakai untuk berbagai kebutuhan proyek.", pricing: "beton" },
       { Icon: IconGrass,   title: "Pasang Grass Block",   desc: "Pemasangan grass block untuk area parkir & taman.",            pricing: "grassblock" },
       { Icon: IconBlocks,  title: "Pasang Paving Block",  desc: "Pemasangan paving block berbagai motif & ukuran.",             pricing: "paving" },
-      { Icon: IconPanel,   title: "Pasang Panel",         desc: "Pemasangan panel beton precast untuk pagar & dinding.",        pricing: "panel" },
+      { Icon: IconPanel,   title: "Pasang Panel",         desc: "Pemasangan panel beton precast untuk Pagar & dinding.",        pricing: "panel" },
       { Icon: IconPancang, title: "Pasang Tiang Pancang", desc: "Pemasangan tiang pancang untuk pondasi bangunan.",             pricing: "tiangpancang" },
     ],
   },
@@ -154,7 +154,7 @@ const SERVICE_SLUGS = {
   beton: "cor-beton-ready-mix",
   grassblock: "pasang-grass-block",
   paving: "pasang-paving-block",
-  panel: "pasang-pager-panel",
+  panel: "pasang-pagar-panel",
   tiangpancang: "pasang-tiang-pancang",
 };
 

@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
 import { useLang } from "../context/LanguageContext";
 
 const clients = [
@@ -28,12 +27,14 @@ const content = {
   id: {
     eyebrow: "Kepercayaan & Kolaborasi",
     title: "Klien Kami",
-    description: "Kepercayaan klien menjadi bagian penting dari setiap pekerjaan yang kami tangani. Kami berkomitmen memberikan hasil konstruksi yang berkualitas, profesional, dan sesuai kebutuhan proyek.",
+    description:
+      "Kepercayaan klien menjadi bagian penting dari setiap pekerjaan yang kami tangani. Kami berkomitmen memberikan hasil konstruksi yang berkualitas, profesional, dan sesuai kebutuhan proyek.",
   },
   en: {
     eyebrow: "Trust & Collaboration",
     title: "Our Clients",
-    description: "Client trust is central to every project we undertake. We are committed to delivering quality construction with professionalism and meeting each project's needs.",
+    description:
+      "Client trust is central to every project we undertake. We are committed to delivering quality construction with professionalism and meeting each project's needs.",
   },
 };
 
@@ -41,8 +42,21 @@ function ClientLogos({ duplicate = false }) {
   return (
     <ul role="list" aria-hidden={duplicate || undefined} className="client-logos">
       {clients.map(({ src, alt, scale }) => (
-        <li key={src} className="client-card grid h-[4.5rem] min-w-0 place-items-center overflow-hidden rounded-xl border border-slate-200 bg-white px-1.5 py-2 transition-colors hover:border-slate-300 sm:h-[5.5rem] sm:px-3 lg:h-24">
-          <Image src={src} alt={duplicate ? "" : alt} width={144} height={64} loading="lazy" decoding="async" fetchPriority="low" draggable={false} className={`pointer-events-none h-13 w-full max-w-36 object-contain sm:h-16 ${scale ?? ""}`} />
+        <li
+          key={src}
+          className="client-card grid h-[4.5rem] min-w-0 place-items-center overflow-hidden rounded-xl border border-slate-200 bg-white px-1.5 py-2 transition-colors hover:border-slate-300 sm:h-[5.5rem] sm:px-3 lg:h-24"
+        >
+          <Image
+            src={src}
+            alt={duplicate ? "" : alt}
+            width={144}
+            height={64}
+            loading="lazy"
+            decoding="async"
+            fetchPriority="low"
+            draggable={false}
+            className={`pointer-events-none h-13 w-full max-w-36 object-contain sm:h-16 ${scale ?? ""}`}
+          />
         </li>
       ))}
     </ul>
@@ -52,48 +66,31 @@ function ClientLogos({ duplicate = false }) {
 export default function Clients() {
   const { lang } = useLang();
   const t = content[lang];
-  const [mouseOver, setMouseOver] = useState(false);
-  const [touching, setTouching] = useState(false);
-
-  function pauseOnTouch(event) {
-    if (event.pointerType === "mouse" || !event.isPrimary) return;
-    event.currentTarget.setPointerCapture(event.pointerId);
-    setTouching(true);
-  }
-
-  function resumeAfterTouch(event) {
-    if (event.pointerType !== "mouse" && event.isPrimary) setTouching(false);
-  }
 
   return (
-    <section aria-labelledby="clients-title" className="border-b border-slate-200 bg-slate-50 pb-10 sm:pb-14">
+    <section
+      aria-labelledby="clients-title"
+      className="border-b border-slate-200 bg-slate-50 pb-10 sm:pb-14"
+      style={{ contentVisibility: "auto", containIntrinsicSize: "420px" }}
+    >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="rounded-2xl border border-slate-200 bg-white px-3.5 pb-5 pt-6 shadow-sm sm:px-6 sm:py-7 lg:px-8">
           <header className="mx-auto mb-5 max-w-2xl px-1 text-center sm:mb-7">
             <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.18em] text-blue-700 sm:text-xs">
               {t.eyebrow}
             </p>
-            <h2 id="clients-title" className="mt-2 text-3xl font-semibold leading-tight tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">
-              {t.title}<span className="text-blue-700">.</span>
+            <h2
+              id="clients-title"
+              className="mt-2 text-3xl font-semibold leading-tight tracking-tight text-slate-950 sm:text-4xl lg:text-5xl"
+            >
+              {t.title}
+              <span className="text-blue-700">.</span>
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-pretty text-sm leading-relaxed text-slate-600 sm:text-base">
               {t.description}
             </p>
           </header>
-          <div
-            className="client-viewport"
-            data-paused={mouseOver || touching}
-            onPointerEnter={(event) => {
-              if (event.pointerType === "mouse") setMouseOver(true);
-            }}
-            onPointerLeave={(event) => {
-              if (event.pointerType === "mouse") setMouseOver(false);
-            }}
-            onPointerDown={pauseOnTouch}
-            onPointerUp={resumeAfterTouch}
-            onPointerCancel={resumeAfterTouch}
-            onLostPointerCapture={resumeAfterTouch}
-          >
+          <div className="client-viewport">
             <div className="client-track">
               <ClientLogos />
               <ClientLogos duplicate />

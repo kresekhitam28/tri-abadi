@@ -22,7 +22,7 @@ const STATIC_LAST_MODIFIED: Record<string, string> = {
   '/layanan/infrastruktur/cor-beton-ready-mix': '2026-11-19',
   '/layanan/infrastruktur/pasang-grass-block': '2025-06-01',
   '/layanan/infrastruktur/pasang-paving-block': '2026-11-19',
-  '/layanan/infrastruktur/pasang-pager-panel': '2025-06-01',
+  '/layanan/infrastruktur/pasang-pagar-panel': '2025-06-01',
   '/layanan/infrastruktur/pasang-tiang-pancang': '2025-06-01',
   '/layanan/bangunan': '2025-06-01',
   '/layanan/arsitektur': '2025-06-01',

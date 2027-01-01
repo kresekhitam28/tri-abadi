@@ -109,7 +109,7 @@ export const caseStudies = [
       en: "Hotmix asphalt wearing course (AC-WC), tack coat asphalt emulsion, manual leveling with asphalt rakes, and compaction using a baby roller.",
     },
     challenge: {
-      id: "Area kerja bersebelahan langsung dengan deretan parkir kendaraan, pagar pembatas, dan saluran drainase (grating besi) sehingga membutuhkan pengerjaan yang rapi serta pengamanan area agar tidak mengganggu aktivitas pengguna gedung.",
+      id: "Area kerja bersebelahan langsung dengan deretan parkir kendaraan, Pagar pembatas, dan saluran drainase (grating besi) sehingga membutuhkan pengerjaan yang rapi serta pengamanan area agar tidak mengganggu aktivitas pengguna gedung.",
       en: "The work area directly borders parked vehicles, guardrails, and a drainage grate, requiring neat execution and safety barriers so building activities remain undisturbed.",
     },
     method: {

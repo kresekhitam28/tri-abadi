@@ -81,7 +81,7 @@ const layananLinks = [
   { label: { id: "Cor Beton Ready Mix",  en: "Ready-Mix Concrete" },    href: "/layanan/infrastruktur/cor-beton-ready-mix" },
   { label: { id: "Pasang Paving Block",  en: "Paving Block" },          href: "/layanan/infrastruktur/pasang-paving-block" },
   { label: { id: "Pasang Grass Block",   en: "Grass Block" },           href: "/layanan/infrastruktur/pasang-grass-block" },
-  { label: { id: "Pasang Pager Panel",   en: "Precast Panel" },         href: "/layanan/infrastruktur/pasang-pager-panel" },
+  { label: { id: "Pasang Pagar Panel",   en: "Precast Panel" },         href: "/layanan/infrastruktur/pasang-pagar-panel" },
   { label: { id: "Pasang Tiang Pancang", en: "Pile Driving" },          href: "/layanan/infrastruktur/pasang-tiang-pancang" },
   { label: { id: "Konstruksi Bangunan",  en: "Building Construction" }, href: "/layanan/bangunan" },
   { label: { id: "Jasa Arsitektur",      en: "Architecture Services" }, href: "/layanan/arsitektur" },
@@ -117,9 +117,15 @@ const content = {
   id: {
     visitUs: "Kunjungi Kami",
     emailUs: "Email Kami",
-    callUs: "Telepon Kami",
+    callUs: "WhatsApp / Telepon",
+    callSublabel: "Fast Response · Survei Gratis",
+    labelWaPrimary: "WhatsApp Utama (Fast Response)",
+    labelWaSecondary: "WhatsApp ",
+    labelOffice: "Telepon Kantor",
+    labelAddress: "Alamat Kantor",
+    labelEmail: "Email",
     cityLine: "Jl. Al Hidayah RT.06 RW.02, Pondok Jaya, Pondok Aren, Tangerang Selatan",
-    brandTagline: "KONTRAKTOR UMUM",
+    brandTagline: "GENERAL CONTRACTOR & SUPPLIER",
     brandDesc:
       "Perusahaan konstruksi berpengalaman di bidang pengaspalan jalan, paving block, dan infrastruktur. Melayani Jabodetabek, Banten, dan berbagai wilayah Indonesia.",
     sectionLayanan: "Layanan",
@@ -129,11 +135,17 @@ const content = {
   en: {
     visitUs: "Visit Us",
     emailUs: "Email Us",
-    callUs: "Call Us",
+    callUs: "WhatsApp / Phone",
+    callSublabel: "Fast Response · Free Survey",
+    labelWaPrimary: "Primary WhatsApp (Fast Response)",
+    labelWaSecondary: "Secondary WhatsApp",
+    labelOffice: "Office Phone",
+    labelAddress: "Office Address",
+    labelEmail: "Email",
     cityLine: "Jl. Al Hidayah RT.06 RW.02, Pondok Jaya, Pondok Aren, South Tangerang",
-    brandTagline: "GENERAL CONTRACTOR",
+    brandTagline: "GENERAL CONTRACTOR & SUPPLIER",
     brandDesc:
-      "A construction company with years of experience. We prioritize quality & carefulness to ensure client satisfaction.",
+      "An experienced construction company specializing in asphalt paving, paving blocks, and infrastructure. Serving Jabodetabek, Banten, and across Indonesia.",
     sectionLayanan: "Services",
     sectionPerusahaan: "Company",
     sectionKontak: "Contact Us",
@@ -162,8 +174,6 @@ const MAPS_HREF =
 // ─────────────────────────────────────────────
 const COMPANY_START_YEAR = 2016;
 const COMPANY_LEGAL_NAME = "PT. Tri Abadi Makmur Indonesia";
-const WEBSITE_CREDIT_NAME = "spesialisaspal.com";
-const WEBSITE_CREDIT_URL = "https://spesialisaspal.com";
 
 // ─────────────────────────────────────────────
 // SUB-KOMPONEN: Section Heading
@@ -257,23 +267,30 @@ function LinkColumn({ title, links, t, onNavigate, compactMobile = false }) {
 // ─────────────────────────────────────────────
 // SUB-KOMPONEN: Contact Info Row
 // ─────────────────────────────────────────────
-function ContactRow({ href, Icon, children, external }) {
+function ContactRow({ href, Icon, label, children, external }) {
   return (
     <li>
       <a
         href={href}
         target={external ? "_blank" : undefined}
         rel={external ? "noopener noreferrer" : undefined}
-        className="group flex min-h-11 items-start gap-3 rounded py-2.5 hover:bg-white/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4da3ff] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+        className="group flex min-h-11 items-start gap-3 rounded py-2 hover:bg-white/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4da3ff] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
       >
-        <span className="shrink-0 mt-0.5 text-[#4da3ff]">
+        <span className="shrink-0 mt-1 text-[#4da3ff]">
           <Icon className="w-4 h-4" />
         </span>
-        <span
-          className="min-w-0 break-words leading-relaxed text-slate-200 transition-colors group-hover:text-[#4da3ff]"
-          style={{ fontSize: "clamp(0.8125rem, 1.5vw, 0.875rem)" }}
-        >
-          {children}
+        <span className="min-w-0 flex-1">
+          {label && (
+            <span className="block text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-400">
+              {label}
+            </span>
+          )}
+          <span
+            className="block break-words leading-relaxed text-slate-200 transition-colors group-hover:text-[#4da3ff]"
+            style={{ fontSize: "clamp(0.8125rem, 1.5vw, 0.875rem)" }}
+          >
+            {children}
+          </span>
         </span>
       </a>
     </li>
@@ -343,6 +360,7 @@ export default function Footer() {
             Icon={IconPhone}
             label={data.callUs}
             value="+62 822-5808-9367"
+            secondary={data.callSublabel}
           />
         </div>
       </div>
@@ -413,20 +431,20 @@ export default function Footer() {
           {/* Kolom 5 — Kontak */}
           <div className="sm:col-span-2 lg:col-span-2">
             <SectionHeading>{data.sectionKontak}</SectionHeading>
-            <ul>
-              <ContactRow href={MAPS_HREF} Icon={IconMap} external>
+            <ul className="space-y-1">
+              <ContactRow href={MAPS_HREF} Icon={IconMap} label={data.labelAddress} external>
                 {ALAMAT}
               </ContactRow>
-              <ContactRow href="tel:+6282258089367" Icon={IconPhone}>
+              <ContactRow href="tel:+6282258089367" Icon={IconPhone} label={data.labelWaPrimary}>
                 +62 822-5808-9367
               </ContactRow>
-              <ContactRow href="tel:+6282112999002" Icon={IconPhone}>
+              <ContactRow href="tel:+6282112999002" Icon={IconPhone} label={data.labelWaSecondary}>
                 +62 821-1299-9002
               </ContactRow>
-              <ContactRow href="tel:+622127840353" Icon={IconLandline}>
-                +021 2784 0353
+              <ContactRow href="tel:+622127840353" Icon={IconLandline} label={data.labelOffice}>
+                (021) 2784 0353
               </ContactRow>
-              <ContactRow href={EMAIL_HREF} Icon={IconMail}>
+              <ContactRow href={EMAIL_HREF} Icon={IconMail} label={data.labelEmail}>
                 {EMAIL}
               </ContactRow>
             </ul>
@@ -447,21 +465,6 @@ export default function Footer() {
               {COMPANY_LEGAL_NAME}
             </span>
             . All Rights Reserved
-          </p>
-
-          <p
-            className="text-slate-400 text-center leading-relaxed mt-1.5"
-            style={{ fontSize: "clamp(0.75rem, 1.4vw, 0.8125rem)" }}
-          >
-            Website by{" "}
-            <a
-              href={WEBSITE_CREDIT_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-slate-200 hover:text-[#4da3ff] transition-colors rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4da3ff] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
-            >
-              {WEBSITE_CREDIT_NAME}
-            </a>
           </p>
         </div>
       </div>

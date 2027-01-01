@@ -35,17 +35,17 @@ const menu = [
         label: "Konstruksi Infrastruktur",
         expandDown: true,
         children: [
-          { label: "Jasa Pengaspalan",           to: "/layanan/infrastruktur/pengaspalan" },
-          { label: "Jasa Pasang Kanstin",        to: "/layanan/infrastruktur/pasang-kanstin" },
-          { label: "Jasa Cor Beton Ready Mix",   to: "/layanan/infrastruktur/cor-beton-ready-mix" },
-          { label: "Jasa Pasang Grass Block",    to: "/layanan/infrastruktur/pasang-grass-block" },
-          { label: "Jasa Pasang Paving Block",   to: "/layanan/infrastruktur/pasang-paving-block" },
-          { label: "Jasa Pasang Pager Panel",    to: "/layanan/infrastruktur/pasang-pager-panel" },
-          { label: "Jasa Pasang Tiang Pancang",  to: "/layanan/infrastruktur/pasang-tiang-pancang" },
+          { label: "Jasa Pengaspalan", to: "/layanan/infrastruktur/pengaspalan" },
+          { label: "Jasa Pasang Kanstin", to: "/layanan/infrastruktur/pasang-kanstin" },
+          { label: "Jasa Cor Beton Ready Mix", to: "/layanan/infrastruktur/cor-beton-ready-mix" },
+          { label: "Jasa Pasang Grass Block", to: "/layanan/infrastruktur/pasang-grass-block" },
+          { label: "Jasa Pasang Paving Block", to: "/layanan/infrastruktur/pasang-paving-block" },
+          { label: "Jasa Pasang Pagar Panel", to: "/layanan/infrastruktur/pasang-pagar-panel" },
+          { label: "Jasa Pasang Tiang Pancang", to: "/layanan/infrastruktur/pasang-tiang-pancang" },
         ],
       },
       { label: "Konstruksi Bangunan", to: "/layanan/bangunan" },
-      { label: "Jasa Arsitektur",     to: "/layanan/arsitektur" },
+      { label: "Jasa Arsitektur", to: "/layanan/arsitektur" },
     ],
   },
   { label: "Projects", to: "/proyek" },
@@ -55,16 +55,16 @@ const menu = [
     to: "/supplier",
     align: "right",
     children: [
-      { label: "Abu Batu",               to: "/supplier/abu-batu" },
-      { label: "Base Course",            to: "/supplier/base-course" },
+      { label: "Abu Batu", to: "/supplier/abu-batu" },
+      { label: "Base Course", to: "/supplier/base-course" },
       { label: "Batu Kali / Batu Belah", to: "/supplier/batu-kali" },
-      { label: "Batu Makadam",           to: "/supplier/batu-makadam" },
-      { label: "Batu Split",             to: "/supplier/batu-split" },
-      { label: "Kerikil",                to: "/supplier/kerikil" },
-      { label: "Pasir Beton",            to: "/supplier/pasir-beton" },
-      { label: "Pasir Pasang",           to: "/supplier/pasir-pasang" },
-      { label: "Sirtu",                  to: "/supplier/sirtu" },
-      { label: "Tanah Urug",             to: "/supplier/tanah-urug" },
+      { label: "Batu Makadam", to: "/supplier/batu-makadam" },
+      { label: "Batu Split", to: "/supplier/batu-split" },
+      { label: "Kerikil", to: "/supplier/kerikil" },
+      { label: "Pasir Beton", to: "/supplier/pasir-beton" },
+      { label: "Pasir Pasang", to: "/supplier/pasir-pasang" },
+      { label: "Sirtu", to: "/supplier/sirtu" },
+      { label: "Tanah Urug", to: "/supplier/tanah-urug" },
     ],
   },
   {
@@ -72,14 +72,14 @@ const menu = [
     to: "/alat-berat",
     align: "right",
     children: [
-      { label: "Dozer",                to: "/heavy-equipment/dozer" },
-      { label: "Excavator / Backhoe",  to: "/heavy-equipment/excavator" },
-      { label: "Self Loader",          to: "/heavy-equipment/self-loader" },
-      { label: "Tandem Roller",        to: "/heavy-equipment/tandem-roller" },
-      { label: "Double Drum Roller",   to: "/heavy-equipment/double-drum-roller" },
-      { label: "Pneumatic Roller",     to: "/heavy-equipment/pneumatic-roller" },
-      { label: "Baby Roller",          to: "/heavy-equipment/baby-roller" },
-      { label: "Asphalt Finisher",     to: "/heavy-equipment/asphalt-finisher" },
+      { label: "Dozer", to: "/heavy-equipment/dozer" },
+      { label: "Excavator / Backhoe", to: "/heavy-equipment/excavator" },
+      { label: "Self Loader", to: "/heavy-equipment/self-loader" },
+      { label: "Tandem Roller", to: "/heavy-equipment/tandem-roller" },
+      { label: "Double Drum Roller", to: "/heavy-equipment/double-drum-roller" },
+      { label: "Pneumatic Roller", to: "/heavy-equipment/pneumatic-roller" },
+      { label: "Baby Roller", to: "/heavy-equipment/baby-roller" },
+      { label: "Asphalt Finisher", to: "/heavy-equipment/asphalt-finisher" },
       { label: "Tronton / Dump Truck", to: "/heavy-equipment/tronton-dump-truck" },
     ],
   },
@@ -179,9 +179,16 @@ function FlagEN({ className = "w-5 h-3.5" }) {
 // ─────────────────────────────────────────────
 function IconGlobe({ className = "w-4 h-4" }) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-         strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round"
-         className={className} aria-hidden="true">
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.8}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
       <circle cx="12" cy="12" r="9" />
       <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
     </svg>
@@ -193,7 +200,7 @@ function IconGlobe({ className = "w-4 h-4" }) {
 // ─────────────────────────────────────────────
 const LANGS = [
   { code: "id", label: "Indonesia", Flag: FlagID },
-  { code: "en", label: "English",   Flag: FlagEN },
+  { code: "en", label: "English", Flag: FlagEN },
 ];
 
 // ═════════════════════════════════════════════
@@ -218,17 +225,17 @@ function LanguageSwitcher({ lang, setLang }) {
             aria-label={`${a.switchTo} ${l.label}`}
             aria-pressed={active}
             title={l.label}
-            className={`relative flex items-center justify-center w-9 h-7 rounded-full transition-all duration-300 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e88e5] focus-visible:ring-offset-1
+            className={`relative flex items-center justify-center w-9 h-7 rounded-full transition-colors duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e88e5] focus-visible:ring-offset-1
               ${active
                 ? "bg-white shadow-[0_1px_3px_rgba(30,136,229,0.25)]"
                 : "hover:bg-white/60 opacity-60 hover:opacity-100"}`}
           >
             <Flag
-              className={`w-5 h-3.5 rounded-[2px] transition-all duration-300
+              className={`w-5 h-3.5 rounded-[2px]
                 ${active ? "ring-[0.5px] ring-slate-300" : ""}`}
             />
             <span
-              className={`absolute bottom-0.5 left-1/2 -translate-x-1/2 h-[2px] rounded-full transition-all duration-300
+              className={`absolute bottom-0.5 left-1/2 -translate-x-1/2 h-[2px] rounded-full transition-all duration-200
                 ${active ? "w-4 bg-[#1e88e5]" : "w-0 bg-transparent"}`}
               aria-hidden="true"
             />
@@ -266,17 +273,17 @@ function LanguageToggleMobile({ lang, setLang }) {
               onClick={() => setLang(l.code)}
               aria-label={`${a.switchTo} ${l.label}`}
               aria-pressed={active}
-              className={`relative flex items-center justify-center w-10 h-8 rounded-full transition-all duration-300 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e88e5]
+              className={`relative flex items-center justify-center w-10 h-8 rounded-full transition-colors duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e88e5]
                 ${active
                   ? "bg-white shadow-[0_1px_3px_rgba(30,136,229,0.25)]"
                   : "hover:bg-white/60 opacity-60 hover:opacity-100"}`}
             >
               <Flag
-                className={`w-6 h-4 rounded-[2px] transition-all duration-300
+                className={`w-6 h-4 rounded-[2px]
                   ${active ? "ring-[0.5px] ring-slate-300" : ""}`}
               />
               <span
-                className={`absolute bottom-0.5 left-1/2 -translate-x-1/2 h-[2px] rounded-full transition-all duration-300
+                className={`absolute bottom-0.5 left-1/2 -translate-x-1/2 h-[2px] rounded-full
                   ${active ? "w-5 bg-[#1e88e5]" : "w-0 bg-transparent"}`}
                 aria-hidden="true"
               />
@@ -335,29 +342,27 @@ function DropdownItem({ item }) {
       <NavLink
         to={item.to}
         className={({ isActive }) =>
-          `relative flex items-center justify-between gap-4 px-4 py-2.5 text-[13.5px] text-slate-700 hover:bg-slate-50 hover:text-blue-700 transition-all duration-200 whitespace-nowrap focus-visible:outline-none focus-visible:bg-slate-50 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1e88e5]
+          `relative flex items-center justify-between gap-4 px-4 py-2.5 text-[13.5px] text-slate-700 hover:bg-slate-50 hover:text-blue-700 transition-colors duration-150 whitespace-nowrap focus-visible:outline-none focus-visible:bg-slate-50 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1e88e5]
            ${isActive ? "text-blue-700 bg-slate-50 font-semibold" : ""}`
         }
       >
         <span
-          className="absolute left-0 top-1/2 -translate-y-1/2 w-[3px] h-0 bg-[#1e88e5] rounded-r group-hover/sub:h-6 group-focus-within/sub:h-6 transition-all duration-300"
+          className="absolute left-0 top-1/2 -translate-y-1/2 w-[3px] h-0 bg-[#1e88e5] rounded-r group-hover/sub:h-6 group-focus-within/sub:h-6 transition-all duration-200"
           aria-hidden="true"
         />
 
-        <span className="flex items-center gap-2.5 transition-transform duration-300 group-hover/sub:translate-x-0.5">
+        <span className="flex items-center gap-2.5">
           <span className="w-1 h-1 rounded-full bg-slate-300 group-hover/sub:bg-[#1e88e5] transition-colors" aria-hidden="true" />
           {item.label}
         </span>
 
         {item.children && (
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400 flex-shrink-0 transition-all duration-300 group-hover/sub:translate-x-0.5 group-hover/sub:text-blue-700" />
+          <ChevronRight className="w-3.5 h-3.5 text-slate-400 flex-shrink-0 group-hover/sub:text-blue-700" />
         )}
       </NavLink>
 
       {item.children && (
-        <ul
-          className="absolute left-full top-0 ml-1 min-w-[220px] bg-white border border-slate-100 rounded-xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.15)] py-2 opacity-0 invisible translate-x-1 group-hover/sub:opacity-100 group-hover/sub:visible group-hover/sub:translate-x-0 group-focus-within/sub:opacity-100 group-focus-within/sub:visible group-focus-within/sub:translate-x-0 transition-all duration-200 ease-out"
-        >
+        <ul className="absolute left-full top-0 ml-1 min-w-[220px] bg-white border border-slate-100 rounded-xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.15)] py-2 opacity-0 invisible translate-x-1 group-hover/sub:opacity-100 group-hover/sub:visible group-hover/sub:translate-x-0 group-focus-within/sub:opacity-100 group-focus-within/sub:visible group-focus-within/sub:translate-x-0 transition-all duration-150 ease-out">
           {item.children.map((child) => (
             <DropdownItem key={child.label} item={child} />
           ))}
@@ -379,9 +384,9 @@ function ExpandableItem({ item, lang }) {
       <div className="flex items-center">
         <button
           type="button"
-          onClick={() => setOpen(!open)}
+          onClick={() => setOpen((v) => !v)}
           aria-expanded={open}
-          className="relative flex-1 flex items-center gap-2.5 px-4 py-2.5 text-[13.5px] text-slate-700 hover:bg-slate-50 hover:text-blue-700 transition-colors duration-200 text-left cursor-pointer focus-visible:outline-none focus-visible:bg-slate-50 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1e88e5]"
+          className="relative flex-1 flex items-center gap-2.5 px-4 py-2.5 text-[13.5px] text-slate-700 hover:bg-slate-50 hover:text-blue-700 transition-colors duration-150 text-left cursor-pointer focus-visible:outline-none focus-visible:bg-slate-50 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1e88e5]"
         >
           <span className="w-1 h-1 rounded-full bg-slate-300" aria-hidden="true" />
           {item.label}
@@ -389,42 +394,37 @@ function ExpandableItem({ item, lang }) {
 
         <button
           type="button"
-          onClick={() => setOpen(!open)}
+          onClick={() => setOpen((v) => !v)}
           aria-label={a.toggleSubmenu}
           aria-expanded={open}
           className="mr-2 p-1 text-slate-400 hover:text-blue-700 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e88e5] rounded"
         >
           <ChevronDown
-            className={`w-3.5 h-3.5 transition-transform duration-300
+            className={`w-3.5 h-3.5 transition-transform duration-200
               ${open ? "rotate-180 text-blue-700" : ""}`}
           />
         </button>
       </div>
 
-      <div
-        className={`grid transition-all duration-300 ease-in-out
-          ${open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}
-      >
-        <div className="overflow-hidden">
-          <ul className="ml-4 mt-0.5 space-y-0.5 border-l border-slate-100 pl-3 pb-1">
-            {item.children.map((child) => (
-              <li key={child.label}>
-                <NavLink
-                  to={child.to}
-                  className={({ isActive }) =>
-                    `block px-3 py-2 text-[13px] rounded-md transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e88e5]
-                     ${isActive
-                       ? "text-blue-700 bg-slate-50 font-medium"
-                       : "text-slate-600 hover:text-blue-700 hover:bg-slate-50 hover:translate-x-0.5"}`
-                  }
-                >
-                  {child.label}
-                </NavLink>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
+      {open && (
+        <ul className="ml-4 mt-0.5 space-y-0.5 border-l border-slate-100 pl-3 pb-1">
+          {item.children.map((child) => (
+            <li key={child.label}>
+              <NavLink
+                to={child.to}
+                className={({ isActive }) =>
+                  `block px-3 py-2 text-[13px] rounded-md transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e88e5]
+                   ${isActive
+                     ? "text-blue-700 bg-slate-50 font-medium"
+                     : "text-slate-600 hover:text-blue-700 hover:bg-slate-50"}`
+                }
+              >
+                {child.label}
+              </NavLink>
+            </li>
+          ))}
+        </ul>
+      )}
     </li>
   );
 }
@@ -448,16 +448,16 @@ function ParentMenuButton({ item, lang }) {
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-haspopup="true"
-        className="relative flex items-center gap-1.5 px-3 py-2 text-[14px] rounded-lg font-medium tracking-tight transition-all duration-300 cursor-pointer text-slate-700 hover:text-blue-700 hover:bg-slate-100/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e88e5]"
+        className="relative flex items-center gap-1.5 px-3 py-2 text-[14px] rounded-lg font-medium tracking-tight transition-colors duration-200 cursor-pointer text-slate-700 hover:text-blue-700 hover:bg-slate-100/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e88e5]"
       >
         {label}
         <ChevronDown
-          className={`w-3 h-3 text-slate-400 transition-transform duration-300
+          className={`w-3 h-3 text-slate-400 transition-transform duration-200
             ${open ? "rotate-180 text-blue-700" : ""}`}
         />
 
         <span
-          className={`absolute left-3 right-3 -bottom-0.5 h-0.5 bg-[#1e88e5] origin-left transition-transform duration-500 rounded-full
+          className={`absolute left-3 right-3 -bottom-0.5 h-0.5 bg-[#1e88e5] origin-left transition-transform duration-300 rounded-full
             ${open ? "scale-x-100" : "scale-x-0"}`}
           aria-hidden="true"
         />
@@ -465,7 +465,7 @@ function ParentMenuButton({ item, lang }) {
 
       {/* Dropdown panel */}
       <div
-        className={`absolute top-full mt-3 min-w-[260px] bg-white border border-slate-100 rounded-2xl shadow-[0_20px_60px_-15px_rgba(0,0,0,0.18)] py-2 transition-all duration-300 ease-out before:content-[''] before:absolute before:-top-3 before:left-0 before:right-0 before:h-3
+        className={`absolute top-full mt-3 min-w-[260px] bg-white border border-slate-100 rounded-2xl shadow-[0_20px_60px_-15px_rgba(0,0,0,0.18)] py-2 transition-all duration-200 ease-out before:content-[''] before:absolute before:-top-3 before:left-0 before:right-0 before:h-3
           ${isRight ? "right-0" : "left-0"}
           ${open
             ? "opacity-100 visible translate-y-0"
@@ -493,7 +493,7 @@ function ParentMenuButton({ item, lang }) {
 }
 
 // ─────────────────────────────────────────────
-// MOBILE ITEM (REKURSIF)
+// MOBILE ITEM (REKURSIF - RINGAN UNTUK INP)
 // ─────────────────────────────────────────────
 function MobileItem({ item, onNavigate, lang, level = 0 }) {
   const [open, setOpen] = useState(false);
@@ -507,7 +507,7 @@ function MobileItem({ item, onNavigate, lang, level = 0 }) {
         {hasChildren ? (
           <button
             type="button"
-            onClick={() => setOpen(!open)}
+            onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
             aria-controls={submenuId}
             className={`flex min-h-11 flex-1 cursor-pointer items-center justify-between gap-2 py-3 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700
@@ -517,7 +517,7 @@ function MobileItem({ item, onNavigate, lang, level = 0 }) {
           >
             {label}
             <ChevronDown
-              className={`size-4 shrink-0 transition-transform motion-reduce:transition-none ${open ? "rotate-180 text-blue-700" : ""}`}
+              className={`size-4 shrink-0 transition-transform duration-150 motion-reduce:transition-none ${open ? "rotate-180 text-blue-700" : ""}`}
             />
           </button>
         ) : (
@@ -537,30 +537,22 @@ function MobileItem({ item, onNavigate, lang, level = 0 }) {
         )}
       </div>
 
-      {hasChildren && (
-        <div
+      {hasChildren && open && (
+        <ul
           id={submenuId}
-          inert={!open}
-          className={`grid transition-all duration-300 ease-in-out motion-reduce:transition-none
-            ${open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}
+          className={`mt-1 space-y-0.5 border-l-2 border-slate-100
+            ${level === 0 ? "ml-1 pl-4" : "ml-1 pl-3"}`}
         >
-          <div className="overflow-hidden">
-            <ul
-              className={`mt-1 space-y-0.5 border-l-2 border-slate-100
-                ${level === 0 ? "ml-1 pl-4" : "ml-1 pl-3"}`}
-            >
-              {item.children.map((child) => (
-                <MobileItem
-                  key={child.label}
-                  item={child}
-                  onNavigate={onNavigate}
-                  lang={lang}
-                  level={level + 1}
-                />
-              ))}
-            </ul>
-          </div>
-        </div>
+          {item.children.map((child) => (
+            <MobileItem
+              key={child.label}
+              item={child}
+              onNavigate={onNavigate}
+              lang={lang}
+              level={level + 1}
+            />
+          ))}
+        </ul>
       )}
     </li>
   );
@@ -580,10 +572,13 @@ export default function Navbar() {
 
   useBodyScrollLock(mobileOpen);
 
-  // Scroll detection
+  // Scroll detection (hanya update state jika nilainya berubah)
   useEffect(() => {
     if (typeof window === "undefined") return;
-    const onScroll = () => setScrolled(window.scrollY > 8);
+    const onScroll = () => {
+      const next = window.scrollY > 8;
+      setScrolled((prev) => (prev === next ? prev : next));
+    };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -614,19 +609,23 @@ export default function Navbar() {
 
   return (
     <>
-      <a href="#konten-utama" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[80] focus:rounded-lg focus:bg-white focus:px-4 focus:py-3 focus:font-semibold focus:text-blue-800 focus:outline-2 focus:outline-blue-700">
+      <a
+        href="#konten-utama"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[80] focus:rounded-lg focus:bg-white focus:px-4 focus:py-3 focus:font-semibold focus:text-blue-800 focus:outline-2 focus:outline-blue-700"
+      >
         {lang === "en" ? "Skip to main content" : "Lewati ke konten utama"}
       </a>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b transition-all duration-300
+        className={`fixed top-0 left-0 right-0 z-50 bg-white border-b transition-shadow duration-200 lg:bg-white/95 lg:backdrop-blur-md
           ${scrolled
             ? "border-slate-200 shadow-[0_4px_24px_-8px_rgba(0,0,0,0.08)]"
             : "border-slate-100 shadow-[0_1px_0_rgba(0,0,0,0.02)]"}`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-5 lg:px-8">
-          <div className={`flex items-center justify-between transition-all duration-300
-            ${scrolled ? "h-[68px] sm:h-[72px]" : "h-[72px] sm:h-[76px]"}`}>
-
+          <div
+            className={`flex items-center justify-between transition-[height] duration-200
+              ${scrolled ? "h-[68px] sm:h-[72px]" : "h-[72px] sm:h-[76px]"}`}
+          >
             {/* KIRI: Logo + Brand */}
             <BrandLogo />
 
@@ -644,7 +643,7 @@ export default function Navbar() {
                         <NavLink
                           to={item.to}
                           className={({ isActive }) =>
-                            `relative flex items-center gap-1.5 px-1 py-2 text-[14px] font-medium tracking-tight transition-all duration-300 text-slate-700 hover:text-blue-700 focus-visible:outline-none focus-visible:text-blue-700 focus-visible:ring-2 focus-visible:ring-[#1e88e5] rounded
+                            `relative flex items-center gap-1.5 px-1 py-2 text-[14px] font-medium tracking-tight transition-colors duration-200 text-slate-700 hover:text-blue-700 focus-visible:outline-none focus-visible:text-blue-700 focus-visible:ring-2 focus-visible:ring-[#1e88e5] rounded
                              ${isActive ? "!text-blue-700" : ""}`
                           }
                         >
@@ -675,15 +674,15 @@ export default function Navbar() {
               >
                 <div className="w-6 h-4 relative" aria-hidden="true">
                   <span
-                    className={`absolute left-0 w-6 h-0.5 bg-current rounded transition-all duration-300
+                    className={`absolute left-0 w-6 h-0.5 bg-current rounded transition-transform duration-200
                       ${mobileOpen ? "top-1/2 -translate-y-1/2 rotate-45" : "top-0"}`}
                   />
                   <span
-                    className={`absolute left-0 top-1/2 -translate-y-1/2 w-6 h-0.5 bg-current rounded transition-all duration-200
+                    className={`absolute left-0 top-1/2 -translate-y-1/2 w-6 h-0.5 bg-current rounded transition-opacity duration-150
                       ${mobileOpen ? "opacity-0" : "opacity-100"}`}
                   />
                   <span
-                    className={`absolute left-0 w-6 h-0.5 bg-current rounded transition-all duration-300
+                    className={`absolute left-0 w-6 h-0.5 bg-current rounded transition-transform duration-200
                       ${mobileOpen ? "top-1/2 -translate-y-1/2 -rotate-45" : "bottom-0"}`}
                   />
                 </div>
@@ -697,7 +696,7 @@ export default function Navbar() {
         id="mobile-menu"
         ref={dialogRef}
         aria-label={navLabel}
-        className="fixed inset-0 m-0 h-dvh w-full max-h-none max-w-none overflow-hidden border-0 bg-transparent p-0 backdrop:bg-slate-900/50 backdrop:backdrop-blur-sm"
+        className="fixed inset-0 m-0 h-dvh w-full max-h-none max-w-none overflow-hidden border-0 bg-transparent p-0 backdrop:bg-slate-900/50"
         onCancel={(event) => {
           event.preventDefault();
           setMobileOpen(false);
@@ -712,7 +711,11 @@ export default function Navbar() {
           className={`absolute inset-x-0 max-h-[min(85dvh,calc(100dvh-5rem))] overflow-y-auto overscroll-contain rounded-b-3xl bg-white shadow-lg ${mobileTopClass}`}
         >
           <div className="sticky top-0 z-10 flex justify-end border-b border-slate-100 bg-white px-5 py-2 sm:px-6">
-            <button type="button" onClick={() => setMobileOpen(false)} className="min-h-11 rounded-lg bg-slate-100 px-4 text-sm font-semibold text-slate-800 hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+            <button
+              type="button"
+              onClick={() => setMobileOpen(false)}
+              className="min-h-11 rounded-lg bg-slate-100 px-4 text-sm font-semibold text-slate-800 hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+            >
               {a.closeMenu}
             </button>
           </div>
@@ -729,7 +732,6 @@ export default function Navbar() {
 
           <div className="px-5 sm:px-6 pb-8">
             <LanguageToggleMobile lang={lang} setLang={setLang} />
-
           </div>
         </nav>
       </dialog>

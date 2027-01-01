@@ -1,4 +1,4 @@
-// src/components/PasangPagerPanel.jsx
+// src/components/PasangPagarPanel.jsx
 "use client";
 
 import { useState, useCallback, memo } from "react";
@@ -138,7 +138,7 @@ const keunggulanPanel = [
     Icon: IconCheck,
     title: { id: "Rapi & Presisi", en: "Neat & Precise" },
     desc: {
-      id: "Ukuran dan bentuk sudah presisi dari pabrik, menghasilkan tampilan pagar yang rapi dan seragam.",
+      id: "Ukuran dan bentuk sudah presisi dari pabrik, menghasilkan tampilan Pagar yang rapi dan seragam.",
       en: "Sizes and shapes are already precise from the factory, producing a neat and uniform fence appearance.",
     },
   },
@@ -177,7 +177,7 @@ const tahapanPemasangan = [
     Icon: IconPanel,
     title: { id: "Pemasangan Panel", en: "Panel Installation" },
     desc: {
-      id: "Panel diangkat dengan alat berat dan dipasang pada pondasi, disusun rapi hingga membentuk pagar.",
+      id: "Panel diangkat dengan alat berat dan dipasang pada pondasi, disusun rapi hingga membentuk Pagar.",
       en: "Panels are lifted with heavy equipment and installed on the foundation, neatly arranged to form a fence.",
     },
   },
@@ -242,41 +242,41 @@ function SectionKicker({ children }) {
 const content = {
   id: {
     heroKicker: "Layanan Kami",
-    heroTitle: "Pasang Pager Panel",
-    heroDesc: "Jasa pasang pager panel beton precast untuk lahan, pabrik, dan kawasan industri. Kokoh, rapi, dan hemat waktu pemasangan.",
+    heroTitle: "Pasang Pagar Panel",
+    heroDesc: "Jasa Pasang Pagar Panel beton precast untuk lahan, pabrik, dan kawasan industri. Kokoh, rapi, dan hemat waktu pemasangan.",
     figKicker: "Proyek",
-    figCaption: "Pemasangan Pager Panel — Tri Abadi Makmur",
-    figAlt: "Pasang Pager Panel",
-    introTitle: "Jasa Pasang Pager Panel Precast",
-    introBody: " — panel beton precast adalah material bangunan yang dicetak terlebih dahulu di pabrik, kemudian dipasang di lokasi proyek. Cocok sebagai pagar pembatas lahan, dinding pembatas, maupun area industri.",
+    figCaption: "Pemasangan Pagar Panel — Tri Abadi Makmur",
+    figAlt: "Pasang Pagar Panel",
+    introTitle: "Jasa Pasang Pagar Panel Precast",
+    introBody: " — panel beton precast adalah material bangunan yang dicetak terlebih dahulu di pabrik, kemudian dipasang di lokasi proyek. Cocok sebagai Pagar pembatas lahan, dinding pembatas, maupun area industri.",
     quote: "Karena sudah dicetak di pabrik dengan ukuran presisi, panel beton dapat dipasang jauh lebih cepat dibandingkan cor konvensional — sekaligus menghasilkan tampilan yang rapi dan seragam.",
     aboutKicker: "Informasi",
     aboutTitleLight: "Tentang ",
     aboutTitleBold: "Panel Beton Precast",
-    aboutP1: "Panel beton precast adalah elemen beton yang dicetak terlebih dahulu di pabrik dengan ukuran dan mutu yang sudah ditentukan. Setelah matang, panel dikirim ke lokasi proyek dan dipasang sebagai pagar atau dinding pembatas.",
+    aboutP1: "Panel beton precast adalah elemen beton yang dicetak terlebih dahulu di pabrik dengan ukuran dan mutu yang sudah ditentukan. Setelah matang, panel dikirim ke lokasi proyek dan dipasang sebagai Pagar atau dinding pembatas.",
     aboutP2: "Dibandingkan cor konvensional, panel precast lebih efisien karena tidak membutuhkan bekisting dan pengecoran di lokasi. Proses pemasangan lebih cepat, hasil lebih rapi, dan biaya lebih terkendali.",
-    aboutP3: "Cocok digunakan untuk pagar lahan perumahan, kawasan industri, pembatas area proyek, hingga bangunan komersial yang membutuhkan tampilan rapi dan kokoh.",
+    aboutP3: "Cocok digunakan untuk Pagar lahan perumahan, kawasan industri, pembatas area proyek, hingga bangunan komersial yang membutuhkan tampilan rapi dan kokoh.",
     fungsiKicker: "Fungsi Umum Panel Beton",
     stepKicker: "Tahapan Pemasangan",
     priceKicker: "Paket Harga",
     priceTitleLight: "Jasa Pasang ",
-    priceTitleBold: "Pager Panel Beton",
+    priceTitleBold: "Pagar Panel Beton",
     priceDesc: "Spesifikasi harga jasa pasang panel beton precast.",
     // TAMBAHAN KONTEN ARTIKEL
     articleKicker: "Informasi & Edukasi",
     articleTitleLight: "Butuh wawasan seputar ",
-    articleTitleBold: "Konstruksi & Pager Panel?",
-    articleDesc: "Jangan lewatkan artikel dan tips terbaru dari kami seputar pemasangan pager panel beton, keamanan lahan, dan penataan batas area.",
+    articleTitleBold: "Konstruksi & Pagar Panel?",
+    articleDesc: "Jangan lewatkan artikel dan tips terbaru dari kami seputar pemasangan Pagar panel beton, keamanan lahan, dan penataan batas area.",
     articleBtn: "Lihat Semua Artikel",
     areaKicker: "Layanan",
     areaTitleLight: "Area ",
     areaTitleBold: "Jangkauan Kami",
-    areaDesc: "Melayani jasa pasang pager panel di berbagai kota & kabupaten berikut.",
+    areaDesc: "Melayani jasa Pasang Pagar Panel di berbagai kota & kabupaten berikut.",
     areaToggle: "Lihat Daftar Kota & Kabupaten",
     areaCity: "Kota",
     areaRegency: "Kab.",
     ctaKicker: "Konsultasi Gratis",
-    ctaTitleLight: "Butuh jasa pasang pager panel? ",
+    ctaTitleLight: "Butuh jasa Pasang Pagar Panel? ",
     ctaTitleBold: "Kami siap membantu.",
     ctaBtn: "Hubungi via WhatsApp",
     ctaWaMessage: "Halo Tri Abadi Makmur, saya ingin konsultasi mengenai Project...",
@@ -467,7 +467,7 @@ const AreaRow = memo(function AreaRow({ area, data }) {
 // ─────────────────────────────────────────────
 // HALAMAN
 // ─────────────────────────────────────────────
-export default function PasangPagerPanel() {
+export default function PasangPagarPanel() {
   const { lang } = useLang();
   const data = content[lang] || content.id;
 
